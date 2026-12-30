@@ -15,7 +15,37 @@
   "our_dnf_actual_goals_for": "int",
   "our_dnf_actual_goals_against": "int",
   "opp_dnf_actual_goals_for": "int",
-  "opp_dnf_actual_goals_against": "int"
+  "opp_dnf_actual_goals_against": "int",
+  "goals_for_total": "int",
+  "goals_against_total": "int"
+ },
+ "goal_reconciliation": {
+  "club_goals_for": "int",
+  "club_goals_against": "int",
+  "attributed_player_goals": "int",
+  "unattributed_goals": "int",
+  "excess_player_goals": "int",
+  "matches": [
+   {
+    "matchId": "...",
+    "opponent": "...",
+    "result": "...",
+    "score": "...",
+    "club_goals": "...",
+    "player_goals": "...",
+    "difference": "...",
+    "status": "...",
+    "recovered_players": "...",
+    "override_players": "...",
+    "explanation": "..."
+   }
+  ]
+ },
+ "stats_definitions": {
+  "matches_played": "str",
+  "avg_rating": "str",
+  "recovered": "str",
+  "club_goals": "str"
  },
  "overrides_count": "int",
  "full_match_seconds": "int",
@@ -37,7 +67,9 @@
    "our_dnf_actual_goals_for": "...",
    "our_dnf_actual_goals_against": "...",
    "opp_dnf_actual_goals_for": "...",
-   "opp_dnf_actual_goals_against": "..."
+   "opp_dnf_actual_goals_against": "...",
+   "goals_for_total": "...",
+   "goals_against_total": "..."
   },
   "by_type": {
    "league": "..."
@@ -56,7 +88,9 @@
    "our_dnf_actual_goals_for": "...",
    "our_dnf_actual_goals_against": "...",
    "opp_dnf_actual_goals_for": "...",
-   "opp_dnf_actual_goals_against": "..."
+   "opp_dnf_actual_goals_against": "...",
+   "goals_for_total": "...",
+   "goals_against_total": "..."
   },
   "last_10_completed": {
    "matches": "...",
@@ -72,7 +106,9 @@
    "our_dnf_actual_goals_for": "...",
    "our_dnf_actual_goals_against": "...",
    "opp_dnf_actual_goals_for": "...",
-   "opp_dnf_actual_goals_against": "..."
+   "opp_dnf_actual_goals_against": "...",
+   "goals_for_total": "...",
+   "goals_against_total": "..."
   },
   "last_10_completed_form": "str",
   "last_10_completed_list": [
@@ -100,7 +136,9 @@
    "our_dnf_actual_goals_for": "...",
    "our_dnf_actual_goals_against": "...",
    "opp_dnf_actual_goals_for": "...",
-   "opp_dnf_actual_goals_against": "..."
+   "opp_dnf_actual_goals_against": "...",
+   "goals_for_total": "...",
+   "goals_against_total": "..."
   },
   "dnf_list": [
    {
@@ -118,8 +156,13 @@
   {
    "gamertag": "...",
    "name": "...",
+   "matches": "...",
+   "matches_played": "...",
    "games": "...",
+   "completed_games": "...",
    "dnf_games": "...",
+   "rating_games": "...",
+   "data_status": "...",
    "recovered_games": "...",
    "override_games": "...",
    "goals": "...",
@@ -141,8 +184,13 @@
   {
    "gamertag": "...",
    "name": "...",
+   "matches": "...",
+   "matches_played": "...",
    "games": "...",
+   "completed_games": "...",
    "dnf_games": "...",
+   "rating_games": "...",
+   "data_status": "...",
    "recovered_games": "...",
    "override_games": "...",
    "goals": "...",
@@ -198,6 +246,7 @@
    {
     "gamertag": "...",
     "name": "...",
+    "dnf_squad_matches": "...",
     "dnf_matches": "...",
     "left_first": "...",
     "did_not_play": "..."
@@ -349,7 +398,6 @@
     "kind": "...",
     "en": "...",
     "ru": "...",
-    "record": "...",
     "streak": "...",
     "priority": "..."
    }
@@ -359,7 +407,6 @@
     "kind": "...",
     "en": "...",
     "ru": "...",
-    "record": "...",
     "streak": "..."
    }
   ],

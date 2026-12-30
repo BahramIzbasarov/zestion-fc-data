@@ -21,72 +21,72 @@
       "movement": "↑ 4"
     },
     {
-      "name": "Baha",
-      "note": "2026-W53 · Score 7.9 · ↑ 1 from 3",
+      "name": "Viktor (Pessi)",
+      "note": "2026-W53 · Score 7.9 · ↓ 1 from 1",
       "rank": 2,
+      "score": 7.9,
+      "games": 21,
+      "goals": 13,
+      "assists": 10,
+      "avgRating": 7.48,
+      "previousRank": 1,
+      "movement": "↓ 1"
+    },
+    {
+      "name": "Baha",
+      "note": "2026-W53 · Score 7.9 · No change",
+      "rank": 3,
       "score": 7.9,
       "games": 15,
       "goals": 12,
       "assists": 8,
       "avgRating": 7.26,
       "previousRank": 3,
-      "movement": "↑ 1"
-    },
-    {
-      "name": "Viktor (Pessi)",
-      "note": "2026-W53 · Score 7.7 · ↓ 2 from 1",
-      "rank": 3,
-      "score": 7.7,
-      "games": 19,
-      "goals": 9,
-      "assists": 8,
-      "avgRating": 7.38,
-      "previousRank": 1,
-      "movement": "↓ 2"
+      "movement": "No change"
     },
     {
       "name": "Andy (Tomáš Toman)",
-      "note": "2026-W53 · Score 7.52 · ↓ 2 from 2",
+      "note": "2026-W53 · Score 7.81 · ↓ 2 from 2",
       "rank": 4,
-      "score": 7.52,
-      "games": 8,
+      "score": 7.81,
+      "games": 10,
       "goals": 3,
-      "assists": 0,
-      "avgRating": 7.41,
+      "assists": 1,
+      "avgRating": 7.69,
       "previousRank": 2,
       "movement": "↓ 2"
     },
     {
       "name": "Rauf (coach)",
-      "note": "2026-W53 · Score 7.01 · ↓ 1 from 4",
+      "note": "2026-W53 · Score 7.04 · ↓ 1 from 4",
       "rank": 5,
-      "score": 7.01,
-      "games": 18,
-      "goals": 10,
-      "assists": 14,
-      "avgRating": 6.54,
+      "score": 7.04,
+      "games": 20,
+      "goals": 12,
+      "assists": 17,
+      "avgRating": 6.53,
       "previousRank": 4,
       "movement": "↓ 1"
     }
   ],
   "rankingWeek": {
     "week": "2026-W53",
-    "matches": 22,
+    "matches": 24,
     "from": "2026-12-28T20:03",
-    "to": "2026-12-30T18:19",
+    "to": "2026-12-30T20:05",
     "previousWeek": "2026-W52"
   },
   "other": [
     {
       "title": "Ghost Award",
       "winner": "Andy (Tomáš Toman)",
-      "detail": "3 G + 0 A in 9 of 23 matches",
+      "detail": "3 G + 1 A in 11 of 25 matches",
       "criterion": "Most goals and assists per game among players with 3+ games who played under 60% of all matches."
     },
     {
       "title": "Iron Man",
       "winner": "Viktor (Pessi)",
-      "detail": "1504 min in 20 games",
+      "detail": "1624 min in 22 games",
       "criterion": "Most minutes played."
     },
     {
@@ -98,19 +98,19 @@
     {
       "title": "Playmaker",
       "winner": "Rauf (coach)",
-      "detail": "14 assists in 19 games",
+      "detail": "17 assists in 21 games",
       "criterion": "Most assists."
     },
     {
       "title": "Red Menace",
       "winner": "Viktor (Pessi)",
-      "detail": "4 red cards in 20 games",
+      "detail": "4 red cards in 22 games",
       "criterion": "Most red cards."
     },
     {
       "title": "Golden Mustard",
       "winner": "Viktor (Pessi)",
-      "detail": "11 yellow cards in 20 games",
+      "detail": "11 yellow cards in 22 games",
       "criterion": "Most yellow cards. Yellow cards come from EA event counters and are unverified."
     }
   ],
@@ -128,7 +128,7 @@
           "draws": 0,
           "losses": 3,
           "quits": 1,
-          "goals": "15–26"
+          "goals": "12–22"
         },
         {
           "label": "Previous 5 matches",
@@ -139,7 +139,7 @@
           "draws": 0,
           "losses": 3,
           "quits": 0,
-          "goals": "13–14"
+          "goals": "18–18"
         }
       ]
     },
@@ -152,9 +152,9 @@
       },
       {
         "label": "Losses in a row (incl. our DNF)",
-        "current": 4,
+        "current": 1,
         "longest": 4,
-        "since": "30 Dec, 00:14 vs Harranspor"
+        "since": "30 Dec, 20:05 vs Emekli Spor"
       },
       {
         "label": "Unbeaten (wins, draws, opponent quits)",
@@ -164,15 +164,15 @@
       },
       {
         "label": "Winless (draws, losses, our DNF)",
-        "current": 4,
+        "current": 1,
         "longest": 4,
-        "since": "30 Dec, 00:14 vs Harranspor"
+        "since": "30 Dec, 20:05 vs Emekli Spor"
       },
       {
         "label": "Our rage-quits in a row",
-        "current": 1,
+        "current": 0,
         "longest": 2,
-        "since": "30 Dec, 18:19 vs SG NORDKONDOR"
+        "since": "—"
       },
       {
         "label": "Opponent quits in a row",
@@ -182,9 +182,9 @@
       },
       {
         "label": "Completed matches in a row",
-        "current": 0,
+        "current": 1,
         "longest": 7,
-        "since": "—"
+        "since": "30 Dec, 20:05 vs Emekli Spor"
       },
       {
         "label": "Clean sheets in a row (completed matches)",
@@ -194,28 +194,28 @@
       },
       {
         "label": "Team scored in a row (real score in DNF)",
-        "current": 11,
-        "longest": 11,
+        "current": 13,
+        "longest": 13,
         "since": "29 Dec, 20:59 vs Destroyers"
       }
     ],
     "playerStreaks": [
       {
         "name": "Viktor (Pessi)",
-        "games": 20,
+        "games": 22,
         "scoring": 0,
         "goalDrought": 1,
         "redCards": 4,
-        "cleanDiscipline": 10,
+        "cleanDiscipline": 12,
         "firstToLeave": 0
       },
       {
         "name": "Rauf (coach)",
-        "games": 19,
-        "scoring": 0,
-        "goalDrought": 6,
+        "games": 21,
+        "scoring": 2,
+        "goalDrought": 0,
         "redCards": 1,
-        "cleanDiscipline": 13,
+        "cleanDiscipline": 15,
         "firstToLeave": 2
       },
       {
@@ -238,19 +238,19 @@
       },
       {
         "name": "Andy (Tomáš Toman)",
-        "games": 9,
-        "scoring": 1,
-        "goalDrought": 0,
+        "games": 11,
+        "scoring": 0,
+        "goalDrought": 2,
         "redCards": 0,
-        "cleanDiscipline": 9,
+        "cleanDiscipline": 11,
         "firstToLeave": 3
       }
     ],
     "records": [
       {
         "label": "Biggest win (goal difference)",
-        "value": "3",
-        "detail": "28 Dec, 21:11 vs Vfb Oldstars · 6–3"
+        "value": "5",
+        "detail": "30 Dec, 19:46 vs Fc SCHERLI · 5–0"
       },
       {
         "label": "Biggest loss (goal difference)",
@@ -270,7 +270,7 @@
       {
         "label": "Highest rating",
         "value": "10.0",
-        "detail": "Baha — 29 Dec, 22:01 vs FC Tirken · 4–2"
+        "detail": "Viktor (Pessi) — 30 Dec, 19:46 vs Fc SCHERLI · 5–0"
       },
       {
         "label": "Most assists in a match",
