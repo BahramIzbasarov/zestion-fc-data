@@ -1,7 +1,7 @@
 {
   "ballonDRat": {
     "winner": "Farhad",
-    "detail": "Score 4.84 · 14 G, 8 A, 0 MOTM, avg 7.31, 0 red, left first 0x, 15 games. Runner-up: Baha (4.73)"
+    "detail": "Score 4.84 · 14 G, 8 A, 0 MOTM, avg 7.31, 0 red, left first 0x, 15 games. Runner-up: Baha (4.46)"
   },
   "rageQuitterOfYear": {
     "winner": "Andy (Tomáš Toman)",
@@ -10,13 +10,13 @@
   "powerRankings": [
     {
       "name": "Viktor (Pessi)",
-      "note": "2026-W53 · Score 8.03 · No change",
+      "note": "2026-W53 · Score 8.17 · No change",
       "rank": 1,
-      "score": 8.03,
-      "games": 22,
-      "goals": 15,
-      "assists": 12,
-      "avgRating": 7.54,
+      "score": 8.17,
+      "games": 23,
+      "goals": 16,
+      "assists": 14,
+      "avgRating": 7.64,
       "previousRank": 1,
       "movement": "No change"
     },
@@ -33,60 +33,60 @@
       "movement": "↑ 3"
     },
     {
-      "name": "Baha",
-      "note": "2026-W53 · Score 7.86 · No change",
+      "name": "Andy (Tomáš Toman)",
+      "note": "2026-W53 · Score 7.88 · ↓ 1 from 2",
       "rank": 3,
-      "score": 7.86,
-      "games": 16,
-      "goals": 13,
-      "assists": 8,
-      "avgRating": 7.23,
-      "previousRank": 3,
-      "movement": "No change"
+      "score": 7.88,
+      "games": 12,
+      "goals": 3,
+      "assists": 2,
+      "avgRating": 7.75,
+      "previousRank": 2,
+      "movement": "↓ 1"
     },
     {
-      "name": "Andy (Tomáš Toman)",
-      "note": "2026-W53 · Score 7.8 · ↓ 2 from 2",
+      "name": "Baha",
+      "note": "2026-W53 · Score 7.76 · ↓ 1 from 3",
       "rank": 4,
-      "score": 7.8,
-      "games": 11,
-      "goals": 3,
-      "assists": 1,
-      "avgRating": 7.69,
-      "previousRank": 2,
-      "movement": "↓ 2"
+      "score": 7.76,
+      "games": 17,
+      "goals": 13,
+      "assists": 8,
+      "avgRating": 7.17,
+      "previousRank": 3,
+      "movement": "↓ 1"
     },
     {
       "name": "Rauf (coach)",
-      "note": "2026-W53 · Score 7.08 · ↓ 1 from 4",
+      "note": "2026-W53 · Score 7.2 · ↓ 1 from 4",
       "rank": 5,
-      "score": 7.08,
-      "games": 21,
-      "goals": 14,
+      "score": 7.2,
+      "games": 22,
+      "goals": 16,
       "assists": 18,
-      "avgRating": 6.53,
+      "avgRating": 6.63,
       "previousRank": 4,
       "movement": "↓ 1"
     }
   ],
   "rankingWeek": {
     "week": "2026-W53",
-    "matches": 25,
+    "matches": 26,
     "from": "2026-12-28T20:03",
-    "to": "2026-12-30T20:26",
+    "to": "2026-12-30T20:44",
     "previousWeek": "2026-W52"
   },
   "other": [
     {
       "title": "Ghost Award",
       "winner": "Farhad",
-      "detail": "14 G + 8 A in 15 of 26 matches",
+      "detail": "14 G + 8 A in 15 of 27 matches",
       "criterion": "Most goals and assists per game among players with 3+ games who played under 60% of all matches."
     },
     {
       "title": "Iron Man",
       "winner": "Viktor (Pessi)",
-      "detail": "1718 min in 23 games",
+      "detail": "1781 min in 24 games",
       "criterion": "Most minutes played."
     },
     {
@@ -98,19 +98,19 @@
     {
       "title": "Playmaker",
       "winner": "Rauf (coach)",
-      "detail": "18 assists in 22 games",
+      "detail": "18 assists in 23 games",
       "criterion": "Most assists."
     },
     {
       "title": "Red Menace",
       "winner": "Viktor (Pessi)",
-      "detail": "4 red cards in 23 games",
+      "detail": "4 red cards in 24 games",
       "criterion": "Most red cards."
     },
     {
       "title": "Golden Mustard",
       "winner": "Viktor (Pessi)",
-      "detail": "11 yellow cards in 23 games",
+      "detail": "11 yellow cards in 24 games",
       "criterion": "Most yellow cards. Yellow cards come from EA event counters and are unverified."
     }
   ],
@@ -122,13 +122,13 @@
         {
           "label": "Latest 5 matches",
           "matches": 5,
-          "points": 6,
-          "ppg": 1.2,
-          "wins": 2,
+          "points": 9,
+          "ppg": 1.8,
+          "wins": 3,
           "draws": 0,
-          "losses": 2,
+          "losses": 1,
           "quits": 1,
-          "goals": "15–21"
+          "goals": "15–16"
         },
         {
           "label": "Previous 5 matches",
@@ -139,14 +139,14 @@
           "draws": 0,
           "losses": 4,
           "quits": 0,
-          "goals": "16–21"
+          "goals": "16–24"
         }
       ]
     },
     "teamStreaks": [
       {
         "label": "Wins in a row",
-        "current": 1,
+        "current": 2,
         "longest": 2,
         "since": "30 Dec, 20:26 vs FantaCalcio"
       },
@@ -158,7 +158,7 @@
       },
       {
         "label": "Unbeaten (wins, draws, opponent quits)",
-        "current": 1,
+        "current": 2,
         "longest": 2,
         "since": "30 Dec, 20:26 vs FantaCalcio"
       },
@@ -176,15 +176,15 @@
       },
       {
         "label": "Opponent quits in a row",
-        "current": 0,
+        "current": 1,
         "longest": 1,
-        "since": "—"
+        "since": "30 Dec, 20:44 vs HAXES ELF"
       },
       {
         "label": "Completed matches in a row",
-        "current": 2,
+        "current": 0,
         "longest": 7,
-        "since": "30 Dec, 20:05 vs Emekli Spor"
+        "since": "—"
       },
       {
         "label": "Clean sheets in a row (completed matches)",
@@ -194,37 +194,37 @@
       },
       {
         "label": "Team scored in a row (real score in DNF)",
-        "current": 14,
-        "longest": 14,
+        "current": 15,
+        "longest": 15,
         "since": "29 Dec, 20:59 vs Destroyers"
       }
     ],
     "playerStreaks": [
       {
         "name": "Viktor (Pessi)",
-        "games": 23,
-        "scoring": 1,
+        "games": 24,
+        "scoring": 2,
         "goalDrought": 0,
         "redCards": 4,
-        "cleanDiscipline": 13,
+        "cleanDiscipline": 14,
         "firstToLeave": 0
       },
       {
         "name": "Rauf (coach)",
-        "games": 22,
-        "scoring": 3,
+        "games": 23,
+        "scoring": 4,
         "goalDrought": 0,
         "redCards": 1,
-        "cleanDiscipline": 16,
+        "cleanDiscipline": 17,
         "firstToLeave": 2
       },
       {
         "name": "Baha",
-        "games": 17,
-        "scoring": 3,
-        "goalDrought": 0,
+        "games": 18,
+        "scoring": 0,
+        "goalDrought": 1,
         "redCards": 0,
-        "cleanDiscipline": 17,
+        "cleanDiscipline": 18,
         "firstToLeave": 0
       },
       {
@@ -238,11 +238,11 @@
       },
       {
         "name": "Andy (Tomáš Toman)",
-        "games": 12,
+        "games": 13,
         "scoring": 0,
-        "goalDrought": 3,
+        "goalDrought": 4,
         "redCards": 0,
-        "cleanDiscipline": 12,
+        "cleanDiscipline": 13,
         "firstToLeave": 3
       }
     ],
