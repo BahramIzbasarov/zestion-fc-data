@@ -1,10 +1,11 @@
 # Zestion FC: stats
-_Generated 2026-12-30T20:45:42+01:00 (Prague). Matches in archive: 27._
+_Generated 2026-12-30T21:29:16+01:00 (Prague). Matches in archive: 28._
 
 ## Season and form
-- All archived: 27 matches: 7 wins, 1 draw, 9 losses, 6 DNF losses (we quit), 4 wins by opponent DNF.
-- Last 10 (league): 2 wins, 0 draws, 5 losses, 1 DNF loss, 2 by opponent DNF. Goals in completed matches: 22:32.
-- Last 10 completed: form WLLLLWLLWL (3W 0D 7L), goals 30:42.
+- All archived: 28 matches: 7 wins, 1 draw, 10 losses, 6 DNF losses (we quit), 4 wins by opponent DNF.
+- Last 10 (league): 2 wins, 0 draws, 5 losses, 1 DNF loss, 2 by opponent DNF. Goals in completed matches: 21:30.
+- Last 10 completed: form LWLLLLWLLW (3W 0D 7L), goals 30:40.
+  - 30.12.2026 21:02 league vs 17GR25: 1:2 (loss)
   - 30.12.2026 20:26 league vs FantaCalcio: 5:4 (win)
   - 30.12.2026 20:05 league vs Emekli Spor: 1:4 (loss)
   - 30.12.2026 18:00 league vs Les Brodz: 3:7 (loss)
@@ -14,7 +15,6 @@ _Generated 2026-12-30T20:45:42+01:00 (Prague). Matches in archive: 27._
   - 29.12.2026 23:15 league vs FC Smrádek: 2:4 (loss)
   - 29.12.2026 22:24 league vs Pandikspor FK: 3:4 (loss)
   - 29.12.2026 22:01 league vs FC Tirken: 4:2 (win)
-  - 29.12.2026 21:17 league vs BøsseBos Army: 1:4 (loss)
 - DNF matches separately: 6 DNF losses, 18 points dropped; actual score at abandonment (EA SCORE field): 2:22; opponent quit in 4 matches, real score there: 13:2.
 
 ## Players: all matches (completed + DNF with recovered stats)
@@ -22,11 +22,11 @@ _Completed matches use EA's main stats. In DNF matches, players EA zeroed use st
 
 | Player | Games | Goals | Assists | Avg rating | Pass % | Shot conv. | Tackle % | Red cards | MOTM |
 |---|---|---|---|---|---|---|---|---|---|
-| Viktor (Pessi) | 24 (10 DNF, 4 recovered) | 18 | 15 | 7.68 | 78% (375/482) | 24% (18/75) | 25% (30/120) | 4 | 6 |
-| Rauf (coach) | 23 (8 DNF, 6 recovered) | 16 | 18 | 6.66 | 80% (679/849) | 39% (16/41) | 31% (92/297) | 1 | 1 |
-| Baha | 18 (7 DNF, 3 recovered) | 14 | 8 | 7.18 | 72% (176/246) | 37% (14/38) | 27% (10/37) | 0 | 4 |
+| Viktor (Pessi) | 25 (10 DNF, 4 recovered) | 18 | 16 | 7.66 | 77% (391/507) | 24% (18/76) | 25% (32/130) | 4 | 6 |
+| Rauf (coach) | 24 (8 DNF, 6 recovered) | 16 | 18 | 6.63 | 80% (692/865) | 39% (16/41) | 31% (92/301) | 1 | 1 |
+| Baha | 19 (7 DNF, 3 recovered) | 14 | 8 | 7.12 | 71% (181/254) | 35% (14/40) | 23% (10/43) | 0 | 4 |
 | Farhad | 15 (4 DNF, 2 recovered) | 14 | 8 | 7.31 | 77% (362/470) | 45% (14/31) | 38% (42/109) | 0 | 0 |
-| Andy (Tomáš Toman) | 13 (6 DNF, 3 recovered) | 3 | 2 | 7.77 | 74% (117/158) | 30% (3/10) | 38% (26/69) | 0 | 1 |
+| Andy (Tomáš Toman) | 14 (6 DNF, 3 recovered) | 4 | 2 | 7.83 | 73% (122/168) | 31% (4/13) | 38% (29/77) | 0 | 2 |
 | Elmar | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 | Tima | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 
@@ -34,16 +34,16 @@ _Completed matches use EA's main stats. In DNF matches, players EA zeroed use st
 
 | Player | Games | Goals | Assists | Avg rating | Pass % | Shot conv. | Tackle % | Red cards | MOTM |
 |---|---|---|---|---|---|---|---|---|---|
-| Rauf (coach) | 15 (2 recovered) | 10 | 15 | 6.45 | 81% (626/776) | 32% (10/31) | 31% (84/272) | 1 | 0 |
-| Viktor (Pessi) | 14 | 12 | 10 | 7.79 | 78% (273/351) | 21% (12/58) | 23% (22/95) | 3 | 3 |
-| Baha | 11 | 14 | 6 | 7.78 | 67% (122/183) | 42% (14/33) | 21% (6/29) | 0 | 4 |
+| Rauf (coach) | 16 (2 recovered) | 10 | 15 | 6.43 | 81% (639/792) | 32% (10/31) | 30% (84/276) | 1 | 0 |
+| Viktor (Pessi) | 15 | 12 | 11 | 7.74 | 77% (289/376) | 20% (12/59) | 23% (24/105) | 3 | 3 |
+| Baha | 12 | 14 | 6 | 7.63 | 66% (127/191) | 40% (14/35) | 17% (6/35) | 0 | 4 |
 | Farhad | 11 (1 recovered) | 12 | 8 | 7.45 | 77% (314/408) | 44% (12/27) | 39% (38/97) | 0 | 0 |
-| Andy (Tomáš Toman) | 7 | 3 | 0 | 7.94 | 77% (94/122) | 38% (3/8) | 30% (14/46) | 0 | 1 |
+| Andy (Tomáš Toman) | 8 | 4 | 0 | 8.03 | 75% (99/132) | 36% (4/11) | 32% (17/54) | 0 | 2 |
 | Elmar | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 | Tima | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 
 ## Goal reconciliation
-- Club goals (completed matches + real score at abandonment): 69:87. Credited to our players: 65; unattributed: 4.
+- Club goals (completed matches + real score at abandonment): 70:89. Credited to our players: 66; unattributed: 4.
 - fcrsz (2:1, 289678758130383): 2 — scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player; EA also zeroed the main stats of X_BlackHorse_X, whose event counters do not account for the difference
 - 4EckSekte (1:3, 289796818950127): 1 — scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player; EA also zeroed the main stats of Farhad_22M, endy_koala, baha_363636, whose event counters do not account for the difference
 - Harranspor (4:5, 293170502340091): 1 — scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player
@@ -78,7 +78,7 @@ _Recovered stats come from EA event counters and are approximate; the original v
 | Baha | 5 | 0 | 0 |
 | Farhad | 3 | 0 | 0 |
 
-_Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500–5629 s, median 5561 s). Players within 10 s of each other count as leaving together._
+_Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500–5629 s, median 5565 s). Players within 10 s of each other count as leaving together._
 
 ### Partial appearances in finished matches
 - 30.12.2026 20:26 vs FantaCalcio: Baha joined late ~45', played to full time (2929 s of 5629), win
@@ -91,7 +91,7 @@ _Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500
 _Late join vs leaving: EA's gameTime is the match clock when the player's spell ended. secondsPlayed < gameTime = joined late; gameTime shorter than the match = left early. Minutes are estimates (join ≈ (gameTime − secondsPlayed) / 60)._
 
 ## Opponent strength and matchmaking
-_Our skillRating: **1448** (snapshot 2026-12-30T20:45:00+01:00). Bands by opponent rating minus ours: stronger > +75, weaker < −75, similar within ±75. EA does not publish past ratings, so each match uses the stored snapshot closest to it; 17 of 27 matches rely on ratings captured later or earlier, so treat them as **approximate**. No current division is available from EA; "best div." is the best division the club ever reached._
+_Our skillRating: **1451** (snapshot 2026-12-30T21:29:00+01:00). Bands by opponent rating minus ours: stronger > +75, weaker < −75, similar within ±75. EA does not publish past ratings, so each match uses the stored snapshot closest to it; 18 of 28 matches rely on ratings captured later or earlier, so treat them as **approximate**. No current division is available from EA; "best div." is the best division the club ever reached._
 
 ### By rating band
 | Band | Matches | Share | W | D | L | Our DNF | Opp. DNF | Goals (completed) | Real score in our DNFs | Quit rate | Pts/match |
@@ -115,6 +115,7 @@ _Our skillRating: **1448** (snapshot 2026-12-30T20:45:00+01:00). Bands by oppone
 ### Every match
 | Date | Opponent | Opp. rating | Gap | Band | Best div. | Result | Score | Real score (DNF) |
 |---|---|---|---|---|---|---|---|---|
+| 30.12.2026 21:02 | 17GR25 | — | — | no rating | — | L | 1:2 | — |
 | 30.12.2026 20:44 | HAXES ELF | — | — | no rating | — | W (opp. quit) | 3:0 | 3:2 |
 | 30.12.2026 20:26 | FantaCalcio | — | — | no rating | — | W | 5:4 | — |
 | 30.12.2026 20:05 | Emekli Spor | — | — | no rating | — | L | 1:4 | — |
@@ -146,40 +147,40 @@ _Our skillRating: **1448** (snapshot 2026-12-30T20:45:00+01:00). Bands by oppone
 ## Storylines, streaks and awards
 
 ### Storylines for the next recap
-- Streak: wins in a row now 2.
-- Streak: unbeaten (wins, draws, opponent quits) now 2.
-- Streak broken: completed matches in a row ended at 2.
-- Streak: team scored in a row (real score in DNF) now 15.
-- Viktor (Pessi) has gone 14 matches played without a red card (4 reds in total).
-- Team streak: 2 wins in a row, since 30.12.2026 20:26 vs FantaCalcio.
-- Team streak: 2 unbeaten (wins, draws, opponent quits), since 30.12.2026 20:26 vs FantaCalcio.
-- Rauf (coach) has scored in 4 matches played in a row.
+- Streak broken: wins in a row ended at 2.
+- Streak broken: unbeaten (wins, draws, opponent quits) ended at 2.
+- Streak: team scored in a row (real score in DNF) now 16.
+- Viktor (Pessi) has gone 15 matches played without a red card (4 reds in total).
+- Rauf (coach) was first to leave in 2 of our rage-quits in a row (2 in total).
+- Farhad has scored in 3 matches played in a row.
+- Andy (Tomáš Toman) was first to leave in 3 of our rage-quits in a row (3 in total).
+- Momentum: on the rise. Last 5: QLWQL (9 pts, 1.8 per match, 0 rage-quit(s)); real goals 15:12. Previous 5: WLLLX (0.6 per match).
 
 ### Momentum
-- **on the rise**: last 5 matches XQLWQ, 1.8 pts/match, 1 rage-quit(s). Trend: up.
+- **on the rise**: last 5 matches QLWQL, 1.8 pts/match, 0 rage-quit(s). Trend: up.
 - _Last 5 matches incl. DNF: points per match (win or opponent quit 3, draw 1, loss or our quit 0). on the rise: >= 2.0 with at most 1 rage-quit, or +0.6 vs the previous 5; in crisis: <= 1.0 or 3+ rage-quits; sliding: -0.6 vs the previous 5; otherwise stable. Form letters: W win, Q opponent quit, D draw, L loss, X our rage-quit._
 
 ### Team streaks
 | Streak | Current | Longest | Since |
 |---|---|---|---|
-| wins in a row | 2 | 2 | 30.12.2026 20:26 vs FantaCalcio |
-| losses in a row (incl. our DNF) | 0 | 4 | — |
-| unbeaten (wins, draws, opponent quits) | 2 | 2 | 30.12.2026 20:26 vs FantaCalcio |
-| winless (draws, losses, our DNF) | 0 | 4 | — |
+| wins in a row | 0 | 2 | — |
+| losses in a row (incl. our DNF) | 1 | 4 | 30.12.2026 21:02 vs 17GR25 |
+| unbeaten (wins, draws, opponent quits) | 0 | 2 | — |
+| winless (draws, losses, our DNF) | 1 | 4 | 30.12.2026 21:02 vs 17GR25 |
 | our rage-quits in a row | 0 | 2 | — |
-| opponent quits in a row | 1 | 1 | 30.12.2026 20:44 vs HAXES ELF |
-| completed matches in a row | 0 | 7 | — |
+| opponent quits in a row | 0 | 1 | — |
+| completed matches in a row | 1 | 7 | 30.12.2026 21:02 vs 17GR25 |
 | clean sheets in a row (completed matches) | 0 | 0 | — |
-| team scored in a row (real score in DNF) | 15 | 15 | 29.12.2026 20:59 vs Destroyers |
+| team scored in a row (real score in DNF) | 16 | 16 | 29.12.2026 20:59 vs Destroyers |
 
 ### Player streaks
 | Player | Games | Scoring streak | Goal drought | Reds | Matches since last red | No-red streak | First to leave | First-to-leave streak |
 |---|---|---|---|---|---|---|---|---|
-| Viktor (Pessi) | 24 | 2 | 0 | 4 | 14 | 14 | 0 | 0 |
-| Rauf (coach) | 23 | 4 | 0 | 1 | 17 | 17 | 2 | 2 |
-| Baha | 18 | 0 | 1 | 0 | — | 18 | 0 | 0 |
+| Viktor (Pessi) | 25 | 0 | 1 | 4 | 15 | 15 | 0 | 0 |
+| Rauf (coach) | 24 | 0 | 1 | 1 | 18 | 18 | 2 | 2 |
+| Baha | 19 | 0 | 2 | 0 | — | 19 | 0 | 0 |
 | Farhad | 15 | 3 | 0 | 0 | — | 15 | 0 | 0 |
-| Andy (Tomáš Toman) | 13 | 0 | 4 | 0 | — | 13 | 3 | 3 |
+| Andy (Tomáš Toman) | 14 | 1 | 0 | 0 | — | 14 | 3 | 3 |
 
 ### Records
 - Biggest win (goal difference): **5** (30.12.2026 19:46 vs Fc SCHERLI, 5:0 (real 5:0))
@@ -201,24 +202,24 @@ _Our skillRating: **1448** (snapshot 2026-12-30T20:45:00+01:00). Bands by oppone
 | 2026-12-27 | 23:42–23:42 | 1 | W | 1 | 0 | 0 | 0 | 0 | 3:1 | Viktor (Pessi) 2, Baha 1 |
 | 2026-12-28 | 20:03–00:00 | 9 | WLXXWLWXX | 3 | 0 | 2 | 4 | 0 | 19:29 | Viktor (Pessi) 5, Rauf (coach) 5, Baha 5 |
 | 2026-12-29 | 20:36–00:14 | 10 | DXQLQWLLWL | 4 | 1 | 4 | 1 | 2 | 27:29 | Farhad 8, Baha 7, Rauf (coach) 5 |
-| 2026-12-30 | 17:38–20:44 | 7 | LLXQLWQ | 3 | 0 | 3 | 1 | 2 | 20:28 | Viktor (Pessi) 8, Rauf (coach) 6, Farhad 5 |
+| 2026-12-30 | 17:38–21:02 | 8 | LLXQLWQL | 3 | 0 | 4 | 1 | 2 | 21:30 | Viktor (Pessi) 8, Rauf (coach) 6, Farhad 5 |
 
 ### Seasonal awards
 - Ballon d'Rat: **Farhad** (4.84; 14 G, 8 A, 0 MOTM, avg 7.31, 0 red, left first 0x, 15 games)
   - _per game: (3*goals + 2*assists + 2*MOTM + 2*avg rating - 3*red cards - 2*left-first) / games; min 3 games; all matches incl. DNF with recovered stats_
 - Rage-quitter of the Year: **Andy (Tomáš Toman)** (3.0; left first 3x)
   - _most times first to leave in our DNF losses (tied first leavers both count; 'everyone together' counts for nobody)_
-- Ghost Award (impact per appearance, part-timers): **Farhad** (1.47; 14 G + 8 A in 15 of 27 matches)
+- Ghost Award (impact per appearance, part-timers): **Farhad** (1.47; 14 G + 8 A in 15 of 28 matches)
   - _(goals + assists) / games among players with 3+ games who played under 60% of all matches_
-- Golden Mustard (most yellow cards): **Viktor (Pessi)** (11.0; 11 yellow cards in 24 games)
+- Golden Mustard (most yellow cards): **Viktor (Pessi)** (12.0; 12 yellow cards in 25 games)
   - _most yellow cards (EA event counters 95 + 213)_
-- Iron Man (most minutes): **Viktor (Pessi)** (1781.4; 1781 min in 24 games)
+- Iron Man (most minutes): **Viktor (Pessi)** (1874.1; 1874 min in 25 games)
   - _most total seconds on the pitch_
 - Sniper (best conversion): **Farhad** (0.45; 14 goals from 31 shots (45%))
   - _goals / shots, min 5 shots_
-- Playmaker (most assists): **Rauf (coach)** (18.0; 18 assists in 23 games)
+- Playmaker (most assists): **Rauf (coach)** (18.0; 18 assists in 24 games)
   - _most assists_
-- Red Menace (most red cards): **Viktor (Pessi)** (4.0; 4 red cards in 24 games)
+- Red Menace (most red cards): **Viktor (Pessi)** (4.0; 4 red cards in 25 games)
   - _most red cards_
 
 ### Power rankings, week 2026-W53
@@ -226,13 +227,20 @@ _avg rating + 0.5*goals per game + 0.3*assists per game + 0.3*MOTM per game - 0.
 
 | # | Player | Score | Games | G | A | Avg rating | Red | Left first | Prev. | Move |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Viktor (Pessi) | 8.17 | 23 | 16 | 14 | 7.64 | 3 | 0 | 1 | 0 |
+| 1 | Viktor (Pessi) | 8.14 | 24 | 16 | 15 | 7.62 | 3 | 0 | 1 | 0 |
 | 2 | Farhad | 8.0 | 14 | 14 | 7 | 7.35 | 0 | 0 | 5 | +3 |
-| 3 | Andy (Tomáš Toman) | 7.88 | 12 | 3 | 2 | 7.75 | 0 | 3 | 2 | -1 |
-| 4 | Baha | 7.76 | 17 | 13 | 8 | 7.17 | 0 | 0 | 3 | -1 |
-| 5 | Rauf (coach) | 7.2 | 22 | 16 | 18 | 6.63 | 1 | 2 | 4 | -1 |
+| 3 | Andy (Tomáš Toman) | 8.0 | 13 | 4 | 2 | 7.82 | 0 | 3 | 2 | -1 |
+| 4 | Baha | 7.66 | 18 | 13 | 8 | 7.1 | 0 | 0 | 3 | -1 |
+| 5 | Rauf (coach) | 7.16 | 23 | 16 | 18 | 6.61 | 1 | 2 | 4 | -1 |
 
 ## Facts for recaps (all archived matches)
+### 30.12.2026 21:02 vs 17GR25 (295592585200020)
+- league: vs 17GR25, 1:2, loss.
+- Top performer: Andy (Tomáš Toman), rating 8.60, goals 1, assists 0.
+- Lowest rating: Baha, 5.90.
+- ⭐ Man of the match: Andy (Tomáš Toman).
+- Goals: Andy (Tomáš Toman) 1.
+
 ### 30.12.2026 20:44 vs HAXES ELF (295374815890248)
 - league: vs HAXES ELF, 3:0, win by opponent DNF. Actual score at abandonment: 3:2.
 - Top performer: Viktor (Pessi), rating 10.00, goals 1, assists 2.

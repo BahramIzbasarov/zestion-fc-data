@@ -2,7 +2,7 @@
   "version": 1,
   "cooldown_recaps": 5,
   "created": "2026-12-29T22:12:34+01:00",
-  "updated": "2026-12-30T20:38:12+01:00",
+  "updated": "2026-12-30T20:48:08+01:00",
   "note": "Running gags. recaps[] is the ordered list of posted recaps; a gag/trait/phrase used in any of the last cooldown_recaps recaps is on cooldown. See pipeline/README.md.",
   "subjects": {
     "pessi": {
@@ -866,17 +866,23 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 7,
-        "matchId": "292722507320500",
-        "date": "29.12.2026 22:24"
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 7,
           "matchId": "292722507320500",
           "date": "29.12.2026 22:24",
           "at": "2026-12-29T22:34:16+01:00"
+        },
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44",
+          "at": "2026-12-30T20:48:06+01:00"
         }
       ]
     },
@@ -1076,11 +1082,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 8,
-        "matchId": "293140120300102",
-        "date": "29.12.2026 23:15"
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 8,
@@ -1088,6 +1094,12 @@
           "date": "29.12.2026 23:15",
           "at": "2026-12-29T23:23:21+01:00",
           "note": "shame card Rauf 4.0, clown nose"
+        },
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44",
+          "at": "2026-12-30T20:48:06+01:00"
         }
       ]
     },
@@ -1611,11 +1623,11 @@
       "created": "2026-12-30T18:25:38+01:00",
       "source": "added",
       "last_used": {
-        "recap": 11,
-        "matchId": "294776890040119",
-        "date": "30.12.2026 17:38"
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 11,
@@ -1623,6 +1635,12 @@
           "date": "30.12.2026 17:38",
           "at": "2026-12-30T18:25:38+01:00",
           "note": "added and used"
+        },
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44",
+          "at": "2026-12-30T20:48:06+01:00"
         }
       ]
     },
@@ -2176,6 +2194,47 @@
         "knocking on every door in the street",
         "He demands a recount",
         "The Rat put away the black tie and took out the party hat"
+      ]
+    },
+    {
+      "n": 17,
+      "matchId": "295374815890248",
+      "date": "30.12.2026 20:44",
+      "opponent": "HAXES ELF",
+      "score": "3:0",
+      "recorded_at": "2026-12-30T20:48:06+01:00",
+      "gags": [
+        "pessi-holds-the-ball-01",
+        "baha-gryaz-02",
+        "toman-hero-01"
+      ],
+      "trait_uses": [
+        {
+          "subject": "rauf",
+          "trait": "sabotage theory",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "farhad",
+          "trait": "ghost",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "club",
+          "trait": "opponent quit",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "rat",
+          "trait": "bows",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "checked the referee's pulse",
+        "the conspiracy board stays in the basement",
+        "chose the menu",
+        "bowed to a man in a flat cap"
       ]
     }
   ],
@@ -2933,6 +2992,74 @@
           "recap": 16,
           "matchId": "295352713350319",
           "date": "30.12.2026 20:26"
+        }
+      ]
+    },
+    {
+      "phrase": "checked the referee's pulse",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
+      },
+      "history": [
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44"
+        }
+      ]
+    },
+    {
+      "phrase": "the conspiracy board stays in the basement",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
+      },
+      "history": [
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44"
+        }
+      ]
+    },
+    {
+      "phrase": "chose the menu",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
+      },
+      "history": [
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44"
+        }
+      ]
+    },
+    {
+      "phrase": "bowed to a man in a flat cap",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 17,
+        "matchId": "295374815890248",
+        "date": "30.12.2026 20:44"
+      },
+      "history": [
+        {
+          "recap": 17,
+          "matchId": "295374815890248",
+          "date": "30.12.2026 20:44"
         }
       ]
     }
