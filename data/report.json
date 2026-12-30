@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:35:41+01:00",
+  "generated_at": "2026-12-30T20:41:14+01:00",
   "club_id": "1655042",
   "archive": {
     "matches": 26,
@@ -5442,7 +5442,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T20:26:12+01:00"
     },
     {
       "matchId": "295480398140059",
@@ -5593,7 +5594,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T20:05:11+01:00"
     },
     {
       "matchId": "295326623580470",
@@ -5774,7 +5776,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T19:46:19+01:00"
     },
     {
       "matchId": "295042628920363",
@@ -6001,7 +6004,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T18:19:10+01:00"
     },
     {
       "matchId": "294920693260050",
@@ -6203,7 +6207,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T18:00:45+01:00"
     },
     {
       "matchId": "294776890040119",
@@ -6354,7 +6359,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T17:38:15+01:00"
     },
     {
       "matchId": "293170502340091",
@@ -6498,7 +6504,8 @@
           "mom": 1,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-30T00:14:22+01:00"
     },
     {
       "matchId": "292810952460025",
@@ -6658,7 +6665,8 @@
           "mom": 1,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T23:34:25+01:00"
     },
     {
       "matchId": "293140120300102",
@@ -6809,7 +6817,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T23:15:30+01:00"
     },
     {
       "matchId": "292722507320500",
@@ -7042,7 +7051,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T22:24:18+01:00"
     },
     {
       "matchId": "292572637310153",
@@ -7295,7 +7305,8 @@
           "mom": 1,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T22:01:53+01:00"
     },
     {
       "matchId": "292456806010486",
@@ -7495,7 +7506,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T21:39:10+01:00"
     },
     {
       "matchId": "292390786290224",
@@ -7669,7 +7681,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T21:17:00+01:00"
     },
     {
       "matchId": "292406648440230",
@@ -7818,7 +7831,8 @@
           "mom": 1,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T20:59:03+01:00"
     },
     {
       "matchId": "292228932760461",
@@ -8075,7 +8089,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T20:52:15+01:00"
     },
     {
       "matchId": "292340603010164",
@@ -8265,7 +8280,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T20:36:06+01:00"
     },
     {
       "matchId": "289796818950127",
@@ -8556,7 +8572,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-29T00:00:24+01:00"
     },
     {
       "matchId": "289766690330113",
@@ -8804,7 +8821,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T23:32:14+01:00"
     },
     {
       "matchId": "289678758130383",
@@ -9015,7 +9033,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T23:18:05+01:00"
     },
     {
       "matchId": "289604751560166",
@@ -9232,7 +9251,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T22:59:25+01:00"
     },
     {
       "matchId": "289176785100179",
@@ -9430,7 +9450,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T21:11:55+01:00"
     },
     {
       "matchId": "289116865380444",
@@ -9638,7 +9659,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T20:51:54+01:00"
     },
     {
       "matchId": "289338247750186",
@@ -9846,7 +9868,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T20:37:58+01:00"
     },
     {
       "matchId": "289176447870446",
@@ -9993,7 +10016,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T20:25:06+01:00"
     },
     {
       "matchId": "288896893080281",
@@ -10188,7 +10212,8 @@
           "mom": 1,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-28T20:03:57+01:00"
     },
     {
       "matchId": "286752801590273",
@@ -10404,7 +10429,8 @@
           "mom": 0,
           "redcards": 0
         }
-      ]
+      ],
+      "played_at": "2026-12-27T23:42:03+01:00"
     }
   ],
   "matches": [
@@ -10421,6 +10447,57 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-30T20:26:12+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "talismanvik",
+          "en": "Man of the match: Pessi",
+          "ru": "Игрок матча: Песси"
+        },
+        {
+          "kind": "brace",
+          "player": "talismanvik",
+          "en": "Brace: Pessi",
+          "ru": "Дубль: Песси",
+          "value": 2
+        },
+        {
+          "kind": "brace",
+          "player": "X_BlackHorse_X",
+          "en": "Brace: Rauf (coach)",
+          "ru": "Дубль: Рауф (тренер)",
+          "value": 2
+        },
+        {
+          "kind": "late_join",
+          "player": "baha_363636",
+          "en": "Baha joined around 45'",
+          "ru": "Баха подключился примерно на 45-й минуте",
+          "value": 45
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 14 matches in a row",
+          "ru": "Zestion забивает 14 матчей подряд",
+          "value": 14
+        },
+        {
+          "kind": "scoring_streak",
+          "player": "X_BlackHorse_X",
+          "en": "Rauf (coach) scored in 3 of his matches in a row",
+          "ru": "Рауф (тренер) забивает 3 матча подряд",
+          "value": 3
+        },
+        {
+          "kind": "scoring_streak",
+          "player": "baha_363636",
+          "en": "Baha scored in 3 of his matches in a row",
+          "ru": "Баха забивает 3 матча подряд",
+          "value": 3
+        }
+      ],
       "players": [
         {
           "gamertag": "endy_koala",
@@ -10501,6 +10578,16 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-30T20:05:11+01:00",
+      "events": [
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 13 matches in a row",
+          "ru": "Zestion забивает 13 матчей подряд",
+          "value": 13
+        }
+      ],
       "players": [
         {
           "gamertag": "endy_koala",
@@ -10568,6 +10655,71 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-30T19:46:19+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "talismanvik",
+          "en": "Man of the match: Pessi",
+          "ru": "Игрок матча: Песси"
+        },
+        {
+          "kind": "hat_trick",
+          "player": "talismanvik",
+          "en": "Pessi: 4 goals",
+          "ru": "Песси: 4 гола",
+          "value": 4
+        },
+        {
+          "kind": "perfect_10",
+          "player": "talismanvik",
+          "en": "Perfect 10: Pessi",
+          "ru": "Идеальная 10: Песси",
+          "value": 10.0
+        },
+        {
+          "kind": "opponent_quit",
+          "player": null,
+          "en": "Opponent quit around 28', real score 5:0",
+          "ru": "Соперник вышел из матча примерно на 28-й минуте, реальный счёт 5:0",
+          "value": {
+            "minute": 28,
+            "score": "5:0"
+          }
+        },
+        {
+          "kind": "clean_sheet",
+          "player": null,
+          "en": "Clean sheet (5:0)",
+          "ru": "Сухой матч (5:0)",
+          "value": "5:0"
+        },
+        {
+          "kind": "biggest_win",
+          "player": null,
+          "en": "New record: biggest win 5:0",
+          "ru": "Новый рекорд: крупнейшая победа 5:0",
+          "value": {
+            "margin": 5,
+            "previous": 3,
+            "score": "5:0"
+          }
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 12 matches in a row",
+          "ru": "Zestion забивает 12 матчей подряд",
+          "value": 12
+        },
+        {
+          "kind": "losing_streak_broken",
+          "player": null,
+          "en": "Losing run of 4 ended",
+          "ru": "Серия из 4 поражений прервана",
+          "value": 4
+        }
+      ],
       "players": [
         {
           "gamertag": "endy_koala",
@@ -10635,6 +10787,51 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-30T18:19:10+01:00",
+      "events": [
+        {
+          "kind": "we_quit",
+          "player": null,
+          "en": "We quit around 67', real score 1:6",
+          "ru": "Мы вышли из матча примерно на 67-й минуте, реальный счёт 1:6",
+          "value": {
+            "minute": 67,
+            "score": "1:6"
+          }
+        },
+        {
+          "kind": "left_early",
+          "player": "X_BlackHorse_X",
+          "en": "Rauf (coach) left early around 55'",
+          "ru": "Рауф (тренер) ушёл досрочно, примерно на 55-й минуте",
+          "value": 55
+        },
+        {
+          "kind": "biggest_loss",
+          "player": null,
+          "en": "New record: biggest loss 1:6",
+          "ru": "Новый рекорд: крупнейшее поражение 1:6",
+          "value": {
+            "margin": 5,
+            "previous": 4,
+            "score": "1:6"
+          }
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 11 matches in a row",
+          "ru": "Zestion забивает 11 матчей подряд",
+          "value": 11
+        },
+        {
+          "kind": "scoring_streak",
+          "player": "Farhad_22M",
+          "en": "Farhad scored in 3 of his matches in a row",
+          "ru": "Фархад забивает 3 матча подряд",
+          "value": 3
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -10699,6 +10896,30 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-30T18:00:45+01:00",
+      "events": [
+        {
+          "kind": "brace",
+          "player": "Farhad_22M",
+          "en": "Brace: Farhad",
+          "ru": "Дубль: Фархад",
+          "value": 2
+        },
+        {
+          "kind": "left_early",
+          "player": "X_BlackHorse_X",
+          "en": "Rauf (coach) left early around 61'",
+          "ru": "Рауф (тренер) ушёл досрочно, примерно на 61-й минуте",
+          "value": 61
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 10 matches in a row",
+          "ru": "Zestion забивает 10 матчей подряд",
+          "value": 10
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -10763,6 +10984,23 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-30T17:38:15+01:00",
+      "events": [
+        {
+          "kind": "brace",
+          "player": "Farhad_22M",
+          "en": "Brace: Farhad",
+          "ru": "Дубль: Фархад",
+          "value": 2
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 9 matches in a row",
+          "ru": "Zestion забивает 9 матчей подряд",
+          "value": 9
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -10827,6 +11065,36 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-30T00:14:22+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "baha_363636",
+          "en": "Man of the match: Baha",
+          "ru": "Игрок матча: Баха"
+        },
+        {
+          "kind": "hat_trick",
+          "player": "baha_363636",
+          "en": "Hat-trick: Baha",
+          "ru": "Хет-трик: Баха",
+          "value": 3
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 8 matches in a row",
+          "ru": "Zestion забивает 8 матчей подряд",
+          "value": 8
+        },
+        {
+          "kind": "unattributed_goals",
+          "player": null,
+          "en": "1 goal without a known scorer",
+          "ru": "1 гол без известного автора",
+          "value": 1
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -10875,6 +11143,36 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-29T23:34:25+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "baha_363636",
+          "en": "Man of the match: Baha",
+          "ru": "Игрок матча: Баха"
+        },
+        {
+          "kind": "hat_trick",
+          "player": "Farhad_22M",
+          "en": "Farhad: 4 goals",
+          "ru": "Фархад: 4 гола",
+          "value": 4
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 7 matches in a row",
+          "ru": "Zestion забивает 7 матчей подряд",
+          "value": 7
+        },
+        {
+          "kind": "losing_streak_broken",
+          "player": null,
+          "en": "Losing run of 2 ended",
+          "ru": "Серия из 2 поражений прервана",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -10923,6 +11221,23 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-29T23:15:30+01:00",
+      "events": [
+        {
+          "kind": "brace",
+          "player": "Farhad_22M",
+          "en": "Brace: Farhad",
+          "ru": "Дубль: Фархад",
+          "value": 2
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 6 matches in a row",
+          "ru": "Zestion забивает 6 матчей подряд",
+          "value": 6
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -10987,6 +11302,43 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-29T22:24:18+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "endy_koala",
+          "en": "Man of the match: Andy (Tomáš Toman)",
+          "ru": "Игрок матча: Энди (Томаш Томан)"
+        },
+        {
+          "kind": "brace",
+          "player": "endy_koala",
+          "en": "Brace: Andy (Tomáš Toman)",
+          "ru": "Дубль: Энди (Томаш Томан)",
+          "value": 2
+        },
+        {
+          "kind": "left_early",
+          "player": "Farhad_22M",
+          "en": "Farhad left early around 8'",
+          "ru": "Фархад ушёл досрочно, примерно на 8-й минуте",
+          "value": 8
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 5 matches in a row",
+          "ru": "Zestion забивает 5 матчей подряд",
+          "value": 5
+        },
+        {
+          "kind": "winning_streak_broken",
+          "player": null,
+          "en": "Winning run of 2 ended",
+          "ru": "Серия из 2 побед прервана",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11067,6 +11419,43 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-29T22:01:53+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "baha_363636",
+          "en": "Man of the match: Baha",
+          "ru": "Игрок матча: Баха"
+        },
+        {
+          "kind": "hat_trick",
+          "player": "baha_363636",
+          "en": "Hat-trick: Baha",
+          "ru": "Хет-трик: Баха",
+          "value": 3
+        },
+        {
+          "kind": "perfect_10",
+          "player": "baha_363636",
+          "en": "Perfect 10: Baha",
+          "ru": "Идеальная 10: Баха",
+          "value": 10.0
+        },
+        {
+          "kind": "late_join",
+          "player": "endy_koala",
+          "en": "Andy (Tomáš Toman) joined around 47'",
+          "ru": "Энди (Томаш Томан) подключился примерно на 47-й минуте",
+          "value": 47
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 4 matches in a row",
+          "ru": "Zestion забивает 4 матча подряд",
+          "value": 4
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11166,6 +11555,39 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-29T21:39:10+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "talismanvik",
+          "en": "Man of the match: Pessi",
+          "ru": "Игрок матча: Песси"
+        },
+        {
+          "kind": "opponent_quit",
+          "player": null,
+          "en": "Opponent quit around 29', real score 3:0",
+          "ru": "Соперник вышел из матча примерно на 29-й минуте, реальный счёт 3:0",
+          "value": {
+            "minute": 29,
+            "score": "3:0"
+          }
+        },
+        {
+          "kind": "clean_sheet",
+          "player": null,
+          "en": "Clean sheet (3:0)",
+          "ru": "Сухой матч (3:0)",
+          "value": "3:0"
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 3 matches in a row",
+          "ru": "Zestion забивает 3 матча подряд",
+          "value": 3
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11246,6 +11668,16 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-29T21:17:00+01:00",
+      "events": [
+        {
+          "kind": "late_join",
+          "player": "Farhad_22M",
+          "en": "Farhad joined around 14'",
+          "ru": "Фархад подключился примерно на 14-й минуте",
+          "value": 14
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11329,6 +11761,39 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-29T20:59:03+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "X_BlackHorse_X",
+          "en": "Man of the match: Rauf (coach)",
+          "ru": "Игрок матча: Рауф (тренер)"
+        },
+        {
+          "kind": "brace",
+          "player": "X_BlackHorse_X",
+          "en": "Brace: Rauf (coach)",
+          "ru": "Дубль: Рауф (тренер)",
+          "value": 2
+        },
+        {
+          "kind": "opponent_quit",
+          "player": null,
+          "en": "Opponent quit around 22', real score 2:0",
+          "ru": "Соперник вышел из матча примерно на 22-й минуте, реальный счёт 2:0",
+          "value": {
+            "minute": 22,
+            "score": "2:0"
+          }
+        },
+        {
+          "kind": "clean_sheet",
+          "player": null,
+          "en": "Clean sheet (2:0)",
+          "ru": "Сухой матч (2:0)",
+          "value": "2:0"
+        }
+      ],
       "players": [
         {
           "gamertag": "endy_koala",
@@ -11396,6 +11861,19 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-29T20:52:15+01:00",
+      "events": [
+        {
+          "kind": "we_quit",
+          "player": null,
+          "en": "We quit around 63', real score 0:4",
+          "ru": "Мы вышли из матча примерно на 63-й минуте, реальный счёт 0:4",
+          "value": {
+            "minute": 63,
+            "score": "0:4"
+          }
+        }
+      ],
       "players": [
         {
           "gamertag": "endy_koala",
@@ -11476,6 +11954,30 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-29T20:36:06+01:00",
+      "events": [
+        {
+          "kind": "brace",
+          "player": "X_BlackHorse_X",
+          "en": "Brace: Rauf (coach)",
+          "ru": "Дубль: Рауф (тренер)",
+          "value": 2
+        },
+        {
+          "kind": "late_join",
+          "player": "baha_363636",
+          "en": "Baha joined around 63'",
+          "ru": "Баха подключился примерно на 63-й минуте",
+          "value": 63
+        },
+        {
+          "kind": "losing_streak_broken",
+          "player": null,
+          "en": "Losing run of 2 ended",
+          "ru": "Серия из 2 поражений прервана",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "endy_koala",
@@ -11559,6 +12061,54 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-29T00:00:24+01:00",
+      "events": [
+        {
+          "kind": "red_card",
+          "player": "talismanvik",
+          "en": "Red card: Pessi",
+          "ru": "Красная карточка: Песси",
+          "value": 1
+        },
+        {
+          "kind": "we_quit",
+          "player": null,
+          "en": "We quit around 75', real score 1:3",
+          "ru": "Мы вышли из матча примерно на 75-й минуте, реальный счёт 1:3",
+          "value": {
+            "minute": 75,
+            "score": "1:3"
+          }
+        },
+        {
+          "kind": "left_early",
+          "player": "Farhad_22M",
+          "en": "Farhad left early around 72'",
+          "ru": "Фархад ушёл досрочно, примерно на 72-й минуте",
+          "value": 72
+        },
+        {
+          "kind": "left_early",
+          "player": "endy_koala",
+          "en": "Andy (Tomáš Toman) left early around 62'",
+          "ru": "Энди (Томаш Томан) ушёл досрочно, примерно на 62-й минуте",
+          "value": 62
+        },
+        {
+          "kind": "left_early",
+          "player": "baha_363636",
+          "en": "Baha left early around 71'",
+          "ru": "Баха ушёл досрочно, примерно на 71-й минуте",
+          "value": 71
+        },
+        {
+          "kind": "unattributed_goals",
+          "player": null,
+          "en": "1 goal without a known scorer",
+          "ru": "1 гол без известного автора",
+          "value": 1
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11658,6 +12208,26 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-28T23:32:14+01:00",
+      "events": [
+        {
+          "kind": "we_quit",
+          "player": null,
+          "en": "We quit around 46', real score 0:3",
+          "ru": "Мы вышли из матча примерно на 46-й минуте, реальный счёт 0:3",
+          "value": {
+            "minute": 46,
+            "score": "0:3"
+          }
+        },
+        {
+          "kind": "left_early",
+          "player": "endy_koala",
+          "en": "Andy (Tomáš Toman) left early around 44'",
+          "ru": "Энди (Томаш Томан) ушёл досрочно, примерно на 44-й минуте",
+          "value": 44
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11738,6 +12308,36 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-28T23:18:05+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "talismanvik",
+          "en": "Man of the match: Pessi",
+          "ru": "Игрок матча: Песси"
+        },
+        {
+          "kind": "left_early",
+          "player": "X_BlackHorse_X",
+          "en": "Rauf (coach) left early around 59'",
+          "ru": "Рауф (тренер) ушёл досрочно, примерно на 59-й минуте",
+          "value": 59
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 3 matches in a row",
+          "ru": "Zestion забивает 3 матча подряд",
+          "value": 3
+        },
+        {
+          "kind": "unattributed_goals",
+          "player": null,
+          "en": "2 goals without a known scorer",
+          "ru": "2 гола без известного автора",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11818,6 +12418,23 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-28T22:59:25+01:00",
+      "events": [
+        {
+          "kind": "red_card",
+          "player": "talismanvik",
+          "en": "Red card: Pessi",
+          "ru": "Красная карточка: Песси",
+          "value": 1
+        },
+        {
+          "kind": "brace",
+          "player": "baha_363636",
+          "en": "Brace: Baha",
+          "ru": "Дубль: Баха",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -11898,6 +12515,48 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-28T21:11:55+01:00",
+      "events": [
+        {
+          "kind": "red_card",
+          "player": "X_BlackHorse_X",
+          "en": "Red card: Rauf (coach)",
+          "ru": "Красная карточка: Рауф (тренер)",
+          "value": 1
+        },
+        {
+          "kind": "hat_trick",
+          "player": "X_BlackHorse_X",
+          "en": "Rauf (coach): 4 goals",
+          "ru": "Рауф (тренер): 4 гола",
+          "value": 4
+        },
+        {
+          "kind": "brace",
+          "player": "talismanvik",
+          "en": "Brace: Pessi",
+          "ru": "Дубль: Песси",
+          "value": 2
+        },
+        {
+          "kind": "biggest_win",
+          "player": null,
+          "en": "New record: biggest win 6:3",
+          "ru": "Новый рекорд: крупнейшая победа 6:3",
+          "value": {
+            "margin": 3,
+            "previous": 2,
+            "score": "6:3"
+          }
+        },
+        {
+          "kind": "losing_streak_broken",
+          "player": null,
+          "en": "Losing run of 3 ended",
+          "ru": "Серия из 3 поражений прервана",
+          "value": 3
+        }
+      ],
       "players": [
         {
           "gamertag": "talismanvik",
@@ -11965,6 +12624,19 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-28T20:51:54+01:00",
+      "events": [
+        {
+          "kind": "we_quit",
+          "player": null,
+          "en": "We quit around 58', real score 0:3",
+          "ru": "Мы вышли из матча примерно на 58-й минуте, реальный счёт 0:3",
+          "value": {
+            "minute": 58,
+            "score": "0:3"
+          }
+        }
+      ],
       "players": [
         {
           "gamertag": "talismanvik",
@@ -12032,6 +12704,19 @@
       ],
       "actual_score_source": "ea_score_field",
       "quit_reason": null,
+      "played_at": "2026-12-28T20:37:58+01:00",
+      "events": [
+        {
+          "kind": "we_quit",
+          "player": null,
+          "en": "We quit around 31', real score 0:3",
+          "ru": "Мы вышли из матча примерно на 31-й минуте, реальный счёт 0:3",
+          "value": {
+            "minute": 31,
+            "score": "0:3"
+          }
+        }
+      ],
       "players": [
         {
           "gamertag": "talismanvik",
@@ -12096,6 +12781,37 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-28T20:25:06+01:00",
+      "events": [
+        {
+          "kind": "red_card",
+          "player": "talismanvik",
+          "en": "Red card: Pessi",
+          "ru": "Красная карточка: Песси",
+          "value": 1
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 3 matches in a row",
+          "ru": "Zestion забивает 3 матча подряд",
+          "value": 3
+        },
+        {
+          "kind": "scoring_streak",
+          "player": "talismanvik",
+          "en": "Pessi scored in 3 of his matches in a row",
+          "ru": "Песси забивает 3 матча подряд",
+          "value": 3
+        },
+        {
+          "kind": "winning_streak_broken",
+          "player": null,
+          "en": "Winning run of 2 ended",
+          "ru": "Серия из 2 побед прервана",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "talismanvik",
@@ -12144,6 +12860,22 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-28T20:03:57+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "baha_363636",
+          "en": "Man of the match: Baha",
+          "ru": "Игрок матча: Баха"
+        },
+        {
+          "kind": "hat_trick",
+          "player": "baha_363636",
+          "en": "Hat-trick: Baha",
+          "ru": "Хет-трик: Баха",
+          "value": 3
+        }
+      ],
       "players": [
         {
           "gamertag": "talismanvik",
@@ -12208,6 +12940,29 @@
       "actual_score": null,
       "actual_score_source": null,
       "quit_reason": null,
+      "played_at": "2026-12-27T23:42:03+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "talismanvik",
+          "en": "Man of the match: Pessi",
+          "ru": "Игрок матча: Песси"
+        },
+        {
+          "kind": "red_card",
+          "player": "talismanvik",
+          "en": "Red card: Pessi",
+          "ru": "Красная карточка: Песси",
+          "value": 1
+        },
+        {
+          "kind": "brace",
+          "player": "talismanvik",
+          "en": "Brace: Pessi",
+          "ru": "Дубль: Песси",
+          "value": 2
+        }
+      ],
       "players": [
         {
           "gamertag": "Farhad_22M",
@@ -12291,5 +13046,13 @@
         }
       ]
     }
-  ]
+  ],
+  "data_as_of": "2026-12-30T20:41:14+01:00",
+  "latest_match": {
+    "matchId": "295352713350319",
+    "timestamp": "2026-12-30T20:26:12+01:00",
+    "opponent": "FantaCalcio",
+    "score": "5:4"
+  },
+  "match_count": 26
 }

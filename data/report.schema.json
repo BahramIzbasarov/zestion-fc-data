@@ -1,5 +1,5 @@
 {
- "generated_at": "str",
+ "generated_at": "str: ISO 8601 regeneration time, Europe/Prague",
  "club_id": "str",
  "archive": {
   "matches": "int",
@@ -529,6 +529,7 @@
    "comeback": "...",
    "joined_late": "...",
    "players": "...",
+   "played_at": "str: ISO 8601 played-at time, Europe/Prague",
    "actual_score": "...",
    "actual_score_source": "...",
    "rage_quit": "...",
@@ -547,7 +548,58 @@
    "actual_score": "...",
    "actual_score_source": "...",
    "quit_reason": "...",
+   "played_at": "str: ISO 8601 played-at time, Europe/Prague",
+   "events": [
+    {
+     "kind": "str: one of _files.events.kinds",
+     "player": "str | null: EA gamertag; null for a team event",
+     "en": "str",
+     "ru": "str",
+     "value": "optional: number, string or object, depending on kind"
+    }
+   ],
    "players": "..."
   }
- ]
+ ],
+ "data_as_of": "str: ISO 8601, Europe/Prague. Time the published content last changed. Unchanged polls keep the previous value; this is not the time of the last EA poll.",
+ "latest_match": {
+  "matchId": "str",
+  "timestamp": "str: ISO 8601 played-at time, Europe/Prague",
+  "opponent": "str",
+  "score": "str: Zestion:opponent, e.g. 5:4; real score at abandonment for DNF matches"
+ },
+ "match_count": "int: number of archived matches",
+ "_files": {
+  "reactions.json": {
+   "<matchId>": {
+    "matchId": "str: EA match ID; same as the object key",
+    "en": "str: English report; may contain Markdown",
+    "ru": "str: Russian report; may contain Markdown",
+    "written_at": "str: ISO 8601, Europe/Prague; original chat time for recovered reports, otherwise file modification time",
+    "card": "optional str: local card filename; card images are not published in this repository"
+   }
+  },
+  "events": {
+   "location": "report.json matches[].events",
+   "kinds": {
+    "hat_trick": "value: goals (>=3)",
+    "brace": "value: 2",
+    "perfect_10": "value: 10.0",
+    "motm": "no value",
+    "red_card": "value: red cards",
+    "clean_sheet": "value: real score",
+    "biggest_win": "value: {margin, previous, score}; official score, strictly beats previous wins",
+    "biggest_loss": "value: {margin, previous, score}; real score, strictly beats previous losses",
+    "opponent_quit": "value: {minute, score}; minute is estimated or null",
+    "we_quit": "value: {minute, score}; real score; minute is estimated or null",
+    "left_early": "value: estimated minute",
+    "late_join": "value: estimated joining minute; not a departure",
+    "scoring_streak": "value: consecutive matches scored (>=3); player null for the team",
+    "losing_streak_broken": "value: previous losses (>=2)",
+    "winning_streak_broken": "value: previous wins (>=2)",
+    "unattributed_goals": "value: goals without a known scorer",
+    "comeback": "no value; only from an explicit manual override"
+   }
+  }
+ }
 }

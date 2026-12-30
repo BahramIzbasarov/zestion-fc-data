@@ -1,5 +1,5 @@
 # Zestion FC: stats
-_Generated 2026-12-30T20:35:41+01:00 (Prague). Matches in archive: 26._
+_Generated 2026-12-30T20:41:14+01:00 (Prague). Matches in archive: 26._
 
 ## Season and form
 - All archived: 26 matches: 7 wins, 1 draw, 9 losses, 6 DNF losses (we quit), 3 wins by opponent DNF.

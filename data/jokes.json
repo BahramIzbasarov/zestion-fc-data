@@ -2,7 +2,7 @@
   "version": 1,
   "cooldown_recaps": 5,
   "created": "2026-12-29T22:12:34+01:00",
-  "updated": "2026-12-30T20:17:34+01:00",
+  "updated": "2026-12-30T20:38:12+01:00",
   "note": "Running gags. recaps[] is the ordered list of posted recaps; a gag/trait/phrase used in any of the last cooldown_recaps recaps is on cooldown. See pipeline/README.md.",
   "subjects": {
     "pessi": {
@@ -1118,9 +1118,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26",
+          "at": "2026-12-30T20:38:12+01:00"
+        }
+      ]
     },
     {
       "id": "baha-late-01",
@@ -1133,9 +1144,21 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26",
+          "at": "2026-12-30T20:38:09+01:00",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        }
+      ]
     },
     {
       "id": "baha-late-02",
@@ -1307,11 +1330,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 10,
-        "matchId": "293170502340091",
-        "date": "30.12.2026 00:14"
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 10,
@@ -1319,6 +1342,13 @@
           "date": "30.12.2026 00:14",
           "at": "2026-12-30T00:23:11+01:00",
           "note": "legendary card Baha hat-trick, 2-man squad, 4:5 loss"
+        },
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26",
+          "at": "2026-12-30T20:38:09+01:00",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
         }
       ]
     },
@@ -2086,6 +2116,67 @@
         "only one side brought a back line",
         "IN LOVING MEMORY OF OUR DEFENSE"
       ]
+    },
+    {
+      "n": 16,
+      "matchId": "295352713350319",
+      "date": "30.12.2026 20:26",
+      "opponent": "FantaCalcio",
+      "score": "5:4",
+      "recorded_at": "2026-12-30T20:38:09+01:00",
+      "gags": [
+        "baha-late-01",
+        "club-finish-02",
+        "baha-look-02"
+      ],
+      "trait_uses": [
+        {
+          "subject": "pessi",
+          "trait": "shot efficiency",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "rauf",
+          "trait": "tackle volume",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "rauf",
+          "trait": "harsh EA rating",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "toman",
+          "trait": "first to leave",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "farhad",
+          "trait": "ghost",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "baha",
+          "trait": "sleepy ponytail",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "baha",
+          "trait": "white gloves",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "subject": "rat",
+          "trait": "party hat",
+          "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        }
+      ],
+      "phrases": [
+        "The card printer had to change to gold ink",
+        "knocking on every door in the street",
+        "He demands a recount",
+        "The Rat put away the black tie and took out the party hat"
+      ]
     }
   ],
   "phrases": [
@@ -2774,6 +2865,74 @@
           "recap": 15,
           "matchId": "295480398140059",
           "date": "30.12.2026 20:05"
+        }
+      ]
+    },
+    {
+      "phrase": "The card printer had to change to gold ink",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
+      },
+      "history": [
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26"
+        }
+      ]
+    },
+    {
+      "phrase": "knocking on every door in the street",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
+      },
+      "history": [
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26"
+        }
+      ]
+    },
+    {
+      "phrase": "He demands a recount",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
+      },
+      "history": [
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26"
+        }
+      ]
+    },
+    {
+      "phrase": "The Rat put away the black tie and took out the party hat",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 16,
+        "matchId": "295352713350319",
+        "date": "30.12.2026 20:26"
+      },
+      "history": [
+        {
+          "recap": 16,
+          "matchId": "295352713350319",
+          "date": "30.12.2026 20:26"
         }
       ]
     }
