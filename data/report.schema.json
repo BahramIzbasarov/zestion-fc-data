@@ -369,8 +369,8 @@
    "userResult": "...",
    "match_clock_end": "...",
    "status": "...",
-   "left_minute": "...",
-   "joined_minute": "..."
+   "joined_minute": "...",
+   "left_minute": "..."
   }
  ],
  "participation": [
@@ -388,8 +388,8 @@
    "userResult": "...",
    "match_clock_end": "...",
    "status": "...",
-   "left_minute": "...",
-   "joined_minute": "..."
+   "joined_minute": "...",
+   "left_minute": "..."
   }
  ],
  "narrative": {
@@ -399,6 +399,7 @@
     "en": "...",
     "ru": "...",
     "streak": "...",
+    "award": "...",
     "priority": "..."
    }
   ],
@@ -407,7 +408,8 @@
     "kind": "...",
     "en": "...",
     "ru": "...",
-    "streak": "..."
+    "streak": "...",
+    "award": "..."
    }
   ],
   "team_streaks": {
@@ -525,13 +527,13 @@
    "scorers": "...",
    "wasteful": "...",
    "comeback": "...",
+   "joined_late": "...",
    "players": "...",
    "actual_score": "...",
    "actual_score_source": "...",
    "rage_quit": "...",
    "recovered_players": "...",
-   "left_early": "...",
-   "joined_late": "..."
+   "left_early": "..."
   }
  ],
  "matches": [
