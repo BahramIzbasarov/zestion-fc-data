@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T20:03:35+01:00",
+  "generated_at": "2026-12-30T20:15:41+01:00",
   "club_id": "1655042",
   "archive": {
-    "matches": 24,
+    "matches": 25,
     "wins": 6,
     "draws": 1,
-    "losses": 8,
+    "losses": 9,
     "dnf_losses": 6,
     "dnf_wins": 3,
-    "goals_for_completed": 48,
-    "goals_against_completed": 55,
+    "goals_for_completed": 49,
+    "goals_against_completed": 59,
     "dnf_actual_goals_for": 12,
     "dnf_actual_goals_against": 22,
     "our_dnf_actual_goals_for": 2,
@@ -22,18 +22,18 @@
   "full_match_seconds_observed": [
     5500,
     5617,
-    5560
+    5561
   ],
   "season": {
     "all_archived": {
-      "matches": 24,
+      "matches": 25,
       "wins": 6,
       "draws": 1,
-      "losses": 8,
+      "losses": 9,
       "dnf_losses": 6,
       "dnf_wins": 3,
-      "goals_for_completed": 48,
-      "goals_against_completed": 55,
+      "goals_for_completed": 49,
+      "goals_against_completed": 59,
       "dnf_actual_goals_for": 12,
       "dnf_actual_goals_against": 22,
       "our_dnf_actual_goals_for": 2,
@@ -44,14 +44,14 @@
     "by_type": {
       "league": {
         "all_archived": {
-          "matches": 24,
+          "matches": 25,
           "wins": 6,
           "draws": 1,
-          "losses": 8,
+          "losses": 9,
           "dnf_losses": 6,
           "dnf_wins": 3,
-          "goals_for_completed": 48,
-          "goals_against_completed": 55,
+          "goals_for_completed": 49,
+          "goals_against_completed": 59,
           "dnf_actual_goals_for": 12,
           "dnf_actual_goals_against": 22,
           "our_dnf_actual_goals_for": 2,
@@ -63,19 +63,20 @@
           "matches": 10,
           "wins": 2,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "dnf_losses": 1,
-          "dnf_wins": 2,
-          "goals_for_completed": 23,
-          "goals_against_completed": 30,
-          "dnf_actual_goals_for": 9,
+          "dnf_wins": 1,
+          "goals_for_completed": 24,
+          "goals_against_completed": 34,
+          "dnf_actual_goals_for": 6,
           "dnf_actual_goals_against": 6,
           "our_dnf_actual_goals_for": 1,
           "our_dnf_actual_goals_against": 6,
-          "opp_dnf_actual_goals_for": 8,
+          "opp_dnf_actual_goals_for": 5,
           "opp_dnf_actual_goals_against": 0
         },
         "last_10_sequence": [
+          "loss",
           "dnf_win",
           "dnf_loss",
           "loss",
@@ -84,8 +85,7 @@
           "win",
           "loss",
           "loss",
-          "win",
-          "dnf_win"
+          "win"
         ]
       }
     },
@@ -93,27 +93,27 @@
       "matches": 10,
       "wins": 2,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "dnf_losses": 1,
-      "dnf_wins": 2,
-      "goals_for_completed": 23,
-      "goals_against_completed": 30,
-      "dnf_actual_goals_for": 9,
+      "dnf_wins": 1,
+      "goals_for_completed": 24,
+      "goals_against_completed": 34,
+      "dnf_actual_goals_for": 6,
       "dnf_actual_goals_against": 6,
       "our_dnf_actual_goals_for": 1,
       "our_dnf_actual_goals_against": 6,
-      "opp_dnf_actual_goals_for": 8,
+      "opp_dnf_actual_goals_for": 5,
       "opp_dnf_actual_goals_against": 0
     },
     "last_10_completed": {
       "matches": 10,
-      "wins": 3,
+      "wins": 2,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "dnf_losses": 0,
       "dnf_wins": 0,
-      "goals_for_completed": 29,
-      "goals_against_completed": 38,
+      "goals_for_completed": 28,
+      "goals_against_completed": 41,
       "dnf_actual_goals_for": 0,
       "dnf_actual_goals_against": 0,
       "our_dnf_actual_goals_for": 0,
@@ -121,8 +121,17 @@
       "opp_dnf_actual_goals_for": 0,
       "opp_dnf_actual_goals_against": 0
     },
-    "last_10_completed_form": "LLLWLLWLDW",
+    "last_10_completed_form": "LLLLWLLWLD",
     "last_10_completed_list": [
+      {
+        "matchId": "295480398140059",
+        "date": "30.12.2026 20:05",
+        "type": "league",
+        "opponent": "Emekli Spor",
+        "kind": "loss",
+        "score": "1:4",
+        "actual_score": null
+      },
       {
         "matchId": "294920693260050",
         "date": "30.12.2026 18:00",
@@ -202,15 +211,6 @@
         "opponent": "GIrthMasters",
         "kind": "draw",
         "score": "3:3",
-        "actual_score": null
-      },
-      {
-        "matchId": "289678758130383",
-        "date": "28.12.2026 23:18",
-        "type": "league",
-        "opponent": "fcrsz",
-        "kind": "win",
-        "score": "2:1",
         "actual_score": null
       }
     ],
@@ -321,21 +321,21 @@
         "en": "Viktor (Pessi)",
         "ru": "Виктор (Pessi)"
       },
-      "games": 21,
+      "games": 22,
       "dnf_games": 9,
       "recovered_games": 4,
       "override_games": 0,
       "goals": 15,
-      "assists": 10,
-      "avg_rating": 7.57,
-      "passes_made": 323,
-      "pass_attempts": 418,
-      "pass_pct": 77.3,
-      "shots": 67,
-      "shot_conversion_pct": 22.4,
-      "tackles_made": 23,
-      "tackle_attempts": 106,
-      "tackle_pct": 21.7,
+      "assists": 11,
+      "avg_rating": 7.53,
+      "passes_made": 342,
+      "pass_attempts": 439,
+      "pass_pct": 77.9,
+      "shots": 71,
+      "shot_conversion_pct": 21.1,
+      "tackles_made": 25,
+      "tackle_attempts": 110,
+      "tackle_pct": 22.7,
       "red_cards": 4,
       "motm": 4
     },
@@ -345,21 +345,21 @@
         "en": "Rauf (coach)",
         "ru": "Рауф (тренер)"
       },
-      "games": 20,
+      "games": 21,
       "dnf_games": 7,
       "recovered_games": 6,
       "override_games": 0,
-      "goals": 11,
+      "goals": 12,
       "assists": 17,
-      "avg_rating": 6.58,
-      "passes_made": 521,
-      "pass_attempts": 645,
-      "pass_pct": 80.8,
-      "shots": 30,
-      "shot_conversion_pct": 36.7,
-      "tackles_made": 74,
-      "tackle_attempts": 236,
-      "tackle_pct": 31.4,
+      "avg_rating": 6.56,
+      "passes_made": 589,
+      "pass_attempts": 739,
+      "pass_pct": 79.7,
+      "shots": 31,
+      "shot_conversion_pct": 38.7,
+      "tackles_made": 83,
+      "tackle_attempts": 257,
+      "tackle_pct": 32.3,
       "red_cards": 1,
       "motm": 1
     },
@@ -417,21 +417,21 @@
         "en": "Andy (Tomáš Toman)",
         "ru": "Энди (Томаш Томан)"
       },
-      "games": 10,
+      "games": 11,
       "dnf_games": 5,
       "recovered_games": 3,
       "override_games": 0,
       "goals": 3,
       "assists": 1,
-      "avg_rating": 7.67,
-      "passes_made": 71,
-      "pass_attempts": 97,
-      "pass_pct": 73.2,
+      "avg_rating": 7.72,
+      "passes_made": 92,
+      "pass_attempts": 125,
+      "pass_pct": 73.6,
       "shots": 9,
       "shot_conversion_pct": 33.3,
-      "tackles_made": 20,
-      "tackle_attempts": 51,
-      "tackle_pct": 39.2,
+      "tackles_made": 23,
+      "tackle_attempts": 57,
+      "tackle_pct": 40.4,
       "red_cards": 0,
       "motm": 1
     },
@@ -491,21 +491,21 @@
         "en": "Rauf (coach)",
         "ru": "Рауф (тренер)"
       },
-      "games": 13,
+      "games": 14,
       "dnf_games": 0,
       "recovered_games": 2,
       "override_games": 0,
-      "goals": 7,
+      "goals": 8,
       "assists": 14,
-      "avg_rating": 6.45,
-      "passes_made": 476,
-      "pass_attempts": 585,
-      "pass_pct": 81.4,
-      "shots": 25,
-      "shot_conversion_pct": 28.0,
-      "tackles_made": 67,
-      "tackle_attempts": 216,
-      "tackle_pct": 31.0,
+      "avg_rating": 6.43,
+      "passes_made": 544,
+      "pass_attempts": 679,
+      "pass_pct": 80.1,
+      "shots": 26,
+      "shot_conversion_pct": 30.8,
+      "tackles_made": 76,
+      "tackle_attempts": 237,
+      "tackle_pct": 32.1,
       "red_cards": 1,
       "motm": 0
     },
@@ -515,21 +515,21 @@
         "en": "Viktor (Pessi)",
         "ru": "Виктор (Pessi)"
       },
-      "games": 12,
+      "games": 13,
       "dnf_games": 0,
       "recovered_games": 0,
       "override_games": 0,
       "goals": 10,
-      "assists": 7,
-      "avg_rating": 7.8,
-      "passes_made": 234,
-      "pass_attempts": 306,
-      "pass_pct": 76.5,
-      "shots": 52,
-      "shot_conversion_pct": 19.2,
-      "tackles_made": 16,
-      "tackle_attempts": 85,
-      "tackle_pct": 18.8,
+      "assists": 8,
+      "avg_rating": 7.72,
+      "passes_made": 253,
+      "pass_attempts": 327,
+      "pass_pct": 77.4,
+      "shots": 56,
+      "shot_conversion_pct": 17.9,
+      "tackles_made": 18,
+      "tackle_attempts": 89,
+      "tackle_pct": 20.2,
       "red_cards": 3,
       "motm": 2
     },
@@ -587,21 +587,21 @@
         "en": "Andy (Tomáš Toman)",
         "ru": "Энди (Томаш Томан)"
       },
-      "games": 5,
+      "games": 6,
       "dnf_games": 0,
       "recovered_games": 0,
       "override_games": 0,
       "goals": 3,
       "assists": 0,
-      "avg_rating": 7.94,
-      "passes_made": 53,
-      "pass_attempts": 69,
-      "pass_pct": 76.8,
+      "avg_rating": 7.98,
+      "passes_made": 74,
+      "pass_attempts": 97,
+      "pass_pct": 76.3,
       "shots": 8,
       "shot_conversion_pct": 37.5,
-      "tackles_made": 11,
-      "tackle_attempts": 36,
-      "tackle_pct": 30.6,
+      "tackles_made": 14,
+      "tackle_attempts": 42,
+      "tackle_pct": 33.3,
       "red_cards": 0,
       "motm": 1
     },
@@ -1216,10 +1216,10 @@
   "opponents": {
     "threshold": 75,
     "threshold_note": "stronger: opponent skillRating more than 75 above ours; weaker: more than 75 below; similar otherwise. 75 is about 5% of our rating (1462) and separates the cluster of opponents within ~30 points of us from the group 88+ points above.",
-    "our_skill_rating_latest": 1430,
-    "our_snapshot_latest_at": "2026-12-30T19:53:00+01:00",
+    "our_skill_rating_latest": 1410,
+    "our_snapshot_latest_at": "2026-12-30T20:15:00+01:00",
     "snapshots_available": {
-      "1655042": 5,
+      "1655042": 6,
       "102983": 1,
       "1477438": 1,
       "1837845": 1,
@@ -1241,11 +1241,11 @@
       "1174444": 1,
       "2730194": 1
     },
-    "approximate_matches": 14,
+    "approximate_matches": 15,
     "division_note": "EA overallStats and clubs/info have no current division field; bestDivision is the best division ever reached.",
     "distribution": {
       "matches_rated": 20,
-      "matches_unrated": 4,
+      "matches_unrated": 5,
       "stronger": 7,
       "similar": 12,
       "weaker": 1,
@@ -2061,6 +2061,41 @@
         }
       },
       {
+        "opponent_id": "17310",
+        "opponent": "Emekli Spor",
+        "opponent_skill_rating": null,
+        "our_skill_rating": 1410,
+        "rating_gap": null,
+        "band": "unknown",
+        "best_division": null,
+        "matches": [
+          {
+            "matchId": "295480398140059",
+            "date": "30.12.2026 20:05",
+            "result": "loss",
+            "score": "1:4",
+            "actual_score": null
+          }
+        ],
+        "record": {
+          "matches": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "our_dnf_quits": 0,
+          "opponent_dnf_quits": 0,
+          "completed": 1,
+          "goals_for_completed": 1,
+          "goals_against_completed": 4,
+          "dnf_actual_goals_for": 0,
+          "dnf_actual_goals_against": 0,
+          "our_quit_rate_pct": 0.0,
+          "points": 0,
+          "points_per_match": 0.0,
+          "points_per_match_incl_dnf_as_loss": 0.0
+        }
+      },
+      {
         "opponent_id": "3014045",
         "opponent": "Fc SCHERLI",
         "opponent_skill_rating": null,
@@ -2202,6 +2237,25 @@
       }
     ],
     "matches": [
+      {
+        "matchId": "295480398140059",
+        "date": "30.12.2026 20:05",
+        "type": "league",
+        "opponent": "Emekli Spor",
+        "opponent_id": "17310",
+        "result": "loss",
+        "score": "1:4",
+        "actual_score": null,
+        "our_skill_rating": 1410,
+        "opponent_skill_rating": null,
+        "rating_gap": null,
+        "band": "unknown",
+        "opponent_best_division": null,
+        "opponent_snapshot_at": null,
+        "opponent_snapshot_offset_hours": null,
+        "our_snapshot_at": "2026-12-30T20:15:00+01:00",
+        "approximate": true
+      },
       {
         "matchId": "295326623580470",
         "date": "30.12.2026 19:46",
@@ -4704,6 +4758,157 @@
     "ru": "все матчи архива"
   },
   "highlights": [
+    {
+      "matchId": "295480398140059",
+      "date": "30.12.2026 20:05",
+      "type": "league",
+      "opponent": "Emekli Spor",
+      "result": "loss",
+      "ea_score": "1:4",
+      "facts": [
+        {
+          "kind": "header"
+        },
+        {
+          "kind": "top",
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "rating": 8.2,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "kind": "worst",
+          "name": {
+            "en": "Rauf (coach)",
+            "ru": "Рауф (тренер)"
+          },
+          "rating": 6.2
+        },
+        {
+          "kind": "scorers",
+          "players": [
+            {
+              "name": {
+                "en": "Rauf (coach)",
+                "ru": "Рауф (тренер)"
+              },
+              "goals": 1,
+              "source": "ea"
+            }
+          ]
+        },
+        {
+          "kind": "wasteful",
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "shots": 4
+        }
+      ],
+      "top_performer": {
+        "name": {
+          "en": "Andy (Tomáš Toman)",
+          "ru": "Энди (Томаш Томан)"
+        },
+        "rating": 8.2,
+        "goals": 0,
+        "assists": 0
+      },
+      "worst_rating": {
+        "name": {
+          "en": "Rauf (coach)",
+          "ru": "Рауф (тренер)"
+        },
+        "rating": 6.2
+      },
+      "motm": [],
+      "red_cards": [],
+      "zero_pass_players": [],
+      "hat_tricks": [],
+      "scorers": [
+        {
+          "name": {
+            "en": "Rauf (coach)",
+            "ru": "Рауф (тренер)"
+          },
+          "goals": 1,
+          "source": "ea"
+        }
+      ],
+      "wasteful": [
+        {
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "shots": 4
+        }
+      ],
+      "comeback": null,
+      "players": [
+        {
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "gamertag": "endy_koala",
+          "source": "ea",
+          "secondsPlayed": 5577,
+          "rating": 8.2,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passesmade": 21,
+          "passattempts": 28,
+          "tacklesmade": 3,
+          "tackleattempts": 6,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "gamertag": "talismanvik",
+          "source": "ea",
+          "secondsPlayed": 5577,
+          "rating": 6.8,
+          "goals": 0,
+          "assists": 1,
+          "shots": 4,
+          "passesmade": 19,
+          "passattempts": 21,
+          "tacklesmade": 2,
+          "tackleattempts": 4,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Rauf (coach)",
+            "ru": "Рауф (тренер)"
+          },
+          "gamertag": "X_BlackHorse_X",
+          "source": "ea",
+          "secondsPlayed": 5577,
+          "rating": 6.2,
+          "goals": 1,
+          "assists": 0,
+          "shots": 1,
+          "passesmade": 68,
+          "passattempts": 94,
+          "tacklesmade": 9,
+          "tackleattempts": 21,
+          "mom": 0,
+          "redcards": 0
+        }
+      ]
+    },
     {
       "matchId": "295326623580470",
       "date": "30.12.2026 19:46",
@@ -9517,6 +9722,70 @@
     }
   ],
   "matches": [
+    {
+      "matchId": "295480398140059",
+      "date": "30.12.2026 20:05",
+      "type": "league",
+      "opponent": "Emekli Spor",
+      "result": "loss",
+      "ea_score": [
+        1,
+        4
+      ],
+      "actual_score": null,
+      "actual_score_source": null,
+      "quit_reason": null,
+      "players": [
+        {
+          "gamertag": "endy_koala",
+          "source": "ea",
+          "secondsPlayed": 5577,
+          "rating": 8.2,
+          "userResult": "0",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passesmade": 21,
+          "passattempts": 28,
+          "tacklesmade": 3,
+          "tackleattempts": 6,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "talismanvik",
+          "source": "ea",
+          "secondsPlayed": 5577,
+          "rating": 6.8,
+          "userResult": "0",
+          "goals": 0,
+          "assists": 1,
+          "shots": 4,
+          "passesmade": 19,
+          "passattempts": 21,
+          "tacklesmade": 2,
+          "tackleattempts": 4,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "X_BlackHorse_X",
+          "source": "ea",
+          "secondsPlayed": 5577,
+          "rating": 6.2,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 0,
+          "shots": 1,
+          "passesmade": 68,
+          "passattempts": 94,
+          "tacklesmade": 9,
+          "tackleattempts": 21,
+          "mom": 0,
+          "redcards": 0
+        }
+      ]
+    },
     {
       "matchId": "295326623580470",
       "date": "30.12.2026 19:46",

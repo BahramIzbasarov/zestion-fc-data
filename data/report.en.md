@@ -1,10 +1,11 @@
 # Zestion FC: stats
-_Generated 2026-12-30T20:03:35+01:00 (Prague). Matches in archive: 24._
+_Generated 2026-12-30T20:15:41+01:00 (Prague). Matches in archive: 25._
 
 ## Season and form
-- All archived: 24 matches: 6 wins, 1 draw, 8 losses, 6 DNF losses (we quit), 3 wins by opponent DNF.
-- Last 10 (league): 2 wins, 0 draws, 5 losses, 1 DNF loss, 2 by opponent DNF. Goals in completed matches: 23:30.
-- Last 10 completed: form LLLWLLWLDW (3W 1D 6L), goals 29:38.
+- All archived: 25 matches: 6 wins, 1 draw, 9 losses, 6 DNF losses (we quit), 3 wins by opponent DNF.
+- Last 10 (league): 2 wins, 0 draws, 6 losses, 1 DNF loss, 1 by opponent DNF. Goals in completed matches: 24:34.
+- Last 10 completed: form LLLLWLLWLD (2W 1D 7L), goals 28:41.
+  - 30.12.2026 20:05 league vs Emekli Spor: 1:4 (loss)
   - 30.12.2026 18:00 league vs Les Brodz: 3:7 (loss)
   - 30.12.2026 17:38 league vs Anemerim: 2:5 (loss)
   - 30.12.2026 00:14 league vs Harranspor: 4:5 (loss)
@@ -14,7 +15,6 @@ _Generated 2026-12-30T20:03:35+01:00 (Prague). Matches in archive: 24._
   - 29.12.2026 22:01 league vs FC Tirken: 4:2 (win)
   - 29.12.2026 21:17 league vs BøsseBos Army: 1:4 (loss)
   - 29.12.2026 20:36 league vs GIrthMasters: 3:3 (draw)
-  - 28.12.2026 23:18 league vs fcrsz: 2:1 (win)
 - DNF matches separately: 6 DNF losses, 18 points dropped; actual score at abandonment (EA SCORE field): 2:22; opponent quit in 3 matches, real score there: 10:0.
 
 ## Players: all matches (completed + DNF with recovered stats)
@@ -22,11 +22,11 @@ _Completed matches use EA's main stats. In DNF matches, players EA zeroed use st
 
 | Player | Games | Goals | Assists | Avg rating | Pass % | Shot conv. | Tackle % | Red cards | MOTM |
 |---|---|---|---|---|---|---|---|---|---|
-| Viktor (Pessi) | 21 (9 DNF, 4 recovered) | 15 | 10 | 7.57 | 77% (323/418) | 22% (15/67) | 22% (23/106) | 4 | 4 |
-| Rauf (coach) | 20 (7 DNF, 6 recovered) | 11 | 17 | 6.58 | 81% (521/645) | 37% (11/30) | 31% (74/236) | 1 | 1 |
+| Viktor (Pessi) | 22 (9 DNF, 4 recovered) | 15 | 11 | 7.53 | 78% (342/439) | 21% (15/71) | 23% (25/110) | 4 | 4 |
+| Rauf (coach) | 21 (7 DNF, 6 recovered) | 12 | 17 | 6.56 | 80% (589/739) | 39% (12/31) | 32% (83/257) | 1 | 1 |
 | Baha | 16 (6 DNF, 3 recovered) | 13 | 8 | 7.27 | 72% (173/242) | 36% (13/36) | 29% (10/34) | 0 | 4 |
 | Farhad | 15 (4 DNF, 2 recovered) | 14 | 8 | 7.31 | 77% (362/470) | 45% (14/31) | 38% (42/109) | 0 | 0 |
-| Andy (Tomáš Toman) | 10 (5 DNF, 3 recovered) | 3 | 1 | 7.67 | 73% (71/97) | 33% (3/9) | 39% (20/51) | 0 | 1 |
+| Andy (Tomáš Toman) | 11 (5 DNF, 3 recovered) | 3 | 1 | 7.72 | 74% (92/125) | 33% (3/9) | 40% (23/57) | 0 | 1 |
 | Tima | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 | Elmar | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 
@@ -34,11 +34,11 @@ _Completed matches use EA's main stats. In DNF matches, players EA zeroed use st
 
 | Player | Games | Goals | Assists | Avg rating | Pass % | Shot conv. | Tackle % | Red cards | MOTM |
 |---|---|---|---|---|---|---|---|---|---|
-| Rauf (coach) | 13 (2 recovered) | 7 | 14 | 6.45 | 81% (476/585) | 28% (7/25) | 31% (67/216) | 1 | 0 |
-| Viktor (Pessi) | 12 | 10 | 7 | 7.80 | 76% (234/306) | 19% (10/52) | 19% (16/85) | 3 | 2 |
+| Rauf (coach) | 14 (2 recovered) | 8 | 14 | 6.43 | 80% (544/679) | 31% (8/26) | 32% (76/237) | 1 | 0 |
+| Viktor (Pessi) | 13 | 10 | 8 | 7.72 | 77% (253/327) | 18% (10/56) | 20% (18/89) | 3 | 2 |
 | Farhad | 11 (1 recovered) | 12 | 8 | 7.45 | 77% (314/408) | 44% (12/27) | 39% (38/97) | 0 | 0 |
 | Baha | 10 | 13 | 6 | 7.89 | 67% (120/180) | 42% (13/31) | 23% (6/26) | 0 | 4 |
-| Andy (Tomáš Toman) | 5 | 3 | 0 | 7.94 | 77% (53/69) | 38% (3/8) | 31% (11/36) | 0 | 1 |
+| Andy (Tomáš Toman) | 6 | 3 | 0 | 7.98 | 76% (74/97) | 38% (3/8) | 33% (14/42) | 0 | 1 |
 | Tima | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 | Elmar | 0 | 0 | 0 | — | — (0/0) | — (0/0) | — (0/0) | 0 | 0 |
 
@@ -71,7 +71,7 @@ _Completed matches use EA's main stats. In DNF matches, players EA zeroed use st
 | Baha | 5 | 0 | 0 |
 | Farhad | 3 | 0 | 0 |
 
-_Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500–5617 s, median 5560 s). Players within 10 s of each other count as leaving together._
+_Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500–5617 s, median 5561 s). Players within 10 s of each other count as leaving together._
 
 ### Partial appearances in finished matches
 - 30.12.2026 18:00 vs Les Brodz: Rauf (coach) left ~61' (3649 s of 3649, stats recovered), loss
@@ -83,7 +83,7 @@ _Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500
 _Late join vs leaving: EA's gameTime is the match clock when the player's spell ended. secondsPlayed < gameTime = joined late; gameTime shorter than the match = left early. Minutes are estimates (join ≈ (gameTime − secondsPlayed) / 60)._
 
 ## Opponent strength and matchmaking
-_Our skillRating: **1430** (snapshot 2026-12-30T19:53:00+01:00). Bands by opponent rating minus ours: stronger > +75, weaker < −75, similar within ±75. EA does not publish past ratings, so each match uses the stored snapshot closest to it; 14 of 24 matches rely on ratings captured later or earlier, so treat them as **approximate**. No current division is available from EA; "best div." is the best division the club ever reached._
+_Our skillRating: **1410** (snapshot 2026-12-30T20:15:00+01:00). Bands by opponent rating minus ours: stronger > +75, weaker < −75, similar within ±75. EA does not publish past ratings, so each match uses the stored snapshot closest to it; 15 of 25 matches rely on ratings captured later or earlier, so treat them as **approximate**. No current division is available from EA; "best div." is the best division the club ever reached._
 
 ### By rating band
 | Band | Matches | Share | W | D | L | Our DNF | Opp. DNF | Goals (completed) | Real score in our DNFs | Quit rate | Pts/match |
@@ -107,6 +107,7 @@ _Our skillRating: **1430** (snapshot 2026-12-30T19:53:00+01:00). Bands by oppone
 ### Every match
 | Date | Opponent | Opp. rating | Gap | Band | Best div. | Result | Score | Real score (DNF) |
 |---|---|---|---|---|---|---|---|---|
+| 30.12.2026 20:05 | Emekli Spor | — | — | no rating | — | L | 1:4 | — |
 | 30.12.2026 19:46 | Fc SCHERLI | — | — | no rating | — | W (opp. quit) | 5:0 | 5:0 |
 | 30.12.2026 18:19 | SG NORDKONDOR | — | — | no rating | — | DNF (we quit) | 1:6 | 1:6 |
 | 30.12.2026 18:00 | Les Brodz | — | — | no rating | — | L | 3:7 | — |
@@ -222,6 +223,13 @@ _avg rating + 0.5*goals per game + 0.3*assists per game + 0.3*MOTM per game - 0.
 | 5 | Rauf (coach) | 7.06 | 19 | 11 | 17 | 6.54 | 1 | 2 | 4 | -1 |
 
 ## Facts for recaps (all archived matches)
+### 30.12.2026 20:05 vs Emekli Spor (295480398140059)
+- league: vs Emekli Spor, 1:4, loss.
+- Top performer: Andy (Tomáš Toman), rating 8.20, goals 0, assists 0.
+- Lowest rating: Rauf (coach), 6.20.
+- Goals: Rauf (coach) 1.
+- Viktor (Pessi): 4 shots and no goals.
+
 ### 30.12.2026 19:46 vs Fc SCHERLI (295326623580470)
 - league: vs Fc SCHERLI, 5:0, win by opponent DNF. Actual score at abandonment: 5:0.
 - Top performer: Viktor (Pessi), rating 10.00, goals 4, assists 1.
