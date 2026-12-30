@@ -2,7 +2,7 @@
   "version": 1,
   "cooldown_recaps": 5,
   "created": "2026-12-29T22:12:34+01:00",
-  "updated": "2026-12-30T20:48:08+01:00",
+  "updated": "2026-12-30T21:30:55+01:00",
   "note": "Running gags. recaps[] is the ordered list of posted recaps; a gag/trait/phrase used in any of the last cooldown_recaps recaps is on cooldown. See pipeline/README.md.",
   "subjects": {
     "pessi": {
@@ -1199,11 +1199,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 10,
-        "matchId": "293170502340091",
-        "date": "30.12.2026 00:14"
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 10,
@@ -1211,6 +1211,12 @@
           "date": "30.12.2026 00:14",
           "at": "2026-12-30T00:23:11+01:00",
           "note": "legendary card Baha hat-trick, 2-man squad, 4:5 loss"
+        },
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02",
+          "at": "2026-12-30T21:30:55+01:00"
         }
       ]
     },
@@ -1654,11 +1660,11 @@
       "created": "2026-12-30T18:25:38+01:00",
       "source": "added",
       "last_used": {
-        "recap": 11,
-        "matchId": "294776890040119",
-        "date": "30.12.2026 17:38"
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 11,
@@ -1666,6 +1672,12 @@
           "date": "30.12.2026 17:38",
           "at": "2026-12-30T18:25:38+01:00",
           "note": "added and used"
+        },
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02",
+          "at": "2026-12-30T21:30:55+01:00"
         }
       ]
     },
@@ -1754,17 +1766,73 @@
       "created": "2026-12-30T18:25:42+01:00",
       "source": "added",
       "last_used": {
-        "recap": 12,
-        "matchId": "294920693260050",
-        "date": "30.12.2026 18:00"
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 12,
           "matchId": "294920693260050",
           "date": "30.12.2026 18:00",
           "at": "2026-12-30T18:25:42+01:00",
+          "note": "added and used"
+        },
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02",
+          "at": "2026-12-30T21:30:55+01:00"
+        }
+      ]
+    },
+    {
+      "id": "toman-calm-motm-01",
+      "subject": "toman",
+      "trait": "calm MOTM",
+      "text": "The man who panics before kickoff was the calmest person on the pitch. Pink dreads, ice in the veins.",
+      "text_ru": "Человек, который паникует до стартового свистка, оказался самым спокойным на поле.",
+      "tags": [],
+      "created": "2026-12-30T21:30:55+01:00",
+      "source": "added",
+      "last_used": {
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02",
+          "at": "2026-12-30T21:30:55+01:00",
+          "note": "added and used"
+        }
+      ]
+    },
+    {
+      "id": "pessi-no-red-streak-01",
+      "subject": "pessi",
+      "trait": "no-red streak",
+      "text": "No red card again; the referees are starting to worry about him.",
+      "text_ru": "Опять без красной. Судьи начинают за него волноваться.",
+      "tags": [],
+      "created": "2026-12-30T21:30:55+01:00",
+      "source": "added",
+      "last_used": {
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02",
+          "at": "2026-12-30T21:30:55+01:00",
           "note": "added and used"
         }
       ]
@@ -2235,6 +2303,27 @@
         "the conspiracy board stays in the basement",
         "chose the menu",
         "bowed to a man in a flat cap"
+      ]
+    },
+    {
+      "n": 18,
+      "matchId": "295592585200020",
+      "date": "30.12.2026 21:02",
+      "opponent": "17GR25",
+      "score": "1:2",
+      "recorded_at": "2026-12-30T21:30:55+01:00",
+      "gags": [
+        "baha-tackle-01",
+        "rauf-passing-hub-01",
+        "rat-dressing-room-witness-01",
+        "toman-calm-motm-01",
+        "pessi-no-red-streak-01"
+      ],
+      "trait_uses": [],
+      "phrases": [
+        "Who are you and what have you done with Andy?",
+        "The white gloves came home spotless",
+        "The defence has not signed up for a streak of its own"
       ]
     }
   ],
@@ -3060,6 +3149,57 @@
           "recap": 17,
           "matchId": "295374815890248",
           "date": "30.12.2026 20:44"
+        }
+      ]
+    },
+    {
+      "phrase": "Who are you and what have you done with Andy?",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
+      },
+      "history": [
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02"
+        }
+      ]
+    },
+    {
+      "phrase": "The white gloves came home spotless",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
+      },
+      "history": [
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02"
+        }
+      ]
+    },
+    {
+      "phrase": "The defence has not signed up for a streak of its own",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 18,
+        "matchId": "295592585200020",
+        "date": "30.12.2026 21:02"
+      },
+      "history": [
+        {
+          "recap": 18,
+          "matchId": "295592585200020",
+          "date": "30.12.2026 21:02"
         }
       ]
     }

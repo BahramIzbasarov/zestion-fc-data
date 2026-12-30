@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30T21:29:16+01:00",
+  "generated_at": "2026-12-30T22:19:14+01:00",
   "club_id": "1655042",
   "archive": {
-    "matches": 28,
+    "matches": 30,
     "wins": 7,
     "draws": 1,
     "losses": 10,
     "dnf_losses": 6,
-    "dnf_wins": 4,
+    "dnf_wins": 6,
     "goals_for_completed": 55,
     "goals_against_completed": 65,
-    "dnf_actual_goals_for": 15,
+    "dnf_actual_goals_for": 25,
     "dnf_actual_goals_against": 24,
     "our_dnf_actual_goals_for": 2,
     "our_dnf_actual_goals_against": 22,
-    "opp_dnf_actual_goals_for": 13,
+    "opp_dnf_actual_goals_for": 23,
     "opp_dnf_actual_goals_against": 2,
-    "goals_for_total": 70,
+    "goals_for_total": 80,
     "goals_against_total": 89
   },
   "goal_reconciliation": {
-    "club_goals_for": 70,
+    "club_goals_for": 80,
     "club_goals_against": 89,
-    "attributed_player_goals": 66,
-    "unattributed_goals": 4,
+    "attributed_player_goals": 73,
+    "unattributed_goals": 7,
     "excess_player_goals": 0,
     "matches": [
       {
@@ -70,6 +70,32 @@
         "recovered_players": [],
         "override_players": [],
         "explanation": "scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player"
+      },
+      {
+        "matchId": "295898351970365",
+        "opponent": "ggggolm",
+        "result": "dnf_win",
+        "score": "5:0",
+        "club_goals": 5,
+        "player_goals": 3,
+        "difference": 2,
+        "status": "unattributed",
+        "recovered_players": [],
+        "override_players": [],
+        "explanation": "scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player"
+      },
+      {
+        "matchId": "296086109550295",
+        "opponent": "Inter yourmum",
+        "result": "dnf_win",
+        "score": "5:0",
+        "club_goals": 5,
+        "player_goals": 4,
+        "difference": 1,
+        "status": "unattributed",
+        "recovered_players": [],
+        "override_players": [],
+        "explanation": "scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player"
       }
     ]
   },
@@ -88,62 +114,64 @@
   ],
   "season": {
     "all_archived": {
-      "matches": 28,
+      "matches": 30,
       "wins": 7,
       "draws": 1,
       "losses": 10,
       "dnf_losses": 6,
-      "dnf_wins": 4,
+      "dnf_wins": 6,
       "goals_for_completed": 55,
       "goals_against_completed": 65,
-      "dnf_actual_goals_for": 15,
+      "dnf_actual_goals_for": 25,
       "dnf_actual_goals_against": 24,
       "our_dnf_actual_goals_for": 2,
       "our_dnf_actual_goals_against": 22,
-      "opp_dnf_actual_goals_for": 13,
+      "opp_dnf_actual_goals_for": 23,
       "opp_dnf_actual_goals_against": 2,
-      "goals_for_total": 70,
+      "goals_for_total": 80,
       "goals_against_total": 89
     },
     "by_type": {
       "league": {
         "all_archived": {
-          "matches": 28,
+          "matches": 30,
           "wins": 7,
           "draws": 1,
           "losses": 10,
           "dnf_losses": 6,
-          "dnf_wins": 4,
+          "dnf_wins": 6,
           "goals_for_completed": 55,
           "goals_against_completed": 65,
-          "dnf_actual_goals_for": 15,
+          "dnf_actual_goals_for": 25,
           "dnf_actual_goals_against": 24,
           "our_dnf_actual_goals_for": 2,
           "our_dnf_actual_goals_against": 22,
-          "opp_dnf_actual_goals_for": 13,
+          "opp_dnf_actual_goals_for": 23,
           "opp_dnf_actual_goals_against": 2,
-          "goals_for_total": 70,
+          "goals_for_total": 80,
           "goals_against_total": 89
         },
         "last_10": {
           "matches": 10,
-          "wins": 2,
+          "wins": 1,
           "draws": 0,
-          "losses": 5,
+          "losses": 4,
           "dnf_losses": 1,
-          "dnf_wins": 2,
-          "goals_for_completed": 21,
-          "goals_against_completed": 30,
-          "dnf_actual_goals_for": 9,
+          "dnf_wins": 4,
+          "goals_for_completed": 12,
+          "goals_against_completed": 22,
+          "dnf_actual_goals_for": 19,
           "dnf_actual_goals_against": 8,
           "our_dnf_actual_goals_for": 1,
           "our_dnf_actual_goals_against": 6,
-          "opp_dnf_actual_goals_for": 8,
+          "opp_dnf_actual_goals_for": 18,
           "opp_dnf_actual_goals_against": 2,
-          "goals_for_total": 30,
-          "goals_against_total": 38
+          "goals_for_total": 31,
+          "goals_against_total": 30
         },
         "last_10_sequence": [
+          "dnf_win",
+          "dnf_win",
           "loss",
           "dnf_win",
           "win",
@@ -151,29 +179,27 @@
           "dnf_win",
           "dnf_loss",
           "loss",
-          "loss",
-          "loss",
-          "win"
+          "loss"
         ]
       }
     },
     "last_10_any": {
       "matches": 10,
-      "wins": 2,
+      "wins": 1,
       "draws": 0,
-      "losses": 5,
+      "losses": 4,
       "dnf_losses": 1,
-      "dnf_wins": 2,
-      "goals_for_completed": 21,
-      "goals_against_completed": 30,
-      "dnf_actual_goals_for": 9,
+      "dnf_wins": 4,
+      "goals_for_completed": 12,
+      "goals_against_completed": 22,
+      "dnf_actual_goals_for": 19,
       "dnf_actual_goals_against": 8,
       "our_dnf_actual_goals_for": 1,
       "our_dnf_actual_goals_against": 6,
-      "opp_dnf_actual_goals_for": 8,
+      "opp_dnf_actual_goals_for": 18,
       "opp_dnf_actual_goals_against": 2,
-      "goals_for_total": 30,
-      "goals_against_total": 38
+      "goals_for_total": 31,
+      "goals_against_total": 30
     },
     "last_10_completed": {
       "matches": 10,
@@ -287,24 +313,42 @@
       }
     ],
     "dnf_total": {
-      "matches": 10,
+      "matches": 12,
       "wins": 0,
       "draws": 0,
       "losses": 0,
       "dnf_losses": 6,
-      "dnf_wins": 4,
+      "dnf_wins": 6,
       "goals_for_completed": 0,
       "goals_against_completed": 0,
-      "dnf_actual_goals_for": 15,
+      "dnf_actual_goals_for": 25,
       "dnf_actual_goals_against": 24,
       "our_dnf_actual_goals_for": 2,
       "our_dnf_actual_goals_against": 22,
-      "opp_dnf_actual_goals_for": 13,
+      "opp_dnf_actual_goals_for": 23,
       "opp_dnf_actual_goals_against": 2,
-      "goals_for_total": 15,
+      "goals_for_total": 25,
       "goals_against_total": 24
     },
     "dnf_list": [
+      {
+        "matchId": "296086109550295",
+        "date": "30.12.2026 22:15",
+        "type": "league",
+        "opponent": "Inter yourmum",
+        "kind": "dnf_win",
+        "score": "5:0",
+        "actual_score": "5:0"
+      },
+      {
+        "matchId": "295898351970365",
+        "date": "30.12.2026 22:00",
+        "type": "league",
+        "opponent": "ggggolm",
+        "kind": "dnf_win",
+        "score": "5:0",
+        "actual_score": "5:0"
+      },
       {
         "matchId": "295374815890248",
         "date": "30.12.2026 20:44",
@@ -404,26 +448,26 @@
         "en": "Viktor (Pessi)",
         "ru": "Виктор (Pessi)"
       },
-      "matches": 25,
-      "matches_played": 25,
-      "games": 25,
+      "matches": 27,
+      "matches_played": 27,
+      "games": 27,
       "completed_games": 15,
-      "dnf_games": 10,
-      "rating_games": 25,
+      "dnf_games": 12,
+      "rating_games": 27,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 4,
       "override_games": 0,
-      "goals": 18,
-      "assists": 16,
-      "avg_rating": 7.66,
-      "passes_made": 391,
-      "pass_attempts": 507,
+      "goals": 21,
+      "assists": 18,
+      "avg_rating": 7.76,
+      "passes_made": 415,
+      "pass_attempts": 538,
       "pass_pct": 77.1,
-      "shots": 76,
-      "shot_conversion_pct": 23.7,
-      "tackles_made": 32,
-      "tackle_attempts": 130,
-      "tackle_pct": 24.6,
+      "shots": 83,
+      "shot_conversion_pct": 25.3,
+      "tackles_made": 36,
+      "tackle_attempts": 142,
+      "tackle_pct": 25.4,
       "red_cards": 4,
       "motm": 6
     },
@@ -462,26 +506,26 @@
         "en": "Baha",
         "ru": "Баха"
       },
-      "matches": 19,
-      "matches_played": 19,
-      "games": 19,
+      "matches": 21,
+      "matches_played": 21,
+      "games": 21,
       "completed_games": 12,
-      "dnf_games": 7,
-      "rating_games": 19,
+      "dnf_games": 9,
+      "rating_games": 21,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 3,
       "override_games": 0,
-      "goals": 14,
-      "assists": 8,
-      "avg_rating": 7.12,
-      "passes_made": 181,
-      "pass_attempts": 254,
-      "pass_pct": 71.3,
-      "shots": 40,
-      "shot_conversion_pct": 35.0,
+      "goals": 16,
+      "assists": 11,
+      "avg_rating": 7.27,
+      "passes_made": 204,
+      "pass_attempts": 283,
+      "pass_pct": 72.1,
+      "shots": 44,
+      "shot_conversion_pct": 36.4,
       "tackles_made": 10,
-      "tackle_attempts": 43,
-      "tackle_pct": 23.3,
+      "tackle_attempts": 45,
+      "tackle_pct": 22.2,
       "red_cards": 0,
       "motm": 4
     },
@@ -491,26 +535,26 @@
         "en": "Farhad",
         "ru": "Фархад"
       },
-      "matches": 15,
-      "matches_played": 15,
-      "games": 15,
+      "matches": 17,
+      "matches_played": 17,
+      "games": 17,
       "completed_games": 11,
-      "dnf_games": 4,
-      "rating_games": 15,
+      "dnf_games": 6,
+      "rating_games": 17,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 2,
       "override_games": 0,
-      "goals": 14,
+      "goals": 15,
       "assists": 8,
-      "avg_rating": 7.31,
-      "passes_made": 362,
-      "pass_attempts": 470,
-      "pass_pct": 77.0,
-      "shots": 31,
-      "shot_conversion_pct": 45.2,
-      "tackles_made": 42,
-      "tackle_attempts": 109,
-      "tackle_pct": 38.5,
+      "avg_rating": 7.38,
+      "passes_made": 381,
+      "pass_attempts": 497,
+      "pass_pct": 76.7,
+      "shots": 34,
+      "shot_conversion_pct": 44.1,
+      "tackles_made": 46,
+      "tackle_attempts": 115,
+      "tackle_pct": 40.0,
       "red_cards": 0,
       "motm": 0
     },
@@ -520,28 +564,28 @@
         "en": "Andy (Tomáš Toman)",
         "ru": "Энди (Томаш Томан)"
       },
-      "matches": 14,
-      "matches_played": 14,
-      "games": 14,
+      "matches": 16,
+      "matches_played": 16,
+      "games": 16,
       "completed_games": 8,
-      "dnf_games": 6,
-      "rating_games": 14,
+      "dnf_games": 8,
+      "rating_games": 16,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 3,
       "override_games": 0,
-      "goals": 4,
-      "assists": 2,
-      "avg_rating": 7.83,
-      "passes_made": 122,
-      "pass_attempts": 168,
-      "pass_pct": 72.6,
-      "shots": 13,
-      "shot_conversion_pct": 30.8,
-      "tackles_made": 29,
-      "tackle_attempts": 77,
-      "tackle_pct": 37.7,
+      "goals": 5,
+      "assists": 3,
+      "avg_rating": 8.06,
+      "passes_made": 138,
+      "pass_attempts": 189,
+      "pass_pct": 73.0,
+      "shots": 14,
+      "shot_conversion_pct": 35.7,
+      "tackles_made": 37,
+      "tackle_attempts": 92,
+      "tackle_pct": 40.2,
       "red_cards": 0,
-      "motm": 2
+      "motm": 4
     },
     {
       "gamertag": "el10mar313",
@@ -810,7 +854,7 @@
   "rage_quits": {
     "dnf_losses": 6,
     "points_thrown_away": 18,
-    "dnf_wins_opponent_quit": 4,
+    "dnf_wins_opponent_quit": 6,
     "bought_ref_index": 0,
     "reasons_recorded": 0,
     "reasons": {
@@ -1374,10 +1418,10 @@
   "opponents": {
     "threshold": 75,
     "threshold_note": "stronger: opponent skillRating more than 75 above ours; weaker: more than 75 below; similar otherwise. 75 is about 5% of our rating (1462) and separates the cluster of opponents within ~30 points of us from the group 88+ points above.",
-    "our_skill_rating_latest": 1451,
-    "our_snapshot_latest_at": "2026-12-30T21:29:00+01:00",
+    "our_skill_rating_latest": 1505,
+    "our_snapshot_latest_at": "2026-12-30T22:19:00+01:00",
     "snapshots_available": {
-      "1655042": 9,
+      "1655042": 10,
       "102983": 1,
       "1477438": 1,
       "1837845": 1,
@@ -1399,11 +1443,11 @@
       "1174444": 1,
       "2730194": 1
     },
-    "approximate_matches": 18,
+    "approximate_matches": 20,
     "division_note": "EA overallStats and clubs/info have no current division field; bestDivision is the best division ever reached.",
     "distribution": {
       "matches_rated": 20,
-      "matches_unrated": 8,
+      "matches_unrated": 10,
       "stronger": 7,
       "similar": 12,
       "weaker": 1,
@@ -2357,6 +2401,88 @@
         }
       },
       {
+        "opponent_id": "2926421",
+        "opponent": "Inter yourmum",
+        "opponent_skill_rating": null,
+        "our_skill_rating": 1505,
+        "rating_gap": null,
+        "band": "unknown",
+        "best_division": null,
+        "matches": [
+          {
+            "matchId": "296086109550295",
+            "date": "30.12.2026 22:15",
+            "result": "dnf_win",
+            "score": "5:0",
+            "actual_score": "5:0"
+          }
+        ],
+        "record": {
+          "matches": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "our_dnf_quits": 0,
+          "opponent_dnf_quits": 1,
+          "completed": 0,
+          "goals_for_completed": 0,
+          "goals_against_completed": 0,
+          "dnf_actual_goals_for": 5,
+          "dnf_actual_goals_against": 0,
+          "our_dnf_actual_goals_for": 0,
+          "our_dnf_actual_goals_against": 0,
+          "opp_dnf_actual_goals_for": 5,
+          "opp_dnf_actual_goals_against": 0,
+          "goals_for_total": 5,
+          "goals_against_total": 0,
+          "our_quit_rate_pct": 0.0,
+          "points": 3,
+          "points_per_match": 3.0,
+          "points_per_match_incl_dnf_as_loss": 0.0
+        }
+      },
+      {
+        "opponent_id": "3021044",
+        "opponent": "ggggolm",
+        "opponent_skill_rating": null,
+        "our_skill_rating": 1505,
+        "rating_gap": null,
+        "band": "unknown",
+        "best_division": null,
+        "matches": [
+          {
+            "matchId": "295898351970365",
+            "date": "30.12.2026 22:00",
+            "result": "dnf_win",
+            "score": "5:0",
+            "actual_score": "5:0"
+          }
+        ],
+        "record": {
+          "matches": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "our_dnf_quits": 0,
+          "opponent_dnf_quits": 1,
+          "completed": 0,
+          "goals_for_completed": 0,
+          "goals_against_completed": 0,
+          "dnf_actual_goals_for": 5,
+          "dnf_actual_goals_against": 0,
+          "our_dnf_actual_goals_for": 0,
+          "our_dnf_actual_goals_against": 0,
+          "opp_dnf_actual_goals_for": 5,
+          "opp_dnf_actual_goals_against": 0,
+          "goals_for_total": 5,
+          "goals_against_total": 0,
+          "our_quit_rate_pct": 0.0,
+          "points": 3,
+          "points_per_match": 3.0,
+          "points_per_match_incl_dnf_as_loss": 0.0
+        }
+      },
+      {
         "opponent_id": "2903678",
         "opponent": "17GR25",
         "opponent_skill_rating": null,
@@ -2686,6 +2812,44 @@
       }
     ],
     "matches": [
+      {
+        "matchId": "296086109550295",
+        "date": "30.12.2026 22:15",
+        "type": "league",
+        "opponent": "Inter yourmum",
+        "opponent_id": "2926421",
+        "result": "dnf_win",
+        "score": "5:0",
+        "actual_score": "5:0",
+        "our_skill_rating": 1505,
+        "opponent_skill_rating": null,
+        "rating_gap": null,
+        "band": "unknown",
+        "opponent_best_division": null,
+        "opponent_snapshot_at": null,
+        "opponent_snapshot_offset_hours": null,
+        "our_snapshot_at": "2026-12-30T22:19:00+01:00",
+        "approximate": true
+      },
+      {
+        "matchId": "295898351970365",
+        "date": "30.12.2026 22:00",
+        "type": "league",
+        "opponent": "ggggolm",
+        "opponent_id": "3021044",
+        "result": "dnf_win",
+        "score": "5:0",
+        "actual_score": "5:0",
+        "our_skill_rating": 1505,
+        "opponent_skill_rating": null,
+        "rating_gap": null,
+        "band": "unknown",
+        "opponent_best_division": null,
+        "opponent_snapshot_at": null,
+        "opponent_snapshot_offset_hours": null,
+        "our_snapshot_at": "2026-12-30T22:19:00+01:00",
+        "approximate": true
+      },
       {
         "matchId": "295592585200020",
         "date": "30.12.2026 21:02",
@@ -3607,28 +3771,58 @@
   "narrative": {
     "storylines": [
       {
-        "kind": "streak_broken",
-        "en": "Streak broken: wins in a row ended at 2.",
-        "ru": "Серия прервана: победы подряд закончилась на 2.",
+        "kind": "streak_extended",
+        "en": "Streak: wins in a row now 2.",
+        "ru": "Серия: победы подряд — теперь 2.",
         "streak": "wins"
       },
       {
-        "kind": "streak_broken",
-        "en": "Streak broken: unbeaten (wins, draws, opponent quits) ended at 2.",
-        "ru": "Серия прервана: серия без поражений закончилась на 2.",
+        "kind": "streak_extended",
+        "en": "Streak: unbeaten (wins, draws, opponent quits) now 2.",
+        "ru": "Серия: серия без поражений — теперь 2.",
         "streak": "unbeaten"
       },
       {
         "kind": "streak_extended",
-        "en": "Streak: team scored in a row (real score in DNF) now 16.",
-        "ru": "Серия: матчи подряд с голом — теперь 16.",
+        "en": "Streak: opponent quits in a row now 2.",
+        "ru": "Серия: выходы соперников подряд — теперь 2.",
+        "streak": "opponent_quits"
+      },
+      {
+        "kind": "streak_extended",
+        "en": "Streak: team scored in a row (real score in DNF) now 18.",
+        "ru": "Серия: матчи подряд с голом — теперь 18.",
         "streak": "scoring"
+      },
+      {
+        "kind": "award_change",
+        "en": "Playmaker (most assists) changed hands: Rauf (coach) -> Viktor (Pessi), Rauf (coach).",
+        "ru": "Плеймейкер (больше всех передач): было Рауф (тренер), стало Виктор (Pessi), Рауф (тренер).",
+        "award": "playmaker"
       },
       {
         "priority": 5,
         "kind": "no_red_streak",
-        "en": "Viktor (Pessi) has gone 15 matches played without a red card (4 reds in total).",
-        "ru": "Виктор (Pessi): 15 сыгранных матчей без красной (всего красных: 4)."
+        "en": "Viktor (Pessi) has gone 17 matches played without a red card (4 reds in total).",
+        "ru": "Виктор (Pessi): 17 сыгранных матчей без красной (всего красных: 4)."
+      },
+      {
+        "priority": 4,
+        "kind": "team_streak",
+        "en": "Team streak: 2 wins in a row, since 30.12.2026 22:00 vs ggggolm.",
+        "ru": "Командная серия: 2 — победы подряд, с 30.12.2026 22:00 vs ggggolm."
+      },
+      {
+        "priority": 4,
+        "kind": "team_streak",
+        "en": "Team streak: 2 unbeaten (wins, draws, opponent quits), since 30.12.2026 22:00 vs ggggolm.",
+        "ru": "Командная серия: 2 — серия без поражений, с 30.12.2026 22:00 vs ggggolm."
+      },
+      {
+        "priority": 4,
+        "kind": "team_streak",
+        "en": "Team streak: 2 opponent quits in a row, since 30.12.2026 22:00 vs ggggolm.",
+        "ru": "Командная серия: 2 — выходы соперников подряд, с 30.12.2026 22:00 vs ggggolm."
       },
       {
         "priority": 4,
@@ -3638,27 +3832,21 @@
       },
       {
         "priority": 4,
-        "kind": "scoring_streak",
-        "en": "Farhad has scored in 3 matches played in a row.",
-        "ru": "Фархад забивает в 3 сыгранных матчах подряд."
-      },
-      {
-        "priority": 4,
         "kind": "first_to_leave_streak",
         "en": "Andy (Tomáš Toman) was first to leave in 3 of our rage-quits in a row (3 in total).",
         "ru": "Энди (Томаш Томан) первым уходил в 3 наших ливах подряд (всего 3)."
       },
       {
-        "priority": 3,
-        "kind": "momentum",
-        "en": "Momentum: on the rise. Last 5: QLWQL (9 pts, 1.8 per match, 0 rage-quit(s)); real goals 15:12. Previous 5: WLLLX (0.6 per match).",
-        "ru": "Настрой: на подъёме. Последние 5: QLWQL (9 очк., 1.8 за матч, ливов: 0); реальные голы 15:12. Предыдущие 5: WLLLX (0.6 за матч)."
+        "priority": 4,
+        "kind": "award",
+        "en": "Ballon d'Rat leader: Farhad (4.46; 15 G, 8 A, 0 MOTM, avg 7.38, 0 red, left first 0x, 17 games), ahead of Baha (4.41) by 0.05.",
+        "ru": "Лидер Ballon d'Rat: Фархад (4.46; 15 г., 8 п., 0 лучший игрок, ср. 7.38, 0 кр., первым ушёл 0р., 17 матчей), впереди Баха (4.41) на 0.05."
       },
       {
         "priority": 3,
-        "kind": "award",
-        "en": "Ballon d'Rat leader: Farhad (4.84; 14 G, 8 A, 0 MOTM, avg 7.31, 0 red, left first 0x, 15 games), ahead of Baha (4.22) by 0.62.",
-        "ru": "Лидер Ballon d'Rat: Фархад (4.84; 14 г., 8 п., 0 лучший игрок, ср. 7.31, 0 кр., первым ушёл 0р., 15 матчей), впереди Баха (4.22) на 0.62."
+        "kind": "momentum",
+        "en": "Momentum: on the rise. Last 5: WQLQQ (12 pts, 2.4 per match, 0 rage-quit(s)); real goals 19:8. Previous 5: LLXQL (0.6 per match).",
+        "ru": "Настрой: на подъёме. Последние 5: WQLQQ (12 очк., 2.4 за матч, ливов: 0); реальные голы 19:8. Предыдущие 5: LLXQL (0.6 за матч)."
       },
       {
         "priority": 3,
@@ -3669,92 +3857,118 @@
       {
         "priority": 3,
         "kind": "power_ranking",
-        "en": "Power ranking 2026-W53: #1 Viktor (Pessi) (8.14). Movement: Farhad up 3; Andy (Tomáš Toman) down 1; Baha down 1; Rauf (coach) down 1.",
-        "ru": "Рейтинг силы 2026-W53: №1 Виктор (Pessi) (8.14). Движение: Фархад вверх на 3; Энди (Томаш Томан) вниз на 1; Баха вниз на 1; Рауф (тренер) вниз на 1."
+        "en": "Power ranking 2026-W53: #1 Andy (Tomáš Toman) (8.31). Movement: Andy (Tomáš Toman) up 1; Viktor (Pessi) down 1; Farhad up 2; Baha down 1; Rauf (coach) down 1.",
+        "ru": "Рейтинг силы 2026-W53: №1 Энди (Томаш Томан) (8.31). Движение: Энди (Томаш Томан) вверх на 1; Виктор (Pessi) вниз на 1; Фархад вверх на 2; Баха вниз на 1; Рауф (тренер) вниз на 1."
       },
       {
         "priority": 2,
         "kind": "session",
-        "en": "Session 2026-12-30 (30.12.2026 17:38 - 30.12.2026 21:02): 8 matches, form LLXQLWQL, 1 our rage-quit(s), 2 opponent quit(s), real goals 21:30.",
-        "ru": "Игровой вечер 2026-12-30 (30.12.2026 17:38 - 30.12.2026 21:02): матчей 8, форма LLXQLWQL, наших ливов 1, выходов соперника 2, реальные голы 21:30."
+        "en": "Session 2026-12-30 (30.12.2026 17:38 - 30.12.2026 22:15): 10 matches, form LLXQLWQLQQ, 1 our rage-quit(s), 4 opponent quit(s), real goals 31:30.",
+        "ru": "Игровой вечер 2026-12-30 (30.12.2026 17:38 - 30.12.2026 22:15): матчей 10, форма LLXQLWQLQQ, наших ливов 1, выходов соперника 4, реальные голы 31:30."
       }
     ],
     "changes_since_previous": [
       {
-        "kind": "streak_broken",
-        "en": "Streak broken: wins in a row ended at 2.",
-        "ru": "Серия прервана: победы подряд закончилась на 2.",
+        "kind": "streak_extended",
+        "en": "Streak: wins in a row now 2.",
+        "ru": "Серия: победы подряд — теперь 2.",
         "streak": "wins"
       },
       {
-        "kind": "streak_broken",
-        "en": "Streak broken: unbeaten (wins, draws, opponent quits) ended at 2.",
-        "ru": "Серия прервана: серия без поражений закончилась на 2.",
+        "kind": "streak_extended",
+        "en": "Streak: unbeaten (wins, draws, opponent quits) now 2.",
+        "ru": "Серия: серия без поражений — теперь 2.",
         "streak": "unbeaten"
       },
       {
         "kind": "streak_extended",
-        "en": "Streak: team scored in a row (real score in DNF) now 16.",
-        "ru": "Серия: матчи подряд с голом — теперь 16.",
+        "en": "Streak: opponent quits in a row now 2.",
+        "ru": "Серия: выходы соперников подряд — теперь 2.",
+        "streak": "opponent_quits"
+      },
+      {
+        "kind": "streak_extended",
+        "en": "Streak: team scored in a row (real score in DNF) now 18.",
+        "ru": "Серия: матчи подряд с голом — теперь 18.",
         "streak": "scoring"
+      },
+      {
+        "kind": "award_change",
+        "en": "Playmaker (most assists) changed hands: Rauf (coach) -> Viktor (Pessi), Rauf (coach).",
+        "ru": "Плеймейкер (больше всех передач): было Рауф (тренер), стало Виктор (Pessi), Рауф (тренер).",
+        "award": "playmaker"
       }
     ],
     "team_streaks": {
       "wins": {
         "label": "wins in a row",
-        "current": 0,
+        "current": 2,
         "longest": 2,
-        "since": null,
-        "matches": []
+        "since": {
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00",
+          "opponent": "ggggolm",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
+        },
+        "matches": [
+          {
+            "matchId": "295898351970365",
+            "date": "30.12.2026 22:00",
+            "opponent": "ggggolm",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "296086109550295",
+            "date": "30.12.2026 22:15",
+            "opponent": "Inter yourmum",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          }
+        ]
       },
       "losses": {
         "label": "losses in a row (incl. our DNF)",
-        "current": 1,
-        "longest": 4,
-        "since": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
-          "kind": "loss",
-          "score": "1:2"
-        },
-        "matches": [
-          {
-            "matchId": "295592585200020",
-            "date": "30.12.2026 21:02",
-            "opponent": "17GR25",
-            "kind": "loss",
-            "score": "1:2"
-          }
-        ]
-      },
-      "unbeaten": {
-        "label": "unbeaten (wins, draws, opponent quits)",
         "current": 0,
-        "longest": 2,
+        "longest": 4,
         "since": null,
         "matches": []
       },
-      "winless": {
-        "label": "winless (draws, losses, our DNF)",
-        "current": 1,
-        "longest": 4,
+      "unbeaten": {
+        "label": "unbeaten (wins, draws, opponent quits)",
+        "current": 2,
+        "longest": 2,
         "since": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
-          "kind": "loss",
-          "score": "1:2"
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00",
+          "opponent": "ggggolm",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
         },
         "matches": [
           {
-            "matchId": "295592585200020",
-            "date": "30.12.2026 21:02",
-            "opponent": "17GR25",
-            "kind": "loss",
-            "score": "1:2"
+            "matchId": "295898351970365",
+            "date": "30.12.2026 22:00",
+            "opponent": "ggggolm",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "296086109550295",
+            "date": "30.12.2026 22:15",
+            "opponent": "Inter yourmum",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
           }
         ]
+      },
+      "winless": {
+        "label": "winless (draws, losses, our DNF)",
+        "current": 0,
+        "longest": 4,
+        "since": null,
+        "matches": []
       },
       "rage_quits": {
         "label": "our rage-quits in a row",
@@ -3765,31 +3979,38 @@
       },
       "opponent_quits": {
         "label": "opponent quits in a row",
-        "current": 0,
-        "longest": 1,
-        "since": null,
-        "matches": []
-      },
-      "completed": {
-        "label": "completed matches in a row",
-        "current": 1,
-        "longest": 7,
+        "current": 2,
+        "longest": 2,
         "since": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
-          "kind": "loss",
-          "score": "1:2"
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00",
+          "opponent": "ggggolm",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
         },
         "matches": [
           {
-            "matchId": "295592585200020",
-            "date": "30.12.2026 21:02",
-            "opponent": "17GR25",
-            "kind": "loss",
-            "score": "1:2"
+            "matchId": "295898351970365",
+            "date": "30.12.2026 22:00",
+            "opponent": "ggggolm",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "296086109550295",
+            "date": "30.12.2026 22:15",
+            "opponent": "Inter yourmum",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
           }
         ]
+      },
+      "completed": {
+        "label": "completed matches in a row",
+        "current": 0,
+        "longest": 7,
+        "since": null,
+        "matches": []
       },
       "clean_sheets": {
         "label": "clean sheets in a row (completed matches)",
@@ -3800,8 +4021,8 @@
       },
       "scoring": {
         "label": "team scored in a row (real score in DNF)",
-        "current": 16,
-        "longest": 16,
+        "current": 18,
+        "longest": 18,
         "since": {
           "matchId": "292406648440230",
           "date": "29.12.2026 20:59",
@@ -3921,6 +4142,20 @@
             "opponent": "17GR25",
             "kind": "loss",
             "score": "1:2"
+          },
+          {
+            "matchId": "295898351970365",
+            "date": "30.12.2026 22:00",
+            "opponent": "ggggolm",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "296086109550295",
+            "date": "30.12.2026 22:15",
+            "opponent": "Inter yourmum",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
           }
         ]
       }
@@ -3932,28 +4167,28 @@
           "en": "Viktor (Pessi)",
           "ru": "Виктор (Pessi)"
         },
-        "appearances": 25,
+        "appearances": 27,
         "last_appearance": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
-          "kind": "loss",
-          "score": "1:2"
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15",
+          "opponent": "Inter yourmum",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
         },
-        "scoring_streak": 0,
+        "scoring_streak": 2,
         "longest_scoring_streak": 3,
-        "goal_drought": 1,
+        "goal_drought": 0,
         "longest_goal_drought": 3,
-        "goal_involvement_streak": 5,
+        "goal_involvement_streak": 7,
         "red_card_streak": 0,
-        "matches_since_last_red": 15,
-        "clean_discipline_streak": 15,
+        "matches_since_last_red": 17,
+        "clean_discipline_streak": 17,
         "red_cards_total": 4,
         "dnf_matches_played": 6,
         "first_to_leave_total": 0,
         "first_to_leave_streak": 0,
-        "goals": 18,
-        "assists": 16
+        "goals": 21,
+        "assists": 18
       },
       {
         "gamertag": "X_BlackHorse_X",
@@ -3990,28 +4225,28 @@
           "en": "Baha",
           "ru": "Баха"
         },
-        "appearances": 19,
+        "appearances": 21,
         "last_appearance": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
-          "kind": "loss",
-          "score": "1:2"
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15",
+          "opponent": "Inter yourmum",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
         },
-        "scoring_streak": 0,
+        "scoring_streak": 1,
         "longest_scoring_streak": 3,
-        "goal_drought": 2,
+        "goal_drought": 0,
         "longest_goal_drought": 6,
-        "goal_involvement_streak": 0,
+        "goal_involvement_streak": 2,
         "red_card_streak": 0,
         "matches_since_last_red": null,
-        "clean_discipline_streak": 19,
+        "clean_discipline_streak": 21,
         "red_cards_total": 0,
         "dnf_matches_played": 5,
         "first_to_leave_total": 0,
         "first_to_leave_streak": 0,
-        "goals": 14,
-        "assists": 8
+        "goals": 16,
+        "assists": 11
       },
       {
         "gamertag": "Farhad_22M",
@@ -4019,27 +4254,27 @@
           "en": "Farhad",
           "ru": "Фархад"
         },
-        "appearances": 15,
+        "appearances": 17,
         "last_appearance": {
-          "matchId": "295042628920363",
-          "date": "30.12.2026 18:19",
-          "opponent": "SG NORDKONDOR",
-          "kind": "dnf_loss",
-          "score": "1:6 (real 1:6)"
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15",
+          "opponent": "Inter yourmum",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
         },
-        "scoring_streak": 3,
-        "longest_scoring_streak": 3,
-        "goal_drought": 0,
+        "scoring_streak": 0,
+        "longest_scoring_streak": 4,
+        "goal_drought": 1,
         "longest_goal_drought": 4,
-        "goal_involvement_streak": 6,
+        "goal_involvement_streak": 0,
         "red_card_streak": 0,
         "matches_since_last_red": null,
-        "clean_discipline_streak": 15,
+        "clean_discipline_streak": 17,
         "red_cards_total": 0,
         "dnf_matches_played": 3,
         "first_to_leave_total": 0,
         "first_to_leave_streak": 0,
-        "goals": 14,
+        "goals": 15,
         "assists": 8
       },
       {
@@ -4048,28 +4283,28 @@
           "en": "Andy (Tomáš Toman)",
           "ru": "Энди (Томаш Томан)"
         },
-        "appearances": 14,
+        "appearances": 16,
         "last_appearance": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
-          "kind": "loss",
-          "score": "1:2"
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15",
+          "opponent": "Inter yourmum",
+          "kind": "dnf_win",
+          "score": "5:0 (real 5:0)"
         },
         "scoring_streak": 1,
         "longest_scoring_streak": 1,
         "goal_drought": 0,
         "longest_goal_drought": 6,
-        "goal_involvement_streak": 2,
+        "goal_involvement_streak": 1,
         "red_card_streak": 0,
         "matches_since_last_red": null,
-        "clean_discipline_streak": 14,
+        "clean_discipline_streak": 16,
         "red_cards_total": 0,
         "dnf_matches_played": 3,
         "first_to_leave_total": 3,
         "first_to_leave_streak": 3,
-        "goals": 4,
-        "assists": 2
+        "goals": 5,
+        "assists": 3
       }
     ],
     "momentum": {
@@ -4077,31 +4312,17 @@
       "trend": "up",
       "last": {
         "matches": 5,
-        "points": 9,
-        "ppg": 1.8,
-        "form": "QLWQL",
-        "wins": 3,
+        "points": 12,
+        "ppg": 2.4,
+        "form": "WQLQQ",
+        "wins": 4,
         "draws": 0,
-        "losses": 2,
+        "losses": 1,
         "our_dnf": 0,
-        "opp_dnf": 2,
-        "goals_for_real": 15,
-        "goals_against_real": 12,
+        "opp_dnf": 3,
+        "goals_for_real": 19,
+        "goals_against_real": 8,
         "list": [
-          {
-            "matchId": "295326623580470",
-            "date": "30.12.2026 19:46",
-            "opponent": "Fc SCHERLI",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
-          },
-          {
-            "matchId": "295480398140059",
-            "date": "30.12.2026 20:05",
-            "opponent": "Emekli Spor",
-            "kind": "loss",
-            "score": "1:4"
-          },
           {
             "matchId": "295352713350319",
             "date": "30.12.2026 20:26",
@@ -4122,6 +4343,20 @@
             "opponent": "17GR25",
             "kind": "loss",
             "score": "1:2"
+          },
+          {
+            "matchId": "295898351970365",
+            "date": "30.12.2026 22:00",
+            "opponent": "ggggolm",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "296086109550295",
+            "date": "30.12.2026 22:15",
+            "opponent": "Inter yourmum",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
           }
         ]
       },
@@ -4129,29 +4364,15 @@
         "matches": 5,
         "points": 3,
         "ppg": 0.6,
-        "form": "WLLLX",
+        "form": "LLXQL",
         "wins": 1,
         "draws": 0,
         "losses": 3,
         "our_dnf": 1,
-        "opp_dnf": 0,
-        "goals_for_real": 15,
-        "goals_against_real": 26,
+        "opp_dnf": 1,
+        "goals_for_real": 12,
+        "goals_against_real": 22,
         "list": [
-          {
-            "matchId": "292810952460025",
-            "date": "29.12.2026 23:34",
-            "opponent": "NongPraduFC",
-            "kind": "win",
-            "score": "5:3"
-          },
-          {
-            "matchId": "293170502340091",
-            "date": "30.12.2026 00:14",
-            "opponent": "Harranspor",
-            "kind": "loss",
-            "score": "4:5"
-          },
           {
             "matchId": "294776890040119",
             "date": "30.12.2026 17:38",
@@ -4172,6 +4393,20 @@
             "opponent": "SG NORDKONDOR",
             "kind": "dnf_loss",
             "score": "1:6 (real 1:6)"
+          },
+          {
+            "matchId": "295326623580470",
+            "date": "30.12.2026 19:46",
+            "opponent": "Fc SCHERLI",
+            "kind": "dnf_win",
+            "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "295480398140059",
+            "date": "30.12.2026 20:05",
+            "opponent": "Emekli Spor",
+            "kind": "loss",
+            "score": "1:4"
           }
         ]
       },
@@ -4497,17 +4732,17 @@
       {
         "session": "2026-12-30",
         "start": "30.12.2026 17:38",
-        "end": "30.12.2026 21:02",
-        "matches": 8,
-        "points": 9,
-        "ppg": 1.12,
-        "form": "LLXQLWQL",
-        "wins": 3,
+        "end": "30.12.2026 22:15",
+        "matches": 10,
+        "points": 15,
+        "ppg": 1.5,
+        "form": "LLXQLWQLQQ",
+        "wins": 5,
         "draws": 0,
         "losses": 4,
         "our_dnf": 1,
-        "opp_dnf": 2,
-        "goals_for_real": 21,
+        "opp_dnf": 4,
+        "goals_for_real": 31,
         "goals_against_real": 30,
         "top_scorers": [
           {
@@ -4516,7 +4751,15 @@
               "en": "Viktor (Pessi)",
               "ru": "Виктор (Pessi)"
             },
-            "goals": 8
+            "goals": 11
+          },
+          {
+            "gamertag": "Farhad_22M",
+            "name": {
+              "en": "Farhad",
+              "ru": "Фархад"
+            },
+            "goals": 6
           },
           {
             "gamertag": "X_BlackHorse_X",
@@ -4525,14 +4768,6 @@
               "ru": "Рауф (тренер)"
             },
             "goals": 6
-          },
-          {
-            "gamertag": "Farhad_22M",
-            "name": {
-              "en": "Farhad",
-              "ru": "Фархад"
-            },
-            "goals": 5
           }
         ],
         "red_cards": [],
@@ -4554,7 +4789,9 @@
           "295480398140059",
           "295352713350319",
           "295374815890248",
-          "295592585200020"
+          "295592585200020",
+          "295898351970365",
+          "296086109550295"
         ]
       }
     ],
@@ -4572,8 +4809,8 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 4.84,
-            "detail": "14 G, 8 A, 0 MOTM, avg 7.31, 0 red, left first 0x, 15 games"
+            "score": 4.46,
+            "detail": "15 G, 8 A, 0 MOTM, avg 7.38, 0 red, left first 0x, 17 games"
           }
         ],
         "table": [
@@ -4583,7 +4820,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 4.84
+            "score": 4.46
           },
           {
             "gamertag": "baha_363636",
@@ -4591,7 +4828,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 4.22
+            "score": 4.41
           },
           {
             "gamertag": "talismanvik",
@@ -4599,7 +4836,7 @@
               "en": "Viktor (Pessi)",
               "ru": "Виктор (Pessi)"
             },
-            "score": 4.05
+            "score": 4.24
           },
           {
             "gamertag": "X_BlackHorse_X",
@@ -4615,7 +4852,7 @@
               "en": "Andy (Tomáš Toman)",
               "ru": "Энди (Томаш Томан)"
             },
-            "score": 2.12
+            "score": 2.45
           }
         ]
       },
@@ -4668,8 +4905,8 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 1.47,
-            "detail": "14 G + 8 A in 15 of 28 matches"
+            "score": 1.35,
+            "detail": "15 G + 8 A in 17 of 30 matches"
           }
         ],
         "table": [
@@ -4679,7 +4916,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 1.47
+            "score": 1.35
           },
           {
             "gamertag": "endy_koala",
@@ -4687,7 +4924,7 @@
               "en": "Andy (Tomáš Toman)",
               "ru": "Энди (Томаш Томан)"
             },
-            "score": 0.43
+            "score": 0.5
           }
         ]
       },
@@ -4705,7 +4942,7 @@
               "ru": "Виктор (Pessi)"
             },
             "score": 12.0,
-            "detail": "12 yellow cards in 25 games"
+            "detail": "12 yellow cards in 27 games"
           }
         ],
         "table": [
@@ -4756,8 +4993,8 @@
               "en": "Viktor (Pessi)",
               "ru": "Виктор (Pessi)"
             },
-            "score": 1874.1,
-            "detail": "1874 min in 25 games"
+            "score": 2009.5,
+            "detail": "2009 min in 27 games"
           }
         ],
         "table": [
@@ -4767,7 +5004,7 @@
               "en": "Viktor (Pessi)",
               "ru": "Виктор (Pessi)"
             },
-            "score": 1874.1
+            "score": 2009.5
           },
           {
             "gamertag": "X_BlackHorse_X",
@@ -4783,7 +5020,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 1311.1
+            "score": 1446.5
           },
           {
             "gamertag": "Farhad_22M",
@@ -4791,7 +5028,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 1133.6
+            "score": 1269.0
           },
           {
             "gamertag": "endy_koala",
@@ -4799,7 +5036,7 @@
               "en": "Andy (Tomáš Toman)",
               "ru": "Энди (Томаш Томан)"
             },
-            "score": 978.1
+            "score": 1113.5
           }
         ]
       },
@@ -4816,8 +5053,8 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 0.45,
-            "detail": "14 goals from 31 shots (45%)"
+            "score": 0.44,
+            "detail": "15 goals from 34 shots (44%)"
           }
         ],
         "table": [
@@ -4827,7 +5064,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 0.45
+            "score": 0.44
           },
           {
             "gamertag": "X_BlackHorse_X",
@@ -4843,7 +5080,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 0.35
+            "score": 0.36
           },
           {
             "gamertag": "endy_koala",
@@ -4851,7 +5088,7 @@
               "en": "Andy (Tomáš Toman)",
               "ru": "Энди (Томаш Томан)"
             },
-            "score": 0.31
+            "score": 0.36
           },
           {
             "gamertag": "talismanvik",
@@ -4859,7 +5096,7 @@
               "en": "Viktor (Pessi)",
               "ru": "Виктор (Pessi)"
             },
-            "score": 0.24
+            "score": 0.25
           }
         ]
       },
@@ -4870,6 +5107,15 @@
         },
         "formula": "most assists",
         "holders": [
+          {
+            "gamertag": "talismanvik",
+            "name": {
+              "en": "Viktor (Pessi)",
+              "ru": "Виктор (Pessi)"
+            },
+            "score": 18.0,
+            "detail": "18 assists in 27 games"
+          },
           {
             "gamertag": "X_BlackHorse_X",
             "name": {
@@ -4882,6 +5128,14 @@
         ],
         "table": [
           {
+            "gamertag": "talismanvik",
+            "name": {
+              "en": "Viktor (Pessi)",
+              "ru": "Виктор (Pessi)"
+            },
+            "score": 18.0
+          },
+          {
             "gamertag": "X_BlackHorse_X",
             "name": {
               "en": "Rauf (coach)",
@@ -4890,12 +5144,12 @@
             "score": 18.0
           },
           {
-            "gamertag": "talismanvik",
+            "gamertag": "baha_363636",
             "name": {
-              "en": "Viktor (Pessi)",
-              "ru": "Виктор (Pessi)"
+              "en": "Baha",
+              "ru": "Баха"
             },
-            "score": 16.0
+            "score": 11.0
           },
           {
             "gamertag": "Farhad_22M",
@@ -4906,20 +5160,12 @@
             "score": 8.0
           },
           {
-            "gamertag": "baha_363636",
-            "name": {
-              "en": "Baha",
-              "ru": "Баха"
-            },
-            "score": 8.0
-          },
-          {
             "gamertag": "endy_koala",
             "name": {
               "en": "Andy (Tomáš Toman)",
               "ru": "Энди (Томаш Томан)"
             },
-            "score": 2.0
+            "score": 3.0
           }
         ]
       },
@@ -4937,7 +5183,7 @@
               "ru": "Виктор (Pessi)"
             },
             "score": 4.0,
-            "detail": "4 red cards in 25 games"
+            "detail": "4 red cards in 27 games"
           }
         ],
         "table": [
@@ -5058,60 +5304,60 @@
         },
         {
           "week": "2026-W53",
-          "matches": 27,
+          "matches": 29,
           "from": "28.12.2026 20:03",
-          "to": "30.12.2026 21:02",
+          "to": "30.12.2026 22:15",
           "table": [
             {
               "rank": 1,
-              "gamertag": "talismanvik",
-              "name": {
-                "en": "Viktor (Pessi)",
-                "ru": "Виктор (Pessi)"
-              },
-              "score": 8.14,
-              "games": 24,
-              "goals": 16,
-              "assists": 15,
-              "avg_rating": 7.62,
-              "red_cards": 3,
-              "left_first": 0,
-              "prev_rank": 1,
-              "movement": 0
-            },
-            {
-              "rank": 2,
-              "gamertag": "Farhad_22M",
-              "name": {
-                "en": "Farhad",
-                "ru": "Фархад"
-              },
-              "score": 8.0,
-              "games": 14,
-              "goals": 14,
-              "assists": 7,
-              "avg_rating": 7.35,
-              "red_cards": 0,
-              "left_first": 0,
-              "prev_rank": 5,
-              "movement": 3
-            },
-            {
-              "rank": 3,
               "gamertag": "endy_koala",
               "name": {
                 "en": "Andy (Tomáš Toman)",
                 "ru": "Энди (Томаш Томан)"
               },
-              "score": 8.0,
-              "games": 13,
-              "goals": 4,
-              "assists": 2,
-              "avg_rating": 7.82,
+              "score": 8.31,
+              "games": 15,
+              "goals": 5,
+              "assists": 3,
+              "avg_rating": 8.06,
               "red_cards": 0,
               "left_first": 3,
               "prev_rank": 2,
+              "movement": 1
+            },
+            {
+              "rank": 2,
+              "gamertag": "talismanvik",
+              "name": {
+                "en": "Viktor (Pessi)",
+                "ru": "Виктор (Pessi)"
+              },
+              "score": 8.28,
+              "games": 26,
+              "goals": 19,
+              "assists": 17,
+              "avg_rating": 7.72,
+              "red_cards": 3,
+              "left_first": 0,
+              "prev_rank": 1,
               "movement": -1
+            },
+            {
+              "rank": 3,
+              "gamertag": "Farhad_22M",
+              "name": {
+                "en": "Farhad",
+                "ru": "Фархад"
+              },
+              "score": 8.01,
+              "games": 16,
+              "goals": 15,
+              "assists": 7,
+              "avg_rating": 7.41,
+              "red_cards": 0,
+              "left_first": 0,
+              "prev_rank": 5,
+              "movement": 2
             },
             {
               "rank": 4,
@@ -5120,11 +5366,11 @@
                 "en": "Baha",
                 "ru": "Баха"
               },
-              "score": 7.66,
-              "games": 18,
-              "goals": 13,
-              "assists": 8,
-              "avg_rating": 7.1,
+              "score": 7.86,
+              "games": 20,
+              "goals": 15,
+              "assists": 11,
+              "avg_rating": 7.26,
               "red_cards": 0,
               "left_first": 0,
               "prev_rank": 3,
@@ -5152,60 +5398,60 @@
       ],
       "current": {
         "week": "2026-W53",
-        "matches": 27,
+        "matches": 29,
         "from": "28.12.2026 20:03",
-        "to": "30.12.2026 21:02",
+        "to": "30.12.2026 22:15",
         "table": [
           {
             "rank": 1,
-            "gamertag": "talismanvik",
-            "name": {
-              "en": "Viktor (Pessi)",
-              "ru": "Виктор (Pessi)"
-            },
-            "score": 8.14,
-            "games": 24,
-            "goals": 16,
-            "assists": 15,
-            "avg_rating": 7.62,
-            "red_cards": 3,
-            "left_first": 0,
-            "prev_rank": 1,
-            "movement": 0
-          },
-          {
-            "rank": 2,
-            "gamertag": "Farhad_22M",
-            "name": {
-              "en": "Farhad",
-              "ru": "Фархад"
-            },
-            "score": 8.0,
-            "games": 14,
-            "goals": 14,
-            "assists": 7,
-            "avg_rating": 7.35,
-            "red_cards": 0,
-            "left_first": 0,
-            "prev_rank": 5,
-            "movement": 3
-          },
-          {
-            "rank": 3,
             "gamertag": "endy_koala",
             "name": {
               "en": "Andy (Tomáš Toman)",
               "ru": "Энди (Томаш Томан)"
             },
-            "score": 8.0,
-            "games": 13,
-            "goals": 4,
-            "assists": 2,
-            "avg_rating": 7.82,
+            "score": 8.31,
+            "games": 15,
+            "goals": 5,
+            "assists": 3,
+            "avg_rating": 8.06,
             "red_cards": 0,
             "left_first": 3,
             "prev_rank": 2,
+            "movement": 1
+          },
+          {
+            "rank": 2,
+            "gamertag": "talismanvik",
+            "name": {
+              "en": "Viktor (Pessi)",
+              "ru": "Виктор (Pessi)"
+            },
+            "score": 8.28,
+            "games": 26,
+            "goals": 19,
+            "assists": 17,
+            "avg_rating": 7.72,
+            "red_cards": 3,
+            "left_first": 0,
+            "prev_rank": 1,
             "movement": -1
+          },
+          {
+            "rank": 3,
+            "gamertag": "Farhad_22M",
+            "name": {
+              "en": "Farhad",
+              "ru": "Фархад"
+            },
+            "score": 8.01,
+            "games": 16,
+            "goals": 15,
+            "assists": 7,
+            "avg_rating": 7.41,
+            "red_cards": 0,
+            "left_first": 0,
+            "prev_rank": 5,
+            "movement": 2
           },
           {
             "rank": 4,
@@ -5214,11 +5460,11 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 7.66,
-            "games": 18,
-            "goals": 13,
-            "assists": 8,
-            "avg_rating": 7.1,
+            "score": 7.86,
+            "games": 20,
+            "goals": 15,
+            "assists": 11,
+            "avg_rating": 7.26,
             "red_cards": 0,
             "left_first": 0,
             "prev_rank": 3,
@@ -5343,6 +5589,392 @@
     "ru": "все матчи архива"
   },
   "highlights": [
+    {
+      "matchId": "296086109550295",
+      "date": "30.12.2026 22:15",
+      "type": "league",
+      "opponent": "Inter yourmum",
+      "result": "dnf_win",
+      "ea_score": "5:0",
+      "facts": [
+        {
+          "kind": "header"
+        },
+        {
+          "kind": "top",
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "rating": 10.0,
+          "goals": 1,
+          "assists": 1
+        },
+        {
+          "kind": "worst",
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "rating": 7.4
+        },
+        {
+          "kind": "motm",
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          }
+        },
+        {
+          "kind": "scorers",
+          "players": [
+            {
+              "name": {
+                "en": "Andy (Tomáš Toman)",
+                "ru": "Энди (Томаш Томан)"
+              },
+              "goals": 1,
+              "source": "ea"
+            },
+            {
+              "name": {
+                "en": "Viktor (Pessi)",
+                "ru": "Виктор (Pessi)"
+              },
+              "goals": 1,
+              "source": "ea"
+            },
+            {
+              "name": {
+                "en": "Baha",
+                "ru": "Баха"
+              },
+              "goals": 2,
+              "source": "ea"
+            }
+          ]
+        }
+      ],
+      "actual_score": "5:0",
+      "actual_score_source": "ea_score_field",
+      "top_performer": {
+        "name": {
+          "en": "Andy (Tomáš Toman)",
+          "ru": "Энди (Томаш Томан)"
+        },
+        "rating": 10.0,
+        "goals": 1,
+        "assists": 1
+      },
+      "worst_rating": {
+        "name": {
+          "en": "Farhad",
+          "ru": "Фархад"
+        },
+        "rating": 7.4
+      },
+      "motm": [
+        {
+          "en": "Andy (Tomáš Toman)",
+          "ru": "Энди (Томаш Томан)"
+        }
+      ],
+      "red_cards": [],
+      "zero_pass_players": [],
+      "hat_tricks": [],
+      "scorers": [
+        {
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "goals": 1,
+          "source": "ea"
+        },
+        {
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "goals": 1,
+          "source": "ea"
+        },
+        {
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "goals": 2,
+          "source": "ea"
+        }
+      ],
+      "wasteful": [],
+      "comeback": null,
+      "players": [
+        {
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "gamertag": "Farhad_22M",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 7.4,
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passesmade": 8,
+          "passattempts": 12,
+          "tacklesmade": 1,
+          "tackleattempts": 2,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "gamertag": "endy_koala",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 10.0,
+          "goals": 1,
+          "assists": 1,
+          "shots": 1,
+          "passesmade": 11,
+          "passattempts": 14,
+          "tacklesmade": 2,
+          "tackleattempts": 5,
+          "mom": 1,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "gamertag": "talismanvik",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 8.8,
+          "goals": 1,
+          "assists": 1,
+          "shots": 3,
+          "passesmade": 13,
+          "passattempts": 16,
+          "tacklesmade": 2,
+          "tackleattempts": 6,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "gamertag": "baha_363636",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 9.7,
+          "goals": 2,
+          "assists": 1,
+          "shots": 3,
+          "passesmade": 10,
+          "passattempts": 12,
+          "tacklesmade": 0,
+          "tackleattempts": 0,
+          "mom": 0,
+          "redcards": 0
+        }
+      ],
+      "played_at": "2026-12-30T22:15:49+01:00"
+    },
+    {
+      "matchId": "295898351970365",
+      "date": "30.12.2026 22:00",
+      "type": "league",
+      "opponent": "ggggolm",
+      "result": "dnf_win",
+      "ea_score": "5:0",
+      "facts": [
+        {
+          "kind": "header"
+        },
+        {
+          "kind": "top",
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "rating": 9.3,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "kind": "worst",
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "rating": 7.7
+        },
+        {
+          "kind": "motm",
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          }
+        },
+        {
+          "kind": "scorers",
+          "players": [
+            {
+              "name": {
+                "en": "Farhad",
+                "ru": "Фархад"
+              },
+              "goals": 1,
+              "source": "ea"
+            },
+            {
+              "name": {
+                "en": "Viktor (Pessi)",
+                "ru": "Виктор (Pessi)"
+              },
+              "goals": 2,
+              "source": "ea"
+            }
+          ]
+        }
+      ],
+      "actual_score": "5:0",
+      "actual_score_source": "ea_score_field",
+      "top_performer": {
+        "name": {
+          "en": "Andy (Tomáš Toman)",
+          "ru": "Энди (Томаш Томан)"
+        },
+        "rating": 9.3,
+        "goals": 0,
+        "assists": 0
+      },
+      "worst_rating": {
+        "name": {
+          "en": "Baha",
+          "ru": "Баха"
+        },
+        "rating": 7.7
+      },
+      "motm": [
+        {
+          "en": "Andy (Tomáš Toman)",
+          "ru": "Энди (Томаш Томан)"
+        }
+      ],
+      "red_cards": [],
+      "zero_pass_players": [],
+      "hat_tricks": [],
+      "scorers": [
+        {
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "goals": 1,
+          "source": "ea"
+        },
+        {
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "goals": 2,
+          "source": "ea"
+        }
+      ],
+      "wasteful": [],
+      "comeback": null,
+      "players": [
+        {
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "gamertag": "Farhad_22M",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 8.3,
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passesmade": 11,
+          "passattempts": 15,
+          "tacklesmade": 3,
+          "tackleattempts": 4,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Andy (Tomáš Toman)",
+            "ru": "Энди (Томаш Томан)"
+          },
+          "gamertag": "endy_koala",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 9.3,
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passesmade": 5,
+          "passattempts": 7,
+          "tacklesmade": 6,
+          "tackleattempts": 10,
+          "mom": 1,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Viktor (Pessi)",
+            "ru": "Виктор (Pessi)"
+          },
+          "gamertag": "talismanvik",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 9.2,
+          "goals": 2,
+          "assists": 1,
+          "shots": 4,
+          "passesmade": 11,
+          "passattempts": 15,
+          "tacklesmade": 2,
+          "tackleattempts": 6,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "gamertag": "baha_363636",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 7.7,
+          "goals": 0,
+          "assists": 2,
+          "shots": 1,
+          "passesmade": 13,
+          "passattempts": 17,
+          "tacklesmade": 0,
+          "tackleattempts": 2,
+          "mom": 0,
+          "redcards": 0
+        }
+      ],
+      "played_at": "2026-12-30T22:00:24+01:00"
+    },
     {
       "matchId": "295592585200020",
       "date": "30.12.2026 21:02",
@@ -10904,6 +11536,280 @@
   ],
   "matches": [
     {
+      "matchId": "296086109550295",
+      "date": "30.12.2026 22:15",
+      "type": "league",
+      "opponent": "Inter yourmum",
+      "result": "dnf_win",
+      "ea_score": [
+        5,
+        0
+      ],
+      "actual_score": [
+        5,
+        0
+      ],
+      "actual_score_source": "ea_score_field",
+      "quit_reason": null,
+      "played_at": "2026-12-30T22:15:49+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "endy_koala",
+          "en": "Man of the match: Andy (Tomáš Toman)",
+          "ru": "Игрок матча: Энди (Томаш Томан)"
+        },
+        {
+          "kind": "perfect_10",
+          "player": "endy_koala",
+          "en": "Perfect 10: Andy (Tomáš Toman)",
+          "ru": "Идеальная 10: Энди (Томаш Томан)",
+          "value": 10.0
+        },
+        {
+          "kind": "brace",
+          "player": "baha_363636",
+          "en": "Brace: Baha",
+          "ru": "Дубль: Баха",
+          "value": 2
+        },
+        {
+          "kind": "opponent_quit",
+          "player": null,
+          "en": "Opponent quit around 57', real score 5:0",
+          "ru": "Соперник вышел из матча примерно на 57-й минуте, реальный счёт 5:0",
+          "value": {
+            "minute": 57,
+            "score": "5:0"
+          }
+        },
+        {
+          "kind": "clean_sheet",
+          "player": null,
+          "en": "Clean sheet (5:0)",
+          "ru": "Сухой матч (5:0)",
+          "value": "5:0"
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 18 matches in a row",
+          "ru": "Zestion забивает 18 матчей подряд",
+          "value": 18
+        },
+        {
+          "kind": "unattributed_goals",
+          "player": null,
+          "en": "1 goal without a known scorer",
+          "ru": "1 гол без известного автора",
+          "value": 1
+        }
+      ],
+      "players": [
+        {
+          "gamertag": "Farhad_22M",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 7.4,
+          "userResult": "0",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passesmade": 8,
+          "passattempts": 12,
+          "tacklesmade": 1,
+          "tackleattempts": 2,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "endy_koala",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 10.0,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 1,
+          "shots": 1,
+          "passesmade": 11,
+          "passattempts": 14,
+          "tacklesmade": 2,
+          "tackleattempts": 5,
+          "mom": 1,
+          "redcards": 0
+        },
+        {
+          "gamertag": "talismanvik",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 8.8,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 1,
+          "shots": 3,
+          "passesmade": 13,
+          "passattempts": 16,
+          "tacklesmade": 2,
+          "tackleattempts": 6,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "baha_363636",
+          "source": "ea",
+          "secondsPlayed": 3394,
+          "rating": 9.7,
+          "userResult": "0",
+          "goals": 2,
+          "assists": 1,
+          "shots": 3,
+          "passesmade": 10,
+          "passattempts": 12,
+          "tacklesmade": 0,
+          "tackleattempts": 0,
+          "mom": 0,
+          "redcards": 0
+        }
+      ]
+    },
+    {
+      "matchId": "295898351970365",
+      "date": "30.12.2026 22:00",
+      "type": "league",
+      "opponent": "ggggolm",
+      "result": "dnf_win",
+      "ea_score": [
+        5,
+        0
+      ],
+      "actual_score": [
+        5,
+        0
+      ],
+      "actual_score_source": "ea_score_field",
+      "quit_reason": null,
+      "played_at": "2026-12-30T22:00:24+01:00",
+      "events": [
+        {
+          "kind": "motm",
+          "player": "endy_koala",
+          "en": "Man of the match: Andy (Tomáš Toman)",
+          "ru": "Игрок матча: Энди (Томаш Томан)"
+        },
+        {
+          "kind": "brace",
+          "player": "talismanvik",
+          "en": "Brace: Pessi",
+          "ru": "Дубль: Песси",
+          "value": 2
+        },
+        {
+          "kind": "opponent_quit",
+          "player": null,
+          "en": "Opponent quit around 79', real score 5:0",
+          "ru": "Соперник вышел из матча примерно на 79-й минуте, реальный счёт 5:0",
+          "value": {
+            "minute": 79,
+            "score": "5:0"
+          }
+        },
+        {
+          "kind": "clean_sheet",
+          "player": null,
+          "en": "Clean sheet (5:0)",
+          "ru": "Сухой матч (5:0)",
+          "value": "5:0"
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 17 matches in a row",
+          "ru": "Zestion забивает 17 матчей подряд",
+          "value": 17
+        },
+        {
+          "kind": "scoring_streak",
+          "player": "Farhad_22M",
+          "en": "Farhad scored in 4 of his matches in a row",
+          "ru": "Фархад забивает 4 матча подряд",
+          "value": 4
+        },
+        {
+          "kind": "unattributed_goals",
+          "player": null,
+          "en": "2 goals without a known scorer",
+          "ru": "2 гола без известного автора",
+          "value": 2
+        }
+      ],
+      "players": [
+        {
+          "gamertag": "Farhad_22M",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 8.3,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passesmade": 11,
+          "passattempts": 15,
+          "tacklesmade": 3,
+          "tackleattempts": 4,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "endy_koala",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 9.3,
+          "userResult": "0",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passesmade": 5,
+          "passattempts": 7,
+          "tacklesmade": 6,
+          "tackleattempts": 10,
+          "mom": 1,
+          "redcards": 0
+        },
+        {
+          "gamertag": "talismanvik",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 9.2,
+          "userResult": "0",
+          "goals": 2,
+          "assists": 1,
+          "shots": 4,
+          "passesmade": 11,
+          "passattempts": 15,
+          "tacklesmade": 2,
+          "tackleattempts": 6,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "baha_363636",
+          "source": "ea",
+          "secondsPlayed": 4728,
+          "rating": 7.7,
+          "userResult": "0",
+          "goals": 0,
+          "assists": 2,
+          "shots": 1,
+          "passesmade": 13,
+          "passattempts": 17,
+          "tacklesmade": 0,
+          "tackleattempts": 2,
+          "mom": 0,
+          "redcards": 0
+        }
+      ]
+    },
+    {
       "matchId": "295592585200020",
       "date": "30.12.2026 21:02",
       "type": "league",
@@ -13756,12 +14662,12 @@
       ]
     }
   ],
-  "data_as_of": "2026-12-30T21:29:16+01:00",
+  "data_as_of": "2026-12-30T22:19:14+01:00",
   "latest_match": {
-    "matchId": "295592585200020",
-    "timestamp": "2026-12-30T21:02:35+01:00",
-    "opponent": "17GR25",
-    "score": "1:2"
+    "matchId": "296086109550295",
+    "timestamp": "2026-12-30T22:15:49+01:00",
+    "opponent": "Inter yourmum",
+    "score": "5:0"
   },
-  "match_count": 28
+  "match_count": 30
 }

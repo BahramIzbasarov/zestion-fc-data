@@ -399,6 +399,7 @@
     "en": "...",
     "ru": "...",
     "streak": "...",
+    "award": "...",
     "priority": "..."
    }
   ],
@@ -407,7 +408,8 @@
     "kind": "...",
     "en": "...",
     "ru": "...",
-    "streak": "..."
+    "streak": "...",
+    "award": "..."
    }
   ],
   "team_streaks": {
@@ -516,6 +518,8 @@
    "result": "...",
    "ea_score": "...",
    "facts": "...",
+   "actual_score": "...",
+   "actual_score_source": "...",
    "top_performer": "...",
    "worst_rating": "...",
    "motm": "...",
@@ -527,8 +531,6 @@
    "comeback": "...",
    "players": "...",
    "played_at": "str: ISO 8601 played-at time, Europe/Prague",
-   "actual_score": "...",
-   "actual_score_source": "...",
    "joined_late": "...",
    "rage_quit": "...",
    "recovered_players": "...",

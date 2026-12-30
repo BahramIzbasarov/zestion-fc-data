@@ -1,7 +1,7 @@
 {
   "ballonDRat": {
     "winner": "Farhad",
-    "detail": "Score 4.84 · 14 G, 8 A, 0 MOTM, avg 7.31, 0 red, left first 0x, 15 games. Runner-up: Baha (4.22)"
+    "detail": "Score 4.46 · 15 G, 8 A, 0 MOTM, avg 7.38, 0 red, left first 0x, 17 games. Runner-up: Baha (4.41)"
   },
   "rageQuitterOfYear": {
     "winner": "Andy (Tomáš Toman)",
@@ -9,50 +9,50 @@
   },
   "powerRankings": [
     {
-      "name": "Viktor (Pessi)",
-      "note": "2026-W53 · Score 8.14 · No change",
-      "rank": 1,
-      "score": 8.14,
-      "games": 24,
-      "goals": 16,
-      "assists": 15,
-      "avgRating": 7.62,
-      "previousRank": 1,
-      "movement": "No change"
-    },
-    {
-      "name": "Farhad",
-      "note": "2026-W53 · Score 8.0 · ↑ 3 from 5",
-      "rank": 2,
-      "score": 8.0,
-      "games": 14,
-      "goals": 14,
-      "assists": 7,
-      "avgRating": 7.35,
-      "previousRank": 5,
-      "movement": "↑ 3"
-    },
-    {
       "name": "Andy (Tomáš Toman)",
-      "note": "2026-W53 · Score 8.0 · ↓ 1 from 2",
-      "rank": 3,
-      "score": 8.0,
-      "games": 13,
-      "goals": 4,
-      "assists": 2,
-      "avgRating": 7.82,
+      "note": "2026-W53 · Score 8.31 · ↑ 1 from 2",
+      "rank": 1,
+      "score": 8.31,
+      "games": 15,
+      "goals": 5,
+      "assists": 3,
+      "avgRating": 8.06,
       "previousRank": 2,
+      "movement": "↑ 1"
+    },
+    {
+      "name": "Viktor (Pessi)",
+      "note": "2026-W53 · Score 8.28 · ↓ 1 from 1",
+      "rank": 2,
+      "score": 8.28,
+      "games": 26,
+      "goals": 19,
+      "assists": 17,
+      "avgRating": 7.72,
+      "previousRank": 1,
       "movement": "↓ 1"
     },
     {
+      "name": "Farhad",
+      "note": "2026-W53 · Score 8.01 · ↑ 2 from 5",
+      "rank": 3,
+      "score": 8.01,
+      "games": 16,
+      "goals": 15,
+      "assists": 7,
+      "avgRating": 7.41,
+      "previousRank": 5,
+      "movement": "↑ 2"
+    },
+    {
       "name": "Baha",
-      "note": "2026-W53 · Score 7.66 · ↓ 1 from 3",
+      "note": "2026-W53 · Score 7.86 · ↓ 1 from 3",
       "rank": 4,
-      "score": 7.66,
-      "games": 18,
-      "goals": 13,
-      "assists": 8,
-      "avgRating": 7.1,
+      "score": 7.86,
+      "games": 20,
+      "goals": 15,
+      "assists": 11,
+      "avgRating": 7.26,
       "previousRank": 3,
       "movement": "↓ 1"
     },
@@ -71,46 +71,46 @@
   ],
   "rankingWeek": {
     "week": "2026-W53",
-    "matches": 27,
+    "matches": 29,
     "from": "2026-12-28T20:03",
-    "to": "2026-12-30T21:02",
+    "to": "2026-12-30T22:15",
     "previousWeek": "2026-W52"
   },
   "other": [
     {
       "title": "Ghost Award",
       "winner": "Farhad",
-      "detail": "14 G + 8 A in 15 of 28 matches",
+      "detail": "15 G + 8 A in 17 of 30 matches",
       "criterion": "Most goals and assists per game among players with 3+ games who played under 60% of all matches."
     },
     {
       "title": "Iron Man",
       "winner": "Viktor (Pessi)",
-      "detail": "1874 min in 25 games",
+      "detail": "2009 min in 27 games",
       "criterion": "Most minutes played."
     },
     {
       "title": "Sniper",
       "winner": "Farhad",
-      "detail": "14 goals from 31 shots (45%)",
+      "detail": "15 goals from 34 shots (44%)",
       "criterion": "Best shot conversion, min 5 shots."
     },
     {
       "title": "Playmaker",
-      "winner": "Rauf (coach)",
-      "detail": "18 assists in 24 games",
+      "winner": "Viktor (Pessi), Rauf (coach)",
+      "detail": "Viktor (Pessi): 18 assists in 27 games; Rauf (coach): 18 assists in 24 games",
       "criterion": "Most assists."
     },
     {
       "title": "Red Menace",
       "winner": "Viktor (Pessi)",
-      "detail": "4 red cards in 25 games",
+      "detail": "4 red cards in 27 games",
       "criterion": "Most red cards."
     },
     {
       "title": "Golden Mustard",
       "winner": "Viktor (Pessi)",
-      "detail": "12 yellow cards in 25 games",
+      "detail": "12 yellow cards in 27 games",
       "criterion": "Most yellow cards. Yellow cards come from EA event counters and are unverified."
     }
   ],
@@ -122,13 +122,13 @@
         {
           "label": "Latest 5 matches",
           "matches": 5,
-          "points": 9,
-          "ppg": 1.8,
-          "wins": 3,
+          "points": 12,
+          "ppg": 2.4,
+          "wins": 4,
           "draws": 0,
-          "losses": 2,
+          "losses": 1,
           "quits": 0,
-          "goals": "15–12"
+          "goals": "19–8"
         },
         {
           "label": "Previous 5 matches",
@@ -139,34 +139,34 @@
           "draws": 0,
           "losses": 3,
           "quits": 1,
-          "goals": "15–26"
+          "goals": "12–22"
         }
       ]
     },
     "teamStreaks": [
       {
         "label": "Wins in a row",
-        "current": 0,
+        "current": 2,
         "longest": 2,
-        "since": "—"
+        "since": "30 Dec, 22:00 vs ggggolm"
       },
       {
         "label": "Losses in a row (incl. our DNF)",
-        "current": 1,
-        "longest": 4,
-        "since": "30 Dec, 21:02 vs 17GR25"
-      },
-      {
-        "label": "Unbeaten (wins, draws, opponent quits)",
         "current": 0,
-        "longest": 2,
+        "longest": 4,
         "since": "—"
       },
       {
+        "label": "Unbeaten (wins, draws, opponent quits)",
+        "current": 2,
+        "longest": 2,
+        "since": "30 Dec, 22:00 vs ggggolm"
+      },
+      {
         "label": "Winless (draws, losses, our DNF)",
-        "current": 1,
+        "current": 0,
         "longest": 4,
-        "since": "30 Dec, 21:02 vs 17GR25"
+        "since": "—"
       },
       {
         "label": "Our rage-quits in a row",
@@ -176,15 +176,15 @@
       },
       {
         "label": "Opponent quits in a row",
-        "current": 0,
-        "longest": 1,
-        "since": "—"
+        "current": 2,
+        "longest": 2,
+        "since": "30 Dec, 22:00 vs ggggolm"
       },
       {
         "label": "Completed matches in a row",
-        "current": 1,
+        "current": 0,
         "longest": 7,
-        "since": "30 Dec, 21:02 vs 17GR25"
+        "since": "—"
       },
       {
         "label": "Clean sheets in a row (completed matches)",
@@ -194,19 +194,19 @@
       },
       {
         "label": "Team scored in a row (real score in DNF)",
-        "current": 16,
-        "longest": 16,
+        "current": 18,
+        "longest": 18,
         "since": "29 Dec, 20:59 vs Destroyers"
       }
     ],
     "playerStreaks": [
       {
         "name": "Viktor (Pessi)",
-        "games": 25,
-        "scoring": 0,
-        "goalDrought": 1,
+        "games": 27,
+        "scoring": 2,
+        "goalDrought": 0,
         "redCards": 4,
-        "cleanDiscipline": 15,
+        "cleanDiscipline": 17,
         "firstToLeave": 0
       },
       {
@@ -220,29 +220,29 @@
       },
       {
         "name": "Baha",
-        "games": 19,
-        "scoring": 0,
-        "goalDrought": 2,
+        "games": 21,
+        "scoring": 1,
+        "goalDrought": 0,
         "redCards": 0,
-        "cleanDiscipline": 19,
+        "cleanDiscipline": 21,
         "firstToLeave": 0
       },
       {
         "name": "Farhad",
-        "games": 15,
-        "scoring": 3,
-        "goalDrought": 0,
+        "games": 17,
+        "scoring": 0,
+        "goalDrought": 1,
         "redCards": 0,
-        "cleanDiscipline": 15,
+        "cleanDiscipline": 17,
         "firstToLeave": 0
       },
       {
         "name": "Andy (Tomáš Toman)",
-        "games": 14,
+        "games": 16,
         "scoring": 1,
         "goalDrought": 0,
         "redCards": 0,
-        "cleanDiscipline": 14,
+        "cleanDiscipline": 16,
         "firstToLeave": 3
       }
     ],
