@@ -913,6 +913,97 @@
               "crestAssetId": "99160307"
             }
           }
+        },
+        {
+          "snapshot_ts": 1798673340,
+          "snapshot_at": "2026-12-31T00:29:00+01:00",
+          "snapshot_time_source": "folder name",
+          "source_folder": "20261231-0029",
+          "source": "/workspace/zestion/raw/20261231-0029",
+          "files": [
+            "info.json",
+            "overall.json"
+          ],
+          "ingested_at": "2026-12-31T00:29:23+01:00",
+          "hash": "4565a4ae6fe74a9652f3f51d9578a703467207e8173f389e2e7fbba2b58e427c",
+          "skillRating": 1505,
+          "overall": {
+            "clubId": "1655042",
+            "bestDivision": null,
+            "bestFinishGroup": null,
+            "finishesInDivision1Group1": "0",
+            "finishesInDivision2Group1": "0",
+            "finishesInDivision3Group1": "0",
+            "finishesInDivision4Group1": "0",
+            "finishesInDivision5Group1": "0",
+            "finishesInDivision6Group1": "0",
+            "gamesPlayed": "391",
+            "gamesPlayedPlayoff": "17",
+            "goals": "929",
+            "goalsAgainst": "1077",
+            "promotions": "11",
+            "relegations": "8",
+            "losses": "187",
+            "ties": "44",
+            "wins": "160",
+            "lastMatch0": "1",
+            "lastMatch1": "1",
+            "lastMatch2": "1",
+            "lastMatch3": "2",
+            "lastMatch4": "1",
+            "lastMatch5": "-1",
+            "lastMatch6": "-1",
+            "lastMatch7": "-1",
+            "lastMatch8": "-1",
+            "lastMatch9": "-1",
+            "lastOpponent0": "2926421",
+            "lastOpponent1": "3021044",
+            "lastOpponent2": "2300117",
+            "lastOpponent3": "2903678",
+            "lastOpponent4": "2286009",
+            "lastOpponent5": "27957",
+            "lastOpponent6": "17310",
+            "lastOpponent7": "3014045",
+            "lastOpponent8": "2833099",
+            "lastOpponent9": "1182712",
+            "wstreak": "3",
+            "unbeatenstreak": "3",
+            "skillRating": "1505",
+            "reputationtier": "1",
+            "leagueAppearances": "374"
+          },
+          "info": {
+            "name": "Zestion FC",
+            "clubId": 1655042,
+            "regionId": 4539733,
+            "teamId": 10,
+            "customKit": {
+              "stadName": "Tier 1 Stadium",
+              "kitId": "81920",
+              "seasonalTeamId": "131914",
+              "seasonalKitId": "1080639488",
+              "selectedKitType": "1",
+              "customKitId": "7852",
+              "kitColor1": "14356498",
+              "kitColor2": "14935011",
+              "kitColor3": "11385026",
+              "kitColor4": "15921906",
+              "customAwayKitId": "7852",
+              "kitAColor1": "6316123",
+              "kitAColor2": "11385026",
+              "kitAColor3": "14356498",
+              "kitAColor4": "11385026",
+              "customThirdKitId": "7631",
+              "kitThrdColor1": "16687883",
+              "kitThrdColor2": "592653",
+              "kitThrdColor3": "11605302",
+              "kitThrdColor4": "12591158",
+              "dCustomKit": "0",
+              "customKeeperKitId": "5034",
+              "crestColor": "10278653",
+              "crestAssetId": "99160307"
+            }
+          }
         }
       ]
     },
@@ -3259,5 +3350,5 @@
       "approximate_reason": "no opponent snapshot"
     }
   },
-  "linked_at": "2026-12-30T22:19:12+01:00"
+  "linked_at": "2026-12-31T00:29:23+01:00"
 }

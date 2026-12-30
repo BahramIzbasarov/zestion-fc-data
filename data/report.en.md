@@ -1,5 +1,5 @@
 # Zestion FC: stats
-_Generated 2026-12-30T22:29:14+01:00 (Prague). Matches in archive: 30._
+_Generated 2026-12-31T00:29:24+01:00 (Prague). Matches in archive: 30._
 
 ## Season and form
 - All archived: 30 matches: 7 wins, 1 draw, 10 losses, 6 DNF losses (we quit), 6 wins by opponent DNF.
@@ -93,7 +93,7 @@ _Minute ≈ secondsPlayed / 60. A full match ≈ 5565 s (completed matches: 5500
 _Late join vs leaving: EA's gameTime is the match clock when the player's spell ended. secondsPlayed < gameTime = joined late; gameTime shorter than the match = left early. Minutes are estimates (join ≈ (gameTime − secondsPlayed) / 60)._
 
 ## Opponent strength and matchmaking
-_Our skillRating: **1505** (snapshot 2026-12-30T22:19:00+01:00). Bands by opponent rating minus ours: stronger > +75, weaker < −75, similar within ±75. EA does not publish past ratings, so each match uses the stored snapshot closest to it; 20 of 30 matches rely on ratings captured later or earlier, so treat them as **approximate**. No current division is available from EA; "best div." is the best division the club ever reached._
+_Our skillRating: **1505** (snapshot 2026-12-31T00:29:00+01:00). Bands by opponent rating minus ours: stronger > +75, weaker < −75, similar within ±75. EA does not publish past ratings, so each match uses the stored snapshot closest to it; 20 of 30 matches rely on ratings captured later or earlier, so treat them as **approximate**. No current division is available from EA; "best div." is the best division the club ever reached._
 
 ### By rating band
 | Band | Matches | Share | W | D | L | Our DNF | Opp. DNF | Goals (completed) | Real score in our DNFs | Quit rate | Pts/match |

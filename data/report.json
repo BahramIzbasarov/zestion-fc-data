@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:29:14+01:00",
+  "generated_at": "2026-12-31T00:29:24+01:00",
   "club_id": "1655042",
   "archive": {
     "matches": 30,
@@ -1419,9 +1419,9 @@
     "threshold": 75,
     "threshold_note": "stronger: opponent skillRating more than 75 above ours; weaker: more than 75 below; similar otherwise. 75 is about 5% of our rating (1462) and separates the cluster of opponents within ~30 points of us from the group 88+ points above.",
     "our_skill_rating_latest": 1505,
-    "our_snapshot_latest_at": "2026-12-30T22:19:00+01:00",
+    "our_snapshot_latest_at": "2026-12-31T00:29:00+01:00",
     "snapshots_available": {
-      "1655042": 10,
+      "1655042": 11,
       "102983": 1,
       "1477438": 1,
       "1837845": 1,
@@ -14662,7 +14662,7 @@
       ]
     }
   ],
-  "data_as_of": "2026-12-30T22:29:14+01:00",
+  "data_as_of": "2026-12-31T00:29:24+01:00",
   "latest_match": {
     "matchId": "296086109550295",
     "timestamp": "2026-12-30T22:15:49+01:00",
