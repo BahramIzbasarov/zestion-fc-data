@@ -2,7 +2,7 @@
   "version": 1,
   "cooldown_recaps": 5,
   "created": "2026-12-29T22:12:34+01:00",
-  "updated": "2026-12-30T21:30:55+01:00",
+  "updated": "2026-12-30T22:21:14+01:00",
   "note": "Running gags. recaps[] is the ordered list of posted recaps; a gag/trait/phrase used in any of the last cooldown_recaps recaps is on cooldown. See pipeline/README.md.",
   "subjects": {
     "pessi": {
@@ -421,11 +421,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 3,
-        "matchId": "292406648440230",
-        "date": "29.12.2026 20:59"
+        "recap": 19,
+        "matchId": "295898351970365",
+        "date": "30.12.2026 22:00"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 3,
@@ -433,6 +433,12 @@
           "date": "29.12.2026 20:59",
           "at": "2026-12-29T22:12:34+01:00",
           "note": "same coach, or another new surname?"
+        },
+        {
+          "recap": 19,
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00",
+          "at": "2026-12-30T22:20:45+01:00"
         }
       ]
     },
@@ -970,17 +976,23 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 13,
-        "matchId": "295042628920363",
-        "date": "30.12.2026 18:19"
+        "recap": 20,
+        "matchId": "296086109550295",
+        "date": "30.12.2026 22:15"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 13,
           "matchId": "295042628920363",
           "date": "30.12.2026 18:19",
           "at": "2026-12-30T18:26:44+01:00"
+        },
+        {
+          "recap": 20,
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15",
+          "at": "2026-12-30T22:21:14+01:00"
         }
       ]
     },
@@ -1011,11 +1023,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 8,
-        "matchId": "293140120300102",
-        "date": "29.12.2026 23:15"
+        "recap": 19,
+        "matchId": "295898351970365",
+        "date": "30.12.2026 22:00"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 8,
@@ -1023,6 +1035,12 @@
           "date": "29.12.2026 23:15",
           "at": "2026-12-29T23:23:21+01:00",
           "note": "shame card Rauf 4.0, clown nose"
+        },
+        {
+          "recap": 19,
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00",
+          "at": "2026-12-30T22:20:45+01:00"
         }
       ]
     },
@@ -1276,9 +1294,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 20,
+        "matchId": "296086109550295",
+        "date": "30.12.2026 22:15"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 20,
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15",
+          "at": "2026-12-30T22:21:14+01:00"
+        }
+      ]
     },
     {
       "id": "club-rq-03",
@@ -2325,6 +2354,82 @@
         "The white gloves came home spotless",
         "The defence has not signed up for a streak of its own"
       ]
+    },
+    {
+      "n": 19,
+      "matchId": "295898351970365",
+      "date": "30.12.2026 22:00",
+      "opponent": "ggggolm",
+      "score": "5:0",
+      "recorded_at": "2026-12-30T22:20:45+01:00",
+      "gags": [
+        "farhad-cousin-01",
+        "rauf-name-02"
+      ],
+      "trait_uses": [
+        {
+          "subject": "toman",
+          "trait": "tackles without shots",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "pessi",
+          "trait": "scoring versus defending",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "baha",
+          "trait": "courier assists",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "rat",
+          "trait": "lost property",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "Nervous bastard spent the match repossessing balls like a debt collector",
+        "Storage fees are payable in cheese."
+      ]
+    },
+    {
+      "n": 20,
+      "matchId": "296086109550295",
+      "date": "30.12.2026 22:15",
+      "opponent": "Inter yourmum",
+      "score": "5:0",
+      "recorded_at": "2026-12-30T22:21:14+01:00",
+      "gags": [
+        "club-rq-02",
+        "farhad-loved-01"
+      ],
+      "trait_uses": [
+        {
+          "subject": "toman",
+          "trait": "efficient shooting",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "baha",
+          "trait": "autograph hunting",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "pessi",
+          "trait": "accurate distributor",
+          "note": "trait used without a stored gag"
+        },
+        {
+          "subject": "rauf",
+          "trait": "absent coach couch",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "A critic never takes the stage.",
+        "I'm confiscating his orange boots"
+      ]
     }
   ],
   "phrases": [
@@ -3200,6 +3305,74 @@
           "recap": 18,
           "matchId": "295592585200020",
           "date": "30.12.2026 21:02"
+        }
+      ]
+    },
+    {
+      "phrase": "Nervous bastard spent the match repossessing balls like a debt collector",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 19,
+        "matchId": "295898351970365",
+        "date": "30.12.2026 22:00"
+      },
+      "history": [
+        {
+          "recap": 19,
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00"
+        }
+      ]
+    },
+    {
+      "phrase": "Storage fees are payable in cheese.",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 19,
+        "matchId": "295898351970365",
+        "date": "30.12.2026 22:00"
+      },
+      "history": [
+        {
+          "recap": 19,
+          "matchId": "295898351970365",
+          "date": "30.12.2026 22:00"
+        }
+      ]
+    },
+    {
+      "phrase": "A critic never takes the stage.",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 20,
+        "matchId": "296086109550295",
+        "date": "30.12.2026 22:15"
+      },
+      "history": [
+        {
+          "recap": 20,
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15"
+        }
+      ]
+    },
+    {
+      "phrase": "I'm confiscating his orange boots",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 20,
+        "matchId": "296086109550295",
+        "date": "30.12.2026 22:15"
+      },
+      "history": [
+        {
+          "recap": 20,
+          "matchId": "296086109550295",
+          "date": "30.12.2026 22:15"
         }
       ]
     }
