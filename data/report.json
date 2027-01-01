@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-31T00:29:24+01:00",
+  "generated_at": "2027-01-01T14:51:35+01:00",
   "club_id": "1655042",
   "archive": {
-    "matches": 30,
+    "matches": 31,
     "wins": 7,
     "draws": 1,
-    "losses": 10,
+    "losses": 11,
     "dnf_losses": 6,
     "dnf_wins": 6,
-    "goals_for_completed": 55,
-    "goals_against_completed": 65,
+    "goals_for_completed": 59,
+    "goals_against_completed": 70,
     "dnf_actual_goals_for": 25,
     "dnf_actual_goals_against": 24,
     "our_dnf_actual_goals_for": 2,
     "our_dnf_actual_goals_against": 22,
     "opp_dnf_actual_goals_for": 23,
     "opp_dnf_actual_goals_against": 2,
-    "goals_for_total": 80,
-    "goals_against_total": 89
+    "goals_for_total": 84,
+    "goals_against_total": 94
   },
   "goal_reconciliation": {
-    "club_goals_for": 80,
-    "club_goals_against": 89,
-    "attributed_player_goals": 73,
-    "unattributed_goals": 7,
+    "club_goals_for": 84,
+    "club_goals_against": 94,
+    "attributed_player_goals": 76,
+    "unattributed_goals": 8,
     "excess_player_goals": 0,
     "matches": [
       {
@@ -96,6 +96,19 @@
         "recovered_players": [],
         "override_players": [],
         "explanation": "scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player"
+      },
+      {
+        "matchId": "300474038410419",
+        "opponent": "Sg Itzgrund",
+        "result": "loss",
+        "score": "4:5",
+        "club_goals": 4,
+        "player_goals": 3,
+        "difference": 1,
+        "status": "unattributed",
+        "recovered_players": [],
+        "override_players": [],
+        "explanation": "scorer unrecoverable from EA data (could be an AI player or an opponent own goal); not assigned to any player"
       }
     ]
   },
@@ -108,48 +121,48 @@
   "overrides_count": 0,
   "full_match_seconds": 5565,
   "full_match_seconds_observed": [
-    5500,
+    5496,
     5629,
-    5565
+    5561
   ],
   "season": {
     "all_archived": {
-      "matches": 30,
+      "matches": 31,
       "wins": 7,
       "draws": 1,
-      "losses": 10,
+      "losses": 11,
       "dnf_losses": 6,
       "dnf_wins": 6,
-      "goals_for_completed": 55,
-      "goals_against_completed": 65,
+      "goals_for_completed": 59,
+      "goals_against_completed": 70,
       "dnf_actual_goals_for": 25,
       "dnf_actual_goals_against": 24,
       "our_dnf_actual_goals_for": 2,
       "our_dnf_actual_goals_against": 22,
       "opp_dnf_actual_goals_for": 23,
       "opp_dnf_actual_goals_against": 2,
-      "goals_for_total": 80,
-      "goals_against_total": 89
+      "goals_for_total": 84,
+      "goals_against_total": 94
     },
     "by_type": {
       "league": {
         "all_archived": {
-          "matches": 30,
+          "matches": 31,
           "wins": 7,
           "draws": 1,
-          "losses": 10,
+          "losses": 11,
           "dnf_losses": 6,
           "dnf_wins": 6,
-          "goals_for_completed": 55,
-          "goals_against_completed": 65,
+          "goals_for_completed": 59,
+          "goals_against_completed": 70,
           "dnf_actual_goals_for": 25,
           "dnf_actual_goals_against": 24,
           "our_dnf_actual_goals_for": 2,
           "our_dnf_actual_goals_against": 22,
           "opp_dnf_actual_goals_for": 23,
           "opp_dnf_actual_goals_against": 2,
-          "goals_for_total": 80,
-          "goals_against_total": 89
+          "goals_for_total": 84,
+          "goals_against_total": 94
         },
         "last_10": {
           "matches": 10,
@@ -158,7 +171,7 @@
           "losses": 4,
           "dnf_losses": 1,
           "dnf_wins": 4,
-          "goals_for_completed": 12,
+          "goals_for_completed": 14,
           "goals_against_completed": 22,
           "dnf_actual_goals_for": 19,
           "dnf_actual_goals_against": 8,
@@ -166,10 +179,11 @@
           "our_dnf_actual_goals_against": 6,
           "opp_dnf_actual_goals_for": 18,
           "opp_dnf_actual_goals_against": 2,
-          "goals_for_total": 31,
+          "goals_for_total": 33,
           "goals_against_total": 30
         },
         "last_10_sequence": [
+          "loss",
           "dnf_win",
           "dnf_win",
           "loss",
@@ -178,7 +192,6 @@
           "loss",
           "dnf_win",
           "dnf_loss",
-          "loss",
           "loss"
         ]
       }
@@ -190,7 +203,7 @@
       "losses": 4,
       "dnf_losses": 1,
       "dnf_wins": 4,
-      "goals_for_completed": 12,
+      "goals_for_completed": 14,
       "goals_against_completed": 22,
       "dnf_actual_goals_for": 19,
       "dnf_actual_goals_against": 8,
@@ -198,18 +211,18 @@
       "our_dnf_actual_goals_against": 6,
       "opp_dnf_actual_goals_for": 18,
       "opp_dnf_actual_goals_against": 2,
-      "goals_for_total": 31,
+      "goals_for_total": 33,
       "goals_against_total": 30
     },
     "last_10_completed": {
       "matches": 10,
-      "wins": 3,
+      "wins": 2,
       "draws": 0,
-      "losses": 7,
+      "losses": 8,
       "dnf_losses": 0,
       "dnf_wins": 0,
       "goals_for_completed": 30,
-      "goals_against_completed": 40,
+      "goals_against_completed": 43,
       "dnf_actual_goals_for": 0,
       "dnf_actual_goals_against": 0,
       "our_dnf_actual_goals_for": 0,
@@ -217,10 +230,19 @@
       "opp_dnf_actual_goals_for": 0,
       "opp_dnf_actual_goals_against": 0,
       "goals_for_total": 30,
-      "goals_against_total": 40
+      "goals_against_total": 43
     },
-    "last_10_completed_form": "LWLLLLWLLW",
+    "last_10_completed_form": "LLWLLLLWLL",
     "last_10_completed_list": [
+      {
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19",
+        "type": "league",
+        "opponent": "Sg Itzgrund",
+        "kind": "loss",
+        "score": "4:5",
+        "actual_score": null
+      },
       {
         "matchId": "295592585200020",
         "date": "30.12.2026 21:02",
@@ -300,15 +322,6 @@
         "opponent": "Pandikspor FK",
         "kind": "loss",
         "score": "3:4",
-        "actual_score": null
-      },
-      {
-        "matchId": "292572637310153",
-        "date": "29.12.2026 22:01",
-        "type": "league",
-        "opponent": "FC Tirken",
-        "kind": "win",
-        "score": "4:2",
         "actual_score": null
       }
     ],
@@ -477,26 +490,26 @@
         "en": "Rauf (coach)",
         "ru": "Рауф (тренер)"
       },
-      "matches": 24,
-      "matches_played": 24,
-      "games": 24,
-      "completed_games": 16,
+      "matches": 25,
+      "matches_played": 25,
+      "games": 25,
+      "completed_games": 17,
       "dnf_games": 8,
-      "rating_games": 24,
+      "rating_games": 25,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 6,
       "override_games": 0,
-      "goals": 16,
+      "goals": 17,
       "assists": 18,
       "avg_rating": 6.63,
-      "passes_made": 692,
-      "pass_attempts": 865,
-      "pass_pct": 80.0,
-      "shots": 41,
-      "shot_conversion_pct": 39.0,
-      "tackles_made": 92,
-      "tackle_attempts": 301,
-      "tackle_pct": 30.6,
+      "passes_made": 697,
+      "pass_attempts": 875,
+      "pass_pct": 79.7,
+      "shots": 43,
+      "shot_conversion_pct": 39.5,
+      "tackles_made": 93,
+      "tackle_attempts": 305,
+      "tackle_pct": 30.5,
       "red_cards": 1,
       "motm": 1
     },
@@ -506,25 +519,25 @@
         "en": "Baha",
         "ru": "Баха"
       },
-      "matches": 21,
-      "matches_played": 21,
-      "games": 21,
-      "completed_games": 12,
+      "matches": 22,
+      "matches_played": 22,
+      "games": 22,
+      "completed_games": 13,
       "dnf_games": 9,
-      "rating_games": 21,
+      "rating_games": 22,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 3,
       "override_games": 0,
-      "goals": 16,
-      "assists": 11,
-      "avg_rating": 7.27,
-      "passes_made": 204,
-      "pass_attempts": 283,
-      "pass_pct": 72.1,
-      "shots": 44,
-      "shot_conversion_pct": 36.4,
-      "tackles_made": 10,
-      "tackle_attempts": 45,
+      "goals": 17,
+      "assists": 13,
+      "avg_rating": 7.34,
+      "passes_made": 221,
+      "pass_attempts": 307,
+      "pass_pct": 72.0,
+      "shots": 46,
+      "shot_conversion_pct": 37.0,
+      "tackles_made": 12,
+      "tackle_attempts": 54,
       "tackle_pct": 22.2,
       "red_cards": 0,
       "motm": 4
@@ -535,26 +548,26 @@
         "en": "Farhad",
         "ru": "Фархад"
       },
-      "matches": 17,
-      "matches_played": 17,
-      "games": 17,
-      "completed_games": 11,
+      "matches": 18,
+      "matches_played": 18,
+      "games": 18,
+      "completed_games": 12,
       "dnf_games": 6,
-      "rating_games": 17,
+      "rating_games": 18,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 2,
       "override_games": 0,
-      "goals": 15,
-      "assists": 8,
-      "avg_rating": 7.38,
-      "passes_made": 381,
-      "pass_attempts": 497,
-      "pass_pct": 76.7,
-      "shots": 34,
-      "shot_conversion_pct": 44.1,
-      "tackles_made": 46,
-      "tackle_attempts": 115,
-      "tackle_pct": 40.0,
+      "goals": 16,
+      "assists": 10,
+      "avg_rating": 7.47,
+      "passes_made": 405,
+      "pass_attempts": 526,
+      "pass_pct": 77.0,
+      "shots": 35,
+      "shot_conversion_pct": 45.7,
+      "tackles_made": 47,
+      "tackle_attempts": 120,
+      "tackle_pct": 39.2,
       "red_cards": 0,
       "motm": 0
     },
@@ -653,25 +666,25 @@
         "en": "Rauf (coach)",
         "ru": "Рауф (тренер)"
       },
-      "matches": 16,
-      "matches_played": 16,
-      "games": 16,
-      "completed_games": 16,
+      "matches": 17,
+      "matches_played": 17,
+      "games": 17,
+      "completed_games": 17,
       "dnf_games": 0,
-      "rating_games": 16,
+      "rating_games": 17,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 2,
       "override_games": 0,
-      "goals": 10,
+      "goals": 11,
       "assists": 15,
-      "avg_rating": 6.43,
-      "passes_made": 639,
-      "pass_attempts": 792,
-      "pass_pct": 80.7,
-      "shots": 31,
-      "shot_conversion_pct": 32.3,
-      "tackles_made": 84,
-      "tackle_attempts": 276,
+      "avg_rating": 6.44,
+      "passes_made": 644,
+      "pass_attempts": 802,
+      "pass_pct": 80.3,
+      "shots": 33,
+      "shot_conversion_pct": 33.3,
+      "tackles_made": 85,
+      "tackle_attempts": 280,
       "tackle_pct": 30.4,
       "red_cards": 1,
       "motm": 0
@@ -711,26 +724,26 @@
         "en": "Baha",
         "ru": "Баха"
       },
-      "matches": 12,
-      "matches_played": 12,
-      "games": 12,
-      "completed_games": 12,
+      "matches": 13,
+      "matches_played": 13,
+      "games": 13,
+      "completed_games": 13,
       "dnf_games": 0,
-      "rating_games": 12,
+      "rating_games": 13,
       "data_status": "complete",
       "recovered_games": 0,
       "override_games": 0,
-      "goals": 14,
-      "assists": 6,
-      "avg_rating": 7.63,
-      "passes_made": 127,
-      "pass_attempts": 191,
-      "pass_pct": 66.5,
-      "shots": 35,
-      "shot_conversion_pct": 40.0,
-      "tackles_made": 6,
-      "tackle_attempts": 35,
-      "tackle_pct": 17.1,
+      "goals": 15,
+      "assists": 8,
+      "avg_rating": 7.72,
+      "passes_made": 144,
+      "pass_attempts": 215,
+      "pass_pct": 67.0,
+      "shots": 37,
+      "shot_conversion_pct": 40.5,
+      "tackles_made": 8,
+      "tackle_attempts": 44,
+      "tackle_pct": 18.2,
       "red_cards": 0,
       "motm": 4
     },
@@ -740,26 +753,26 @@
         "en": "Farhad",
         "ru": "Фархад"
       },
-      "matches": 11,
-      "matches_played": 11,
-      "games": 11,
-      "completed_games": 11,
+      "matches": 12,
+      "matches_played": 12,
+      "games": 12,
+      "completed_games": 12,
       "dnf_games": 0,
-      "rating_games": 11,
+      "rating_games": 12,
       "data_status": "includes_approximate_recovered_stats",
       "recovered_games": 1,
       "override_games": 0,
-      "goals": 12,
-      "assists": 8,
-      "avg_rating": 7.45,
-      "passes_made": 314,
-      "pass_attempts": 408,
-      "pass_pct": 77.0,
-      "shots": 27,
-      "shot_conversion_pct": 44.4,
-      "tackles_made": 38,
-      "tackle_attempts": 97,
-      "tackle_pct": 39.2,
+      "goals": 13,
+      "assists": 10,
+      "avg_rating": 7.59,
+      "passes_made": 338,
+      "pass_attempts": 437,
+      "pass_pct": 77.3,
+      "shots": 28,
+      "shot_conversion_pct": 46.4,
+      "tackles_made": 39,
+      "tackle_attempts": 102,
+      "tackle_pct": 38.2,
       "red_cards": 0,
       "motm": 0
     },
@@ -1418,10 +1431,10 @@
   "opponents": {
     "threshold": 75,
     "threshold_note": "stronger: opponent skillRating more than 75 above ours; weaker: more than 75 below; similar otherwise. 75 is about 5% of our rating (1462) and separates the cluster of opponents within ~30 points of us from the group 88+ points above.",
-    "our_skill_rating_latest": 1505,
-    "our_snapshot_latest_at": "2026-12-31T00:29:00+01:00",
+    "our_skill_rating_latest": 1488,
+    "our_snapshot_latest_at": "2027-01-01T14:51:00+01:00",
     "snapshots_available": {
-      "1655042": 11,
+      "1655042": 12,
       "102983": 1,
       "1477438": 1,
       "1837845": 1,
@@ -1443,11 +1456,11 @@
       "1174444": 1,
       "2730194": 1
     },
-    "approximate_matches": 20,
+    "approximate_matches": 21,
     "division_note": "EA overallStats and clubs/info have no current division field; bestDivision is the best division ever reached.",
     "distribution": {
       "matches_rated": 20,
-      "matches_unrated": 10,
+      "matches_unrated": 11,
       "stronger": 7,
       "similar": 12,
       "weaker": 1,
@@ -2401,6 +2414,47 @@
         }
       },
       {
+        "opponent_id": "1713868",
+        "opponent": "Sg Itzgrund",
+        "opponent_skill_rating": null,
+        "our_skill_rating": 1488,
+        "rating_gap": null,
+        "band": "unknown",
+        "best_division": null,
+        "matches": [
+          {
+            "matchId": "300474038410419",
+            "date": "01.01.2027 14:19",
+            "result": "loss",
+            "score": "4:5",
+            "actual_score": null
+          }
+        ],
+        "record": {
+          "matches": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "our_dnf_quits": 0,
+          "opponent_dnf_quits": 0,
+          "completed": 1,
+          "goals_for_completed": 4,
+          "goals_against_completed": 5,
+          "dnf_actual_goals_for": 0,
+          "dnf_actual_goals_against": 0,
+          "our_dnf_actual_goals_for": 0,
+          "our_dnf_actual_goals_against": 0,
+          "opp_dnf_actual_goals_for": 0,
+          "opp_dnf_actual_goals_against": 0,
+          "goals_for_total": 4,
+          "goals_against_total": 5,
+          "our_quit_rate_pct": 0.0,
+          "points": 0,
+          "points_per_match": 0.0,
+          "points_per_match_incl_dnf_as_loss": 0.0
+        }
+      },
+      {
         "opponent_id": "2926421",
         "opponent": "Inter yourmum",
         "opponent_skill_rating": null,
@@ -2812,6 +2866,25 @@
       }
     ],
     "matches": [
+      {
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19",
+        "type": "league",
+        "opponent": "Sg Itzgrund",
+        "opponent_id": "1713868",
+        "result": "loss",
+        "score": "4:5",
+        "actual_score": null,
+        "our_skill_rating": 1488,
+        "opponent_skill_rating": null,
+        "rating_gap": null,
+        "band": "unknown",
+        "opponent_best_division": null,
+        "opponent_snapshot_at": null,
+        "opponent_snapshot_offset_hours": null,
+        "our_snapshot_at": "2027-01-01T14:51:00+01:00",
+        "approximate": true
+      },
       {
         "matchId": "296086109550295",
         "date": "30.12.2026 22:15",
@@ -3386,6 +3459,25 @@
   },
   "early_exits_in_completed": [
     {
+      "matchId": "300474038410419",
+      "date": "01.01.2027 14:19",
+      "opponent": "Sg Itzgrund",
+      "match_is_dnf": false,
+      "result": "loss",
+      "gamertag": "baha_363636",
+      "name": {
+        "en": "Baha",
+        "ru": "Баха"
+      },
+      "stats_source": "ea",
+      "secondsPlayed": 5001,
+      "gameTime": 5496,
+      "userResult": "0",
+      "match_clock_end": 5496,
+      "status": "joined_late",
+      "joined_minute": 8
+    },
+    {
       "matchId": "295352713350319",
       "date": "30.12.2026 20:26",
       "opponent": "FantaCalcio",
@@ -3520,6 +3612,25 @@
     }
   ],
   "participation": [
+    {
+      "matchId": "300474038410419",
+      "date": "01.01.2027 14:19",
+      "opponent": "Sg Itzgrund",
+      "match_is_dnf": false,
+      "result": "loss",
+      "gamertag": "baha_363636",
+      "name": {
+        "en": "Baha",
+        "ru": "Баха"
+      },
+      "stats_source": "ea",
+      "secondsPlayed": 5001,
+      "gameTime": 5496,
+      "userResult": "0",
+      "match_clock_end": 5496,
+      "status": "joined_late",
+      "joined_minute": 8
+    },
     {
       "matchId": "295374815890248",
       "date": "30.12.2026 20:44",
@@ -3771,58 +3882,34 @@
   "narrative": {
     "storylines": [
       {
-        "kind": "streak_extended",
-        "en": "Streak: wins in a row now 2.",
-        "ru": "Серия: победы подряд — теперь 2.",
+        "kind": "streak_broken",
+        "en": "Streak broken: wins in a row ended at 2.",
+        "ru": "Серия прервана: победы подряд закончилась на 2.",
         "streak": "wins"
       },
       {
-        "kind": "streak_extended",
-        "en": "Streak: unbeaten (wins, draws, opponent quits) now 2.",
-        "ru": "Серия: серия без поражений — теперь 2.",
+        "kind": "streak_broken",
+        "en": "Streak broken: unbeaten (wins, draws, opponent quits) ended at 2.",
+        "ru": "Серия прервана: серия без поражений закончилась на 2.",
         "streak": "unbeaten"
       },
       {
-        "kind": "streak_extended",
-        "en": "Streak: opponent quits in a row now 2.",
-        "ru": "Серия: выходы соперников подряд — теперь 2.",
+        "kind": "streak_broken",
+        "en": "Streak broken: opponent quits in a row ended at 2.",
+        "ru": "Серия прервана: выходы соперников подряд закончилась на 2.",
         "streak": "opponent_quits"
       },
       {
         "kind": "streak_extended",
-        "en": "Streak: team scored in a row (real score in DNF) now 18.",
-        "ru": "Серия: матчи подряд с голом — теперь 18.",
+        "en": "Streak: team scored in a row (real score in DNF) now 19.",
+        "ru": "Серия: матчи подряд с голом — теперь 19.",
         "streak": "scoring"
-      },
-      {
-        "kind": "award_change",
-        "en": "Playmaker (most assists) changed hands: Rauf (coach) -> Viktor (Pessi), Rauf (coach).",
-        "ru": "Плеймейкер (больше всех передач): было Рауф (тренер), стало Виктор (Pessi), Рауф (тренер).",
-        "award": "playmaker"
       },
       {
         "priority": 5,
         "kind": "no_red_streak",
         "en": "Viktor (Pessi) has gone 17 matches played without a red card (4 reds in total).",
         "ru": "Виктор (Pessi): 17 сыгранных матчей без красной (всего красных: 4)."
-      },
-      {
-        "priority": 4,
-        "kind": "team_streak",
-        "en": "Team streak: 2 wins in a row, since 30.12.2026 22:00 vs ggggolm.",
-        "ru": "Командная серия: 2 — победы подряд, с 30.12.2026 22:00 vs ggggolm."
-      },
-      {
-        "priority": 4,
-        "kind": "team_streak",
-        "en": "Team streak: 2 unbeaten (wins, draws, opponent quits), since 30.12.2026 22:00 vs ggggolm.",
-        "ru": "Командная серия: 2 — серия без поражений, с 30.12.2026 22:00 vs ggggolm."
-      },
-      {
-        "priority": 4,
-        "kind": "team_streak",
-        "en": "Team streak: 2 opponent quits in a row, since 30.12.2026 22:00 vs ggggolm.",
-        "ru": "Командная серия: 2 — выходы соперников подряд, с 30.12.2026 22:00 vs ggggolm."
       },
       {
         "priority": 4,
@@ -3839,14 +3926,14 @@
       {
         "priority": 4,
         "kind": "award",
-        "en": "Ballon d'Rat leader: Farhad (4.46; 15 G, 8 A, 0 MOTM, avg 7.38, 0 red, left first 0x, 17 games), ahead of Baha (4.41) by 0.05.",
-        "ru": "Лидер Ballon d'Rat: Фархад (4.46; 15 г., 8 п., 0 лучший игрок, ср. 7.38, 0 кр., первым ушёл 0р., 17 матчей), впереди Баха (4.41) на 0.05."
+        "en": "Ballon d'Rat leader: Farhad (4.61; 16 G, 10 A, 0 MOTM, avg 7.47, 0 red, left first 0x, 18 games), ahead of Baha (4.53) by 0.08.",
+        "ru": "Лидер Ballon d'Rat: Фархад (4.61; 16 г., 10 п., 0 лучший игрок, ср. 7.47, 0 кр., первым ушёл 0р., 18 матчей), впереди Баха (4.53) на 0.08."
       },
       {
         "priority": 3,
         "kind": "momentum",
-        "en": "Momentum: on the rise. Last 5: WQLQQ (12 pts, 2.4 per match, 0 rage-quit(s)); real goals 19:8. Previous 5: LLXQL (0.6 per match).",
-        "ru": "Настрой: на подъёме. Последние 5: WQLQQ (12 очк., 2.4 за матч, ливов: 0); реальные голы 19:8. Предыдущие 5: LLXQL (0.6 за матч)."
+        "en": "Momentum: on the rise. Last 5: QLQQL (9 pts, 1.8 per match, 0 rage-quit(s)); real goals 18:9. Previous 5: LXQLW (1.2 per match).",
+        "ru": "Настрой: на подъёме. Последние 5: QLQQL (9 очк., 1.8 за матч, ливов: 0); реальные голы 18:9. Предыдущие 5: LXQLW (1.2 за матч)."
       },
       {
         "priority": 3,
@@ -3863,112 +3950,92 @@
       {
         "priority": 2,
         "kind": "session",
-        "en": "Session 2026-12-30 (30.12.2026 17:38 - 30.12.2026 22:15): 10 matches, form LLXQLWQLQQ, 1 our rage-quit(s), 4 opponent quit(s), real goals 31:30.",
-        "ru": "Игровой вечер 2026-12-30 (30.12.2026 17:38 - 30.12.2026 22:15): матчей 10, форма LLXQLWQLQQ, наших ливов 1, выходов соперника 4, реальные голы 31:30."
+        "en": "Session 2027-01-01 (01.01.2027 14:19 - 01.01.2027 14:19): 1 matches, form L, 0 our rage-quit(s), 0 opponent quit(s), real goals 4:5.",
+        "ru": "Игровой вечер 2027-01-01 (01.01.2027 14:19 - 01.01.2027 14:19): матчей 1, форма L, наших ливов 0, выходов соперника 0, реальные голы 4:5."
       }
     ],
     "changes_since_previous": [
       {
-        "kind": "streak_extended",
-        "en": "Streak: wins in a row now 2.",
-        "ru": "Серия: победы подряд — теперь 2.",
+        "kind": "streak_broken",
+        "en": "Streak broken: wins in a row ended at 2.",
+        "ru": "Серия прервана: победы подряд закончилась на 2.",
         "streak": "wins"
       },
       {
-        "kind": "streak_extended",
-        "en": "Streak: unbeaten (wins, draws, opponent quits) now 2.",
-        "ru": "Серия: серия без поражений — теперь 2.",
+        "kind": "streak_broken",
+        "en": "Streak broken: unbeaten (wins, draws, opponent quits) ended at 2.",
+        "ru": "Серия прервана: серия без поражений закончилась на 2.",
         "streak": "unbeaten"
       },
       {
-        "kind": "streak_extended",
-        "en": "Streak: opponent quits in a row now 2.",
-        "ru": "Серия: выходы соперников подряд — теперь 2.",
+        "kind": "streak_broken",
+        "en": "Streak broken: opponent quits in a row ended at 2.",
+        "ru": "Серия прервана: выходы соперников подряд закончилась на 2.",
         "streak": "opponent_quits"
       },
       {
         "kind": "streak_extended",
-        "en": "Streak: team scored in a row (real score in DNF) now 18.",
-        "ru": "Серия: матчи подряд с голом — теперь 18.",
+        "en": "Streak: team scored in a row (real score in DNF) now 19.",
+        "ru": "Серия: матчи подряд с голом — теперь 19.",
         "streak": "scoring"
-      },
-      {
-        "kind": "award_change",
-        "en": "Playmaker (most assists) changed hands: Rauf (coach) -> Viktor (Pessi), Rauf (coach).",
-        "ru": "Плеймейкер (больше всех передач): было Рауф (тренер), стало Виктор (Pessi), Рауф (тренер).",
-        "award": "playmaker"
       }
     ],
     "team_streaks": {
       "wins": {
         "label": "wins in a row",
-        "current": 2,
+        "current": 0,
         "longest": 2,
-        "since": {
-          "matchId": "295898351970365",
-          "date": "30.12.2026 22:00",
-          "opponent": "ggggolm",
-          "kind": "dnf_win",
-          "score": "5:0 (real 5:0)"
-        },
-        "matches": [
-          {
-            "matchId": "295898351970365",
-            "date": "30.12.2026 22:00",
-            "opponent": "ggggolm",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
-          },
-          {
-            "matchId": "296086109550295",
-            "date": "30.12.2026 22:15",
-            "opponent": "Inter yourmum",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
-          }
-        ]
+        "since": null,
+        "matches": []
       },
       "losses": {
         "label": "losses in a row (incl. our DNF)",
-        "current": 0,
+        "current": 1,
         "longest": 4,
-        "since": null,
-        "matches": []
-      },
-      "unbeaten": {
-        "label": "unbeaten (wins, draws, opponent quits)",
-        "current": 2,
-        "longest": 2,
         "since": {
-          "matchId": "295898351970365",
-          "date": "30.12.2026 22:00",
-          "opponent": "ggggolm",
-          "kind": "dnf_win",
-          "score": "5:0 (real 5:0)"
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "opponent": "Sg Itzgrund",
+          "kind": "loss",
+          "score": "4:5"
         },
         "matches": [
           {
-            "matchId": "295898351970365",
-            "date": "30.12.2026 22:00",
-            "opponent": "ggggolm",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
-          },
-          {
-            "matchId": "296086109550295",
-            "date": "30.12.2026 22:15",
-            "opponent": "Inter yourmum",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
+            "matchId": "300474038410419",
+            "date": "01.01.2027 14:19",
+            "opponent": "Sg Itzgrund",
+            "kind": "loss",
+            "score": "4:5"
           }
         ]
       },
-      "winless": {
-        "label": "winless (draws, losses, our DNF)",
+      "unbeaten": {
+        "label": "unbeaten (wins, draws, opponent quits)",
         "current": 0,
-        "longest": 4,
+        "longest": 2,
         "since": null,
         "matches": []
+      },
+      "winless": {
+        "label": "winless (draws, losses, our DNF)",
+        "current": 1,
+        "longest": 4,
+        "since": {
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "opponent": "Sg Itzgrund",
+          "kind": "loss",
+          "score": "4:5"
+        },
+        "matches": [
+          {
+            "matchId": "300474038410419",
+            "date": "01.01.2027 14:19",
+            "opponent": "Sg Itzgrund",
+            "kind": "loss",
+            "score": "4:5"
+          }
+        ]
       },
       "rage_quits": {
         "label": "our rage-quits in a row",
@@ -3979,38 +4046,31 @@
       },
       "opponent_quits": {
         "label": "opponent quits in a row",
-        "current": 2,
+        "current": 0,
         "longest": 2,
-        "since": {
-          "matchId": "295898351970365",
-          "date": "30.12.2026 22:00",
-          "opponent": "ggggolm",
-          "kind": "dnf_win",
-          "score": "5:0 (real 5:0)"
-        },
-        "matches": [
-          {
-            "matchId": "295898351970365",
-            "date": "30.12.2026 22:00",
-            "opponent": "ggggolm",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
-          },
-          {
-            "matchId": "296086109550295",
-            "date": "30.12.2026 22:15",
-            "opponent": "Inter yourmum",
-            "kind": "dnf_win",
-            "score": "5:0 (real 5:0)"
-          }
-        ]
+        "since": null,
+        "matches": []
       },
       "completed": {
         "label": "completed matches in a row",
-        "current": 0,
+        "current": 1,
         "longest": 7,
-        "since": null,
-        "matches": []
+        "since": {
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "opponent": "Sg Itzgrund",
+          "kind": "loss",
+          "score": "4:5"
+        },
+        "matches": [
+          {
+            "matchId": "300474038410419",
+            "date": "01.01.2027 14:19",
+            "opponent": "Sg Itzgrund",
+            "kind": "loss",
+            "score": "4:5"
+          }
+        ]
       },
       "clean_sheets": {
         "label": "clean sheets in a row (completed matches)",
@@ -4021,8 +4081,8 @@
       },
       "scoring": {
         "label": "team scored in a row (real score in DNF)",
-        "current": 18,
-        "longest": 18,
+        "current": 19,
+        "longest": 19,
         "since": {
           "matchId": "292406648440230",
           "date": "29.12.2026 20:59",
@@ -4156,6 +4216,13 @@
             "opponent": "Inter yourmum",
             "kind": "dnf_win",
             "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "300474038410419",
+            "date": "01.01.2027 14:19",
+            "opponent": "Sg Itzgrund",
+            "kind": "loss",
+            "score": "4:5"
           }
         ]
       }
@@ -4196,27 +4263,27 @@
           "en": "Rauf (coach)",
           "ru": "Рауф (тренер)"
         },
-        "appearances": 24,
+        "appearances": 25,
         "last_appearance": {
-          "matchId": "295592585200020",
-          "date": "30.12.2026 21:02",
-          "opponent": "17GR25",
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "opponent": "Sg Itzgrund",
           "kind": "loss",
-          "score": "1:2"
+          "score": "4:5"
         },
-        "scoring_streak": 0,
+        "scoring_streak": 1,
         "longest_scoring_streak": 4,
-        "goal_drought": 1,
+        "goal_drought": 0,
         "longest_goal_drought": 6,
-        "goal_involvement_streak": 0,
+        "goal_involvement_streak": 1,
         "red_card_streak": 0,
-        "matches_since_last_red": 18,
-        "clean_discipline_streak": 18,
+        "matches_since_last_red": 19,
+        "clean_discipline_streak": 19,
         "red_cards_total": 1,
         "dnf_matches_played": 4,
         "first_to_leave_total": 2,
         "first_to_leave_streak": 2,
-        "goals": 16,
+        "goals": 17,
         "assists": 18
       },
       {
@@ -4225,28 +4292,28 @@
           "en": "Baha",
           "ru": "Баха"
         },
-        "appearances": 21,
+        "appearances": 22,
         "last_appearance": {
-          "matchId": "296086109550295",
-          "date": "30.12.2026 22:15",
-          "opponent": "Inter yourmum",
-          "kind": "dnf_win",
-          "score": "5:0 (real 5:0)"
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "opponent": "Sg Itzgrund",
+          "kind": "loss",
+          "score": "4:5"
         },
-        "scoring_streak": 1,
+        "scoring_streak": 2,
         "longest_scoring_streak": 3,
         "goal_drought": 0,
         "longest_goal_drought": 6,
-        "goal_involvement_streak": 2,
+        "goal_involvement_streak": 3,
         "red_card_streak": 0,
         "matches_since_last_red": null,
-        "clean_discipline_streak": 21,
+        "clean_discipline_streak": 22,
         "red_cards_total": 0,
         "dnf_matches_played": 5,
         "first_to_leave_total": 0,
         "first_to_leave_streak": 0,
-        "goals": 16,
-        "assists": 11
+        "goals": 17,
+        "assists": 13
       },
       {
         "gamertag": "Farhad_22M",
@@ -4254,28 +4321,28 @@
           "en": "Farhad",
           "ru": "Фархад"
         },
-        "appearances": 17,
+        "appearances": 18,
         "last_appearance": {
-          "matchId": "296086109550295",
-          "date": "30.12.2026 22:15",
-          "opponent": "Inter yourmum",
-          "kind": "dnf_win",
-          "score": "5:0 (real 5:0)"
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "opponent": "Sg Itzgrund",
+          "kind": "loss",
+          "score": "4:5"
         },
-        "scoring_streak": 0,
+        "scoring_streak": 1,
         "longest_scoring_streak": 4,
-        "goal_drought": 1,
+        "goal_drought": 0,
         "longest_goal_drought": 4,
-        "goal_involvement_streak": 0,
+        "goal_involvement_streak": 1,
         "red_card_streak": 0,
         "matches_since_last_red": null,
-        "clean_discipline_streak": 17,
+        "clean_discipline_streak": 18,
         "red_cards_total": 0,
         "dnf_matches_played": 3,
         "first_to_leave_total": 0,
         "first_to_leave_streak": 0,
-        "goals": 15,
-        "assists": 8
+        "goals": 16,
+        "assists": 10
       },
       {
         "gamertag": "endy_koala",
@@ -4312,24 +4379,17 @@
       "trend": "up",
       "last": {
         "matches": 5,
-        "points": 12,
-        "ppg": 2.4,
-        "form": "WQLQQ",
-        "wins": 4,
+        "points": 9,
+        "ppg": 1.8,
+        "form": "QLQQL",
+        "wins": 3,
         "draws": 0,
-        "losses": 1,
+        "losses": 2,
         "our_dnf": 0,
         "opp_dnf": 3,
-        "goals_for_real": 19,
-        "goals_against_real": 8,
+        "goals_for_real": 18,
+        "goals_against_real": 9,
         "list": [
-          {
-            "matchId": "295352713350319",
-            "date": "30.12.2026 20:26",
-            "opponent": "FantaCalcio",
-            "kind": "win",
-            "score": "5:4"
-          },
           {
             "matchId": "295374815890248",
             "date": "30.12.2026 20:44",
@@ -4357,29 +4417,29 @@
             "opponent": "Inter yourmum",
             "kind": "dnf_win",
             "score": "5:0 (real 5:0)"
+          },
+          {
+            "matchId": "300474038410419",
+            "date": "01.01.2027 14:19",
+            "opponent": "Sg Itzgrund",
+            "kind": "loss",
+            "score": "4:5"
           }
         ]
       },
       "previous": {
         "matches": 5,
-        "points": 3,
-        "ppg": 0.6,
-        "form": "LLXQL",
-        "wins": 1,
+        "points": 6,
+        "ppg": 1.2,
+        "form": "LXQLW",
+        "wins": 2,
         "draws": 0,
-        "losses": 3,
+        "losses": 2,
         "our_dnf": 1,
         "opp_dnf": 1,
-        "goals_for_real": 12,
-        "goals_against_real": 22,
+        "goals_for_real": 15,
+        "goals_against_real": 21,
         "list": [
-          {
-            "matchId": "294776890040119",
-            "date": "30.12.2026 17:38",
-            "opponent": "Anemerim",
-            "kind": "loss",
-            "score": "2:5"
-          },
           {
             "matchId": "294920693260050",
             "date": "30.12.2026 18:00",
@@ -4407,6 +4467,13 @@
             "opponent": "Emekli Spor",
             "kind": "loss",
             "score": "1:4"
+          },
+          {
+            "matchId": "295352713350319",
+            "date": "30.12.2026 20:26",
+            "opponent": "FantaCalcio",
+            "kind": "win",
+            "score": "5:4"
           }
         ]
       },
@@ -4793,6 +4860,53 @@
           "295898351970365",
           "296086109550295"
         ]
+      },
+      {
+        "session": "2027-01-01",
+        "start": "01.01.2027 14:19",
+        "end": "01.01.2027 14:19",
+        "matches": 1,
+        "points": 0,
+        "ppg": 0.0,
+        "form": "L",
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "our_dnf": 0,
+        "opp_dnf": 0,
+        "goals_for_real": 4,
+        "goals_against_real": 5,
+        "top_scorers": [
+          {
+            "gamertag": "Farhad_22M",
+            "name": {
+              "en": "Farhad",
+              "ru": "Фархад"
+            },
+            "goals": 1
+          },
+          {
+            "gamertag": "X_BlackHorse_X",
+            "name": {
+              "en": "Rauf (coach)",
+              "ru": "Рауф (тренер)"
+            },
+            "goals": 1
+          },
+          {
+            "gamertag": "baha_363636",
+            "name": {
+              "en": "Baha",
+              "ru": "Баха"
+            },
+            "goals": 1
+          }
+        ],
+        "red_cards": [],
+        "first_to_leave": [],
+        "match_ids": [
+          "300474038410419"
+        ]
       }
     ],
     "awards": {
@@ -4809,8 +4923,8 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 4.46,
-            "detail": "15 G, 8 A, 0 MOTM, avg 7.38, 0 red, left first 0x, 17 games"
+            "score": 4.61,
+            "detail": "16 G, 10 A, 0 MOTM, avg 7.47, 0 red, left first 0x, 18 games"
           }
         ],
         "table": [
@@ -4820,7 +4934,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 4.46
+            "score": 4.61
           },
           {
             "gamertag": "baha_363636",
@@ -4828,7 +4942,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 4.41
+            "score": 4.53
           },
           {
             "gamertag": "talismanvik",
@@ -4844,7 +4958,7 @@
               "en": "Rauf (coach)",
               "ru": "Рауф (тренер)"
             },
-            "score": 3.84
+            "score": 3.81
           },
           {
             "gamertag": "endy_koala",
@@ -4905,8 +5019,8 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 1.35,
-            "detail": "15 G + 8 A in 17 of 30 matches"
+            "score": 1.44,
+            "detail": "16 G + 10 A in 18 of 31 matches"
           }
         ],
         "table": [
@@ -4916,7 +5030,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 1.35
+            "score": 1.44
           },
           {
             "gamertag": "endy_koala",
@@ -4976,7 +5090,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 2.0
+            "score": 3.0
           }
         ]
       },
@@ -5012,7 +5126,7 @@
               "en": "Rauf (coach)",
               "ru": "Рауф (тренер)"
             },
-            "score": 1767.8
+            "score": 1859.4
           },
           {
             "gamertag": "baha_363636",
@@ -5020,7 +5134,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 1446.5
+            "score": 1529.8
           },
           {
             "gamertag": "Farhad_22M",
@@ -5028,7 +5142,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 1269.0
+            "score": 1360.6
           },
           {
             "gamertag": "endy_koala",
@@ -5053,8 +5167,8 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 0.44,
-            "detail": "15 goals from 34 shots (44%)"
+            "score": 0.46,
+            "detail": "16 goals from 35 shots (46%)"
           }
         ],
         "table": [
@@ -5064,7 +5178,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 0.44
+            "score": 0.46
           },
           {
             "gamertag": "X_BlackHorse_X",
@@ -5072,7 +5186,7 @@
               "en": "Rauf (coach)",
               "ru": "Рауф (тренер)"
             },
-            "score": 0.39
+            "score": 0.4
           },
           {
             "gamertag": "baha_363636",
@@ -5080,7 +5194,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 0.36
+            "score": 0.37
           },
           {
             "gamertag": "endy_koala",
@@ -5123,7 +5237,7 @@
               "ru": "Рауф (тренер)"
             },
             "score": 18.0,
-            "detail": "18 assists in 24 games"
+            "detail": "18 assists in 25 games"
           }
         ],
         "table": [
@@ -5149,7 +5263,7 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 11.0
+            "score": 13.0
           },
           {
             "gamertag": "Farhad_22M",
@@ -5157,7 +5271,7 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 8.0
+            "score": 10.0
           },
           {
             "gamertag": "endy_koala",
@@ -5304,9 +5418,9 @@
         },
         {
           "week": "2026-W53",
-          "matches": 29,
+          "matches": 30,
           "from": "28.12.2026 20:03",
-          "to": "30.12.2026 22:15",
+          "to": "01.01.2027 14:19",
           "table": [
             {
               "rank": 1,
@@ -5349,11 +5463,11 @@
                 "en": "Farhad",
                 "ru": "Фархад"
               },
-              "score": 8.01,
-              "games": 16,
-              "goals": 15,
-              "assists": 7,
-              "avg_rating": 7.41,
+              "score": 8.14,
+              "games": 17,
+              "goals": 16,
+              "assists": 9,
+              "avg_rating": 7.51,
               "red_cards": 0,
               "left_first": 0,
               "prev_rank": 5,
@@ -5366,11 +5480,11 @@
                 "en": "Baha",
                 "ru": "Баха"
               },
-              "score": 7.86,
-              "games": 20,
-              "goals": 15,
-              "assists": 11,
-              "avg_rating": 7.26,
+              "score": 7.96,
+              "games": 21,
+              "goals": 16,
+              "assists": 13,
+              "avg_rating": 7.34,
               "red_cards": 0,
               "left_first": 0,
               "prev_rank": 3,
@@ -5384,8 +5498,8 @@
                 "ru": "Рауф (тренер)"
               },
               "score": 7.16,
-              "games": 23,
-              "goals": 16,
+              "games": 24,
+              "goals": 17,
               "assists": 18,
               "avg_rating": 6.61,
               "red_cards": 1,
@@ -5398,9 +5512,9 @@
       ],
       "current": {
         "week": "2026-W53",
-        "matches": 29,
+        "matches": 30,
         "from": "28.12.2026 20:03",
-        "to": "30.12.2026 22:15",
+        "to": "01.01.2027 14:19",
         "table": [
           {
             "rank": 1,
@@ -5443,11 +5557,11 @@
               "en": "Farhad",
               "ru": "Фархад"
             },
-            "score": 8.01,
-            "games": 16,
-            "goals": 15,
-            "assists": 7,
-            "avg_rating": 7.41,
+            "score": 8.14,
+            "games": 17,
+            "goals": 16,
+            "assists": 9,
+            "avg_rating": 7.51,
             "red_cards": 0,
             "left_first": 0,
             "prev_rank": 5,
@@ -5460,11 +5574,11 @@
               "en": "Baha",
               "ru": "Баха"
             },
-            "score": 7.86,
-            "games": 20,
-            "goals": 15,
-            "assists": 11,
-            "avg_rating": 7.26,
+            "score": 7.96,
+            "games": 21,
+            "goals": 16,
+            "assists": 13,
+            "avg_rating": 7.34,
             "red_cards": 0,
             "left_first": 0,
             "prev_rank": 3,
@@ -5478,8 +5592,8 @@
               "ru": "Рауф (тренер)"
             },
             "score": 7.16,
-            "games": 23,
-            "goals": 16,
+            "games": 24,
+            "goals": 17,
             "assists": 18,
             "avg_rating": 6.61,
             "red_cards": 1,
@@ -5589,6 +5703,194 @@
     "ru": "все матчи архива"
   },
   "highlights": [
+    {
+      "matchId": "300474038410419",
+      "date": "01.01.2027 14:19",
+      "type": "league",
+      "opponent": "Sg Itzgrund",
+      "result": "loss",
+      "ea_score": "4:5",
+      "facts": [
+        {
+          "kind": "header"
+        },
+        {
+          "kind": "top",
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "rating": 9.1,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "kind": "worst",
+          "name": {
+            "en": "Rauf (coach)",
+            "ru": "Рауф (тренер)"
+          },
+          "rating": 6.6
+        },
+        {
+          "kind": "scorers",
+          "players": [
+            {
+              "name": {
+                "en": "Farhad",
+                "ru": "Фархад"
+              },
+              "goals": 1,
+              "source": "ea"
+            },
+            {
+              "name": {
+                "en": "Rauf (coach)",
+                "ru": "Рауф (тренер)"
+              },
+              "goals": 1,
+              "source": "ea"
+            },
+            {
+              "name": {
+                "en": "Baha",
+                "ru": "Баха"
+              },
+              "goals": 1,
+              "source": "ea"
+            }
+          ]
+        },
+        {
+          "kind": "participation",
+          "status": "joined_late",
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "joined_minute": 8,
+          "left_minute": null,
+          "minute": null
+        }
+      ],
+      "top_performer": {
+        "name": {
+          "en": "Farhad",
+          "ru": "Фархад"
+        },
+        "rating": 9.1,
+        "goals": 1,
+        "assists": 2
+      },
+      "worst_rating": {
+        "name": {
+          "en": "Rauf (coach)",
+          "ru": "Рауф (тренер)"
+        },
+        "rating": 6.6
+      },
+      "motm": [],
+      "red_cards": [],
+      "zero_pass_players": [],
+      "hat_tricks": [],
+      "scorers": [
+        {
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "goals": 1,
+          "source": "ea"
+        },
+        {
+          "name": {
+            "en": "Rauf (coach)",
+            "ru": "Рауф (тренер)"
+          },
+          "goals": 1,
+          "source": "ea"
+        },
+        {
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "goals": 1,
+          "source": "ea"
+        }
+      ],
+      "wasteful": [],
+      "comeback": null,
+      "joined_late": [
+        {
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "minute": 8
+        }
+      ],
+      "players": [
+        {
+          "name": {
+            "en": "Farhad",
+            "ru": "Фархад"
+          },
+          "gamertag": "Farhad_22M",
+          "source": "ea",
+          "secondsPlayed": 5496,
+          "rating": 9.1,
+          "goals": 1,
+          "assists": 2,
+          "shots": 1,
+          "passesmade": 24,
+          "passattempts": 29,
+          "tacklesmade": 1,
+          "tackleattempts": 5,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Rauf (coach)",
+            "ru": "Рауф (тренер)"
+          },
+          "gamertag": "X_BlackHorse_X",
+          "source": "ea",
+          "secondsPlayed": 5496,
+          "rating": 6.6,
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passesmade": 5,
+          "passattempts": 10,
+          "tacklesmade": 1,
+          "tackleattempts": 4,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "name": {
+            "en": "Baha",
+            "ru": "Баха"
+          },
+          "gamertag": "baha_363636",
+          "source": "ea",
+          "secondsPlayed": 5001,
+          "rating": 8.9,
+          "goals": 1,
+          "assists": 2,
+          "shots": 2,
+          "passesmade": 17,
+          "passattempts": 24,
+          "tacklesmade": 2,
+          "tackleattempts": 9,
+          "mom": 0,
+          "redcards": 0
+        }
+      ],
+      "played_at": "2027-01-01T14:19:28+01:00"
+    },
     {
       "matchId": "296086109550295",
       "date": "30.12.2026 22:15",
@@ -11536,6 +11838,101 @@
   ],
   "matches": [
     {
+      "matchId": "300474038410419",
+      "date": "01.01.2027 14:19",
+      "type": "league",
+      "opponent": "Sg Itzgrund",
+      "result": "loss",
+      "ea_score": [
+        4,
+        5
+      ],
+      "actual_score": null,
+      "actual_score_source": null,
+      "quit_reason": null,
+      "played_at": "2027-01-01T14:19:28+01:00",
+      "events": [
+        {
+          "kind": "late_join",
+          "player": "baha_363636",
+          "en": "Baha joined around 8'",
+          "ru": "Баха подключился примерно на 8-й минуте",
+          "value": 8
+        },
+        {
+          "kind": "scoring_streak",
+          "player": null,
+          "en": "Zestion scored in 19 matches in a row",
+          "ru": "Zestion забивает 19 матчей подряд",
+          "value": 19
+        },
+        {
+          "kind": "winning_streak_broken",
+          "player": null,
+          "en": "Winning run of 2 ended",
+          "ru": "Серия из 2 побед прервана",
+          "value": 2
+        },
+        {
+          "kind": "unattributed_goals",
+          "player": null,
+          "en": "1 goal without a known scorer",
+          "ru": "1 гол без известного автора",
+          "value": 1
+        }
+      ],
+      "players": [
+        {
+          "gamertag": "Farhad_22M",
+          "source": "ea",
+          "secondsPlayed": 5496,
+          "rating": 9.1,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 2,
+          "shots": 1,
+          "passesmade": 24,
+          "passattempts": 29,
+          "tacklesmade": 1,
+          "tackleattempts": 5,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "X_BlackHorse_X",
+          "source": "ea",
+          "secondsPlayed": 5496,
+          "rating": 6.6,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passesmade": 5,
+          "passattempts": 10,
+          "tacklesmade": 1,
+          "tackleattempts": 4,
+          "mom": 0,
+          "redcards": 0
+        },
+        {
+          "gamertag": "baha_363636",
+          "source": "ea",
+          "secondsPlayed": 5001,
+          "rating": 8.9,
+          "userResult": "0",
+          "goals": 1,
+          "assists": 2,
+          "shots": 2,
+          "passesmade": 17,
+          "passattempts": 24,
+          "tacklesmade": 2,
+          "tackleattempts": 9,
+          "mom": 0,
+          "redcards": 0
+        }
+      ]
+    },
+    {
       "matchId": "296086109550295",
       "date": "30.12.2026 22:15",
       "type": "league",
@@ -14662,12 +15059,12 @@
       ]
     }
   ],
-  "data_as_of": "2026-12-31T00:29:24+01:00",
+  "data_as_of": "2027-01-01T14:51:35+01:00",
   "latest_match": {
-    "matchId": "296086109550295",
-    "timestamp": "2026-12-30T22:15:49+01:00",
-    "opponent": "Inter yourmum",
-    "score": "5:0"
+    "matchId": "300474038410419",
+    "timestamp": "2027-01-01T14:19:28+01:00",
+    "opponent": "Sg Itzgrund",
+    "score": "4:5"
   },
-  "match_count": 30
+  "match_count": 31
 }

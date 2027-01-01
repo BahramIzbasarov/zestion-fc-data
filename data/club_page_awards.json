@@ -1,7 +1,7 @@
 {
   "ballonDRat": {
     "winner": "Farhad",
-    "detail": "Score 4.46 · 15 G, 8 A, 0 MOTM, avg 7.38, 0 red, left first 0x, 17 games. Runner-up: Baha (4.41)"
+    "detail": "Score 4.61 · 16 G, 10 A, 0 MOTM, avg 7.47, 0 red, left first 0x, 18 games. Runner-up: Baha (4.53)"
   },
   "rageQuitterOfYear": {
     "winner": "Andy (Tomáš Toman)",
@@ -34,25 +34,25 @@
     },
     {
       "name": "Farhad",
-      "note": "2026-W53 · Score 8.01 · ↑ 2 from 5",
+      "note": "2026-W53 · Score 8.14 · ↑ 2 from 5",
       "rank": 3,
-      "score": 8.01,
-      "games": 16,
-      "goals": 15,
-      "assists": 7,
-      "avgRating": 7.41,
+      "score": 8.14,
+      "games": 17,
+      "goals": 16,
+      "assists": 9,
+      "avgRating": 7.51,
       "previousRank": 5,
       "movement": "↑ 2"
     },
     {
       "name": "Baha",
-      "note": "2026-W53 · Score 7.86 · ↓ 1 from 3",
+      "note": "2026-W53 · Score 7.96 · ↓ 1 from 3",
       "rank": 4,
-      "score": 7.86,
-      "games": 20,
-      "goals": 15,
-      "assists": 11,
-      "avgRating": 7.26,
+      "score": 7.96,
+      "games": 21,
+      "goals": 16,
+      "assists": 13,
+      "avgRating": 7.34,
       "previousRank": 3,
       "movement": "↓ 1"
     },
@@ -61,8 +61,8 @@
       "note": "2026-W53 · Score 7.16 · ↓ 1 from 4",
       "rank": 5,
       "score": 7.16,
-      "games": 23,
-      "goals": 16,
+      "games": 24,
+      "goals": 17,
       "assists": 18,
       "avgRating": 6.61,
       "previousRank": 4,
@@ -71,16 +71,16 @@
   ],
   "rankingWeek": {
     "week": "2026-W53",
-    "matches": 29,
+    "matches": 30,
     "from": "2026-12-28T20:03",
-    "to": "2026-12-30T22:15",
+    "to": "2027-01-01T14:19",
     "previousWeek": "2026-W52"
   },
   "other": [
     {
       "title": "Ghost Award",
       "winner": "Farhad",
-      "detail": "15 G + 8 A in 17 of 30 matches",
+      "detail": "16 G + 10 A in 18 of 31 matches",
       "criterion": "Most goals and assists per game among players with 3+ games who played under 60% of all matches."
     },
     {
@@ -92,13 +92,13 @@
     {
       "title": "Sniper",
       "winner": "Farhad",
-      "detail": "15 goals from 34 shots (44%)",
+      "detail": "16 goals from 35 shots (46%)",
       "criterion": "Best shot conversion, min 5 shots."
     },
     {
       "title": "Playmaker",
       "winner": "Viktor (Pessi), Rauf (coach)",
-      "detail": "Viktor (Pessi): 18 assists in 27 games; Rauf (coach): 18 assists in 24 games",
+      "detail": "Viktor (Pessi): 18 assists in 27 games; Rauf (coach): 18 assists in 25 games",
       "criterion": "Most assists."
     },
     {
@@ -122,51 +122,51 @@
         {
           "label": "Latest 5 matches",
           "matches": 5,
-          "points": 12,
-          "ppg": 2.4,
-          "wins": 4,
+          "points": 9,
+          "ppg": 1.8,
+          "wins": 3,
           "draws": 0,
-          "losses": 1,
+          "losses": 2,
           "quits": 0,
-          "goals": "19–8"
+          "goals": "18–9"
         },
         {
           "label": "Previous 5 matches",
           "matches": 5,
-          "points": 3,
-          "ppg": 0.6,
-          "wins": 1,
+          "points": 6,
+          "ppg": 1.2,
+          "wins": 2,
           "draws": 0,
-          "losses": 3,
+          "losses": 2,
           "quits": 1,
-          "goals": "12–22"
+          "goals": "15–21"
         }
       ]
     },
     "teamStreaks": [
       {
         "label": "Wins in a row",
-        "current": 2,
+        "current": 0,
         "longest": 2,
-        "since": "30 Dec, 22:00 vs ggggolm"
+        "since": "—"
       },
       {
         "label": "Losses in a row (incl. our DNF)",
-        "current": 0,
+        "current": 1,
         "longest": 4,
-        "since": "—"
+        "since": "1 Jan, 14:19 vs Sg Itzgrund"
       },
       {
         "label": "Unbeaten (wins, draws, opponent quits)",
-        "current": 2,
+        "current": 0,
         "longest": 2,
-        "since": "30 Dec, 22:00 vs ggggolm"
+        "since": "—"
       },
       {
         "label": "Winless (draws, losses, our DNF)",
-        "current": 0,
+        "current": 1,
         "longest": 4,
-        "since": "—"
+        "since": "1 Jan, 14:19 vs Sg Itzgrund"
       },
       {
         "label": "Our rage-quits in a row",
@@ -176,15 +176,15 @@
       },
       {
         "label": "Opponent quits in a row",
-        "current": 2,
+        "current": 0,
         "longest": 2,
-        "since": "30 Dec, 22:00 vs ggggolm"
+        "since": "—"
       },
       {
         "label": "Completed matches in a row",
-        "current": 0,
+        "current": 1,
         "longest": 7,
-        "since": "—"
+        "since": "1 Jan, 14:19 vs Sg Itzgrund"
       },
       {
         "label": "Clean sheets in a row (completed matches)",
@@ -194,8 +194,8 @@
       },
       {
         "label": "Team scored in a row (real score in DNF)",
-        "current": 18,
-        "longest": 18,
+        "current": 19,
+        "longest": 19,
         "since": "29 Dec, 20:59 vs Destroyers"
       }
     ],
@@ -211,29 +211,29 @@
       },
       {
         "name": "Rauf (coach)",
-        "games": 24,
-        "scoring": 0,
-        "goalDrought": 1,
+        "games": 25,
+        "scoring": 1,
+        "goalDrought": 0,
         "redCards": 1,
-        "cleanDiscipline": 18,
+        "cleanDiscipline": 19,
         "firstToLeave": 2
       },
       {
         "name": "Baha",
-        "games": 21,
-        "scoring": 1,
+        "games": 22,
+        "scoring": 2,
         "goalDrought": 0,
         "redCards": 0,
-        "cleanDiscipline": 21,
+        "cleanDiscipline": 22,
         "firstToLeave": 0
       },
       {
         "name": "Farhad",
-        "games": 17,
-        "scoring": 0,
-        "goalDrought": 1,
+        "games": 18,
+        "scoring": 1,
+        "goalDrought": 0,
         "redCards": 0,
-        "cleanDiscipline": 17,
+        "cleanDiscipline": 18,
         "firstToLeave": 0
       },
       {
