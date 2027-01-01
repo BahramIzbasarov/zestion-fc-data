@@ -2,7 +2,7 @@
   "version": 1,
   "cooldown_recaps": 5,
   "created": "2026-12-29T22:12:34+01:00",
-  "updated": "2026-12-30T22:21:14+01:00",
+  "updated": "2027-01-01T14:53:19+01:00",
   "note": "Running gags. recaps[] is the ordered list of posted recaps; a gag/trait/phrase used in any of the last cooldown_recaps recaps is on cooldown. See pipeline/README.md.",
   "subjects": {
     "pessi": {
@@ -533,9 +533,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "at": "2027-01-01T14:53:19+01:00"
+        }
+      ]
     },
     {
       "id": "rauf-coach-02",
@@ -1057,11 +1068,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 5,
-        "matchId": "292456806010486",
-        "date": "29.12.2026 21:39"
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 5,
@@ -1069,6 +1080,12 @@
           "date": "29.12.2026 21:39",
           "at": "2026-12-29T22:12:34+01:00",
           "note": "the ghost scored, proof he exists"
+        },
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "at": "2027-01-01T14:53:19+01:00"
         }
       ]
     },
@@ -1531,17 +1548,23 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 13,
-        "matchId": "295042628920363",
-        "date": "30.12.2026 18:19"
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 13,
           "matchId": "295042628920363",
           "date": "30.12.2026 18:19",
           "at": "2026-12-30T18:26:44+01:00"
+        },
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "at": "2027-01-01T14:53:19+01:00"
         }
       ]
     },
@@ -1606,11 +1629,11 @@
       "created": "2026-12-29T22:34:16+01:00",
       "source": "added",
       "last_used": {
-        "recap": 7,
-        "matchId": "292722507320500",
-        "date": "29.12.2026 22:24"
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 7,
@@ -1618,6 +1641,12 @@
           "date": "29.12.2026 22:24",
           "at": "2026-12-29T22:34:16+01:00",
           "note": "added and used"
+        },
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19",
+          "at": "2027-01-01T14:53:19+01:00"
         }
       ]
     },
@@ -2429,6 +2458,32 @@
       "phrases": [
         "A critic never takes the stage.",
         "I'm confiscating his orange boots"
+      ]
+    },
+    {
+      "n": 21,
+      "matchId": "300474038410419",
+      "date": "01.01.2027 14:19",
+      "opponent": "Sg Itzgrund",
+      "score": "4:5",
+      "recorded_at": "2027-01-01T14:53:19+01:00",
+      "gags": [
+        "club-short-handed-01",
+        "farhad-proof-01",
+        "rauf-coach-01",
+        "rat-stays-02"
+      ],
+      "trait_uses": [
+        {
+          "subject": "baha",
+          "trait": "late joiner carrying the drinks",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "showed up to the party late and was still the one carrying the drinks",
+        "Page one of the 2027 notebook",
+        "The Rat accepts a thank-you card from either"
       ]
     }
   ],
@@ -3373,6 +3428,57 @@
           "recap": 20,
           "matchId": "296086109550295",
           "date": "30.12.2026 22:15"
+        }
+      ]
+    },
+    {
+      "phrase": "showed up to the party late and was still the one carrying the drinks",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
+      },
+      "history": [
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19"
+        }
+      ]
+    },
+    {
+      "phrase": "Page one of the 2027 notebook",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
+      },
+      "history": [
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19"
+        }
+      ]
+    },
+    {
+      "phrase": "The Rat accepts a thank-you card from either",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 21,
+        "matchId": "300474038410419",
+        "date": "01.01.2027 14:19"
+      },
+      "history": [
+        {
+          "recap": 21,
+          "matchId": "300474038410419",
+          "date": "01.01.2027 14:19"
         }
       ]
     }
