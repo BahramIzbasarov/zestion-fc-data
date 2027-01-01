@@ -248,8 +248,8 @@
     "name": "...",
     "dnf_squad_matches": "...",
     "dnf_matches": "...",
-    "left_first": "...",
-    "did_not_play": "..."
+    "did_not_play": "...",
+    "left_first": "..."
    }
   ]
  },
@@ -388,8 +388,8 @@
    "userResult": "...",
    "match_clock_end": "...",
    "status": "...",
-   "joined_minute": "...",
-   "left_minute": "..."
+   "left_minute": "...",
+   "joined_minute": "..."
   }
  ],
  "narrative": {
@@ -398,7 +398,9 @@
     "kind": "...",
     "en": "...",
     "ru": "...",
+    "record": "...",
     "streak": "...",
+    "award": "...",
     "priority": "..."
    }
   ],
@@ -407,7 +409,9 @@
     "kind": "...",
     "en": "...",
     "ru": "...",
-    "streak": "..."
+    "record": "...",
+    "streak": "...",
+    "award": "..."
    }
   ],
   "team_streaks": {
@@ -525,13 +529,13 @@
    "scorers": "...",
    "wasteful": "...",
    "comeback": "...",
-   "joined_late": "...",
    "players": "...",
    "played_at": "str: ISO 8601 played-at time, Europe/Prague",
    "actual_score": "...",
    "actual_score_source": "...",
    "rage_quit": "...",
    "recovered_players": "...",
+   "joined_late": "...",
    "left_early": "..."
   }
  ],

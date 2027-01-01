@@ -1095,6 +1095,97 @@
               "crestAssetId": "99160307"
             }
           }
+        },
+        {
+          "snapshot_ts": 1798846500,
+          "snapshot_at": "2027-01-02T00:35:00+01:00",
+          "snapshot_time_source": "folder name",
+          "source_folder": "20270102-0035",
+          "source": "/workspace/zestion/raw/20270102-0035",
+          "files": [
+            "info.json",
+            "overall.json"
+          ],
+          "ingested_at": "2027-01-02T00:35:58+01:00",
+          "hash": "6dd234f17612ed7d49bb2c9db2597d15e4fb6135080a25038a2f034a821925e9",
+          "skillRating": 1409,
+          "overall": {
+            "clubId": "1655042",
+            "bestDivision": null,
+            "bestFinishGroup": null,
+            "finishesInDivision1Group1": "0",
+            "finishesInDivision2Group1": "0",
+            "finishesInDivision3Group1": "0",
+            "finishesInDivision4Group1": "0",
+            "finishesInDivision5Group1": "0",
+            "finishesInDivision6Group1": "0",
+            "gamesPlayed": "397",
+            "gamesPlayedPlayoff": "17",
+            "goals": "938",
+            "goalsAgainst": "1096",
+            "promotions": "11",
+            "relegations": "8",
+            "losses": "192",
+            "ties": "45",
+            "wins": "160",
+            "lastMatch0": "2",
+            "lastMatch1": "2",
+            "lastMatch2": "3",
+            "lastMatch3": "2",
+            "lastMatch4": "2",
+            "lastMatch5": "-1",
+            "lastMatch6": "-1",
+            "lastMatch7": "-1",
+            "lastMatch8": "-1",
+            "lastMatch9": "-1",
+            "lastOpponent0": "2493393",
+            "lastOpponent1": "2751705",
+            "lastOpponent2": "2047154",
+            "lastOpponent3": "199596",
+            "lastOpponent4": "2865760",
+            "lastOpponent5": "1713868",
+            "lastOpponent6": "2926421",
+            "lastOpponent7": "3021044",
+            "lastOpponent8": "2300117",
+            "lastOpponent9": "2903678",
+            "wstreak": "0",
+            "unbeatenstreak": "0",
+            "skillRating": "1409",
+            "reputationtier": "1",
+            "leagueAppearances": "380"
+          },
+          "info": {
+            "name": "Zestion FC",
+            "clubId": 1655042,
+            "regionId": 4539733,
+            "teamId": 10,
+            "customKit": {
+              "stadName": "Tier 1 Stadium",
+              "kitId": "81920",
+              "seasonalTeamId": "131914",
+              "seasonalKitId": "1080639488",
+              "selectedKitType": "1",
+              "customKitId": "7852",
+              "kitColor1": "2706590",
+              "kitColor2": "14935011",
+              "kitColor3": "11385026",
+              "kitColor4": "15921906",
+              "customAwayKitId": "7852",
+              "kitAColor1": "15166736",
+              "kitAColor2": "11385026",
+              "kitAColor3": "14356498",
+              "kitAColor4": "11385026",
+              "customThirdKitId": "7631",
+              "kitThrdColor1": "16687883",
+              "kitThrdColor2": "592653",
+              "kitThrdColor3": "11605302",
+              "kitThrdColor4": "12591158",
+              "dCustomKit": "0",
+              "customKeeperKitId": "5037",
+              "crestColor": "10278653",
+              "crestAssetId": "99160307"
+            }
+          }
         }
       ]
     },
@@ -3449,7 +3540,57 @@
       "our_snapshot_offset_hours": 0.5,
       "approximate": true,
       "approximate_reason": "no opponent snapshot"
+    },
+    "301728926870345": {
+      "opponent_id": "2493393",
+      "opponent": "Türkgücü GGB",
+      "our_skill_rating": 1409,
+      "our_snapshot_at": "2027-01-02T00:35:00+01:00",
+      "our_snapshot_folder": "20270102-0035",
+      "our_snapshot_offset_hours": 0.4,
+      "approximate": true,
+      "approximate_reason": "no opponent snapshot"
+    },
+    "302072022270427": {
+      "opponent_id": "2751705",
+      "opponent": "Delsic",
+      "our_skill_rating": 1409,
+      "our_snapshot_at": "2027-01-02T00:35:00+01:00",
+      "our_snapshot_folder": "20270102-0035",
+      "our_snapshot_offset_hours": 0.7,
+      "approximate": true,
+      "approximate_reason": "no opponent snapshot"
+    },
+    "301850358980370": {
+      "opponent_id": "2047154",
+      "opponent": "Buriii",
+      "our_skill_rating": 1409,
+      "our_snapshot_at": "2027-01-02T00:35:00+01:00",
+      "our_snapshot_folder": "20270102-0035",
+      "our_snapshot_offset_hours": 1.0,
+      "approximate": true,
+      "approximate_reason": "no opponent snapshot"
+    },
+    "301926057900441": {
+      "opponent_id": "199596",
+      "opponent": "Acul United",
+      "our_skill_rating": 1409,
+      "our_snapshot_at": "2027-01-02T00:35:00+01:00",
+      "our_snapshot_folder": "20270102-0035",
+      "our_snapshot_offset_hours": 1.3,
+      "approximate": true,
+      "approximate_reason": "no opponent snapshot"
+    },
+    "301720310350476": {
+      "opponent_id": "2865760",
+      "opponent": "FC Weißwurst",
+      "our_skill_rating": 1409,
+      "our_snapshot_at": "2027-01-02T00:35:00+01:00",
+      "our_snapshot_folder": "20270102-0035",
+      "our_snapshot_offset_hours": 2.1,
+      "approximate": true,
+      "approximate_reason": "no opponent snapshot"
     }
   },
-  "linked_at": "2027-01-01T14:51:34+01:00"
+  "linked_at": "2027-01-02T00:35:58+01:00"
 }
