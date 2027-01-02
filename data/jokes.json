@@ -2,7 +2,7 @@
   "version": 1,
   "cooldown_recaps": 5,
   "created": "2026-12-29T22:12:34+01:00",
-  "updated": "2027-01-01T14:53:19+01:00",
+  "updated": "2027-01-02T00:46:38+01:00",
   "note": "Running gags. recaps[] is the ordered list of posted recaps; a gag/trait/phrase used in any of the last cooldown_recaps recaps is on cooldown. See pipeline/README.md.",
   "subjects": {
     "pessi": {
@@ -108,9 +108,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 26,
+        "matchId": "301728926870345",
+        "date": "02.01.2027 00:12"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 26,
+          "matchId": "301728926870345",
+          "date": "02.01.2027 00:12",
+          "at": "2027-01-02T00:46:38+01:00"
+        }
+      ]
     },
     {
       "id": "pessi-red-02",
@@ -219,9 +230,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 24,
+        "matchId": "301850358980370",
+        "date": "01.01.2027 23:32"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 24,
+          "matchId": "301850358980370",
+          "date": "01.01.2027 23:32",
+          "at": "2027-01-02T00:46:37+01:00"
+        }
+      ]
     },
     {
       "id": "pessi-long-01",
@@ -390,9 +412,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 25,
+        "matchId": "302072022270427",
+        "date": "01.01.2027 23:51"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 25,
+          "matchId": "302072022270427",
+          "date": "01.01.2027 23:51",
+          "at": "2027-01-02T00:46:37+01:00"
+        }
+      ]
     },
     {
       "id": "rauf-name-01",
@@ -617,9 +650,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 24,
+        "matchId": "301850358980370",
+        "date": "01.01.2027 23:32"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 24,
+          "matchId": "301850358980370",
+          "date": "01.01.2027 23:32",
+          "at": "2027-01-02T00:46:37+01:00"
+        }
+      ]
     },
     {
       "id": "rauf-grade-01",
@@ -633,11 +677,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 14,
-        "matchId": "295326623580470",
-        "date": "30.12.2026 19:46"
+        "recap": 23,
+        "matchId": "301926057900441",
+        "date": "01.01.2027 23:14"
       },
-      "use_count": 3,
+      "use_count": 4,
       "history": [
         {
           "recap": 1,
@@ -659,6 +703,12 @@
           "date": "30.12.2026 19:46",
           "at": "2026-12-30T19:57:55+01:00",
           "note": "Perfect 10 reaction, Rat voice"
+        },
+        {
+          "recap": 23,
+          "matchId": "301926057900441",
+          "date": "01.01.2027 23:14",
+          "at": "2027-01-02T00:46:37+01:00"
         }
       ]
     },
@@ -971,9 +1021,20 @@
       ],
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
-      "last_used": null,
-      "use_count": 0,
-      "history": []
+      "last_used": {
+        "recap": 23,
+        "matchId": "301926057900441",
+        "date": "01.01.2027 23:14"
+      },
+      "use_count": 1,
+      "history": [
+        {
+          "recap": 23,
+          "matchId": "301926057900441",
+          "date": "01.01.2027 23:14",
+          "at": "2027-01-02T00:46:37+01:00"
+        }
+      ]
     },
     {
       "id": "farhad-loved-01",
@@ -1338,17 +1399,24 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 13,
-        "matchId": "295042628920363",
-        "date": "30.12.2026 18:19"
+        "recap": 22,
+        "matchId": "301720310350476",
+        "date": "01.01.2027 22:31"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 13,
           "matchId": "295042628920363",
           "date": "30.12.2026 18:19",
           "at": "2026-12-30T18:26:44+01:00"
+        },
+        {
+          "recap": 22,
+          "matchId": "301720310350476",
+          "date": "01.01.2027 22:31",
+          "at": "2027-01-02T00:46:37+01:00",
+          "note": "quit at 9', club record"
         }
       ]
     },
@@ -1394,11 +1462,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 16,
-        "matchId": "295352713350319",
-        "date": "30.12.2026 20:26"
+        "recap": 24,
+        "matchId": "301850358980370",
+        "date": "01.01.2027 23:32"
       },
-      "use_count": 2,
+      "use_count": 3,
       "history": [
         {
           "recap": 10,
@@ -1413,6 +1481,12 @@
           "date": "30.12.2026 20:26",
           "at": "2026-12-30T20:38:09+01:00",
           "note": "FantaCalcio 5:4 win, legendary Pessi card"
+        },
+        {
+          "recap": 24,
+          "matchId": "301850358980370",
+          "date": "01.01.2027 23:32",
+          "at": "2027-01-02T00:46:37+01:00"
         }
       ]
     },
@@ -1500,11 +1574,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 15,
-        "matchId": "295480398140059",
-        "date": "30.12.2026 20:05"
+        "recap": 25,
+        "matchId": "302072022270427",
+        "date": "01.01.2027 23:51"
       },
-      "use_count": 2,
+      "use_count": 3,
       "history": [
         {
           "recap": 9,
@@ -1518,6 +1592,12 @@
           "matchId": "295480398140059",
           "date": "30.12.2026 20:05",
           "at": "2026-12-30T20:17:34+01:00"
+        },
+        {
+          "recap": 25,
+          "matchId": "302072022270427",
+          "date": "01.01.2027 23:51",
+          "at": "2027-01-02T00:46:37+01:00"
         }
       ]
     },
@@ -1595,11 +1675,11 @@
       "created": "2026-12-29T22:12:34+01:00",
       "source": "lore seed",
       "last_used": {
-        "recap": 15,
-        "matchId": "295480398140059",
-        "date": "30.12.2026 20:05"
+        "recap": 22,
+        "matchId": "301720310350476",
+        "date": "01.01.2027 22:31"
       },
-      "use_count": 2,
+      "use_count": 3,
       "history": [
         {
           "recap": 9,
@@ -1613,6 +1693,13 @@
           "matchId": "295480398140059",
           "date": "30.12.2026 20:05",
           "at": "2026-12-30T20:17:34+01:00"
+        },
+        {
+          "recap": 22,
+          "matchId": "301720310350476",
+          "date": "01.01.2027 22:31",
+          "at": "2027-01-02T00:46:37+01:00",
+          "note": "quit at 9', club record"
         }
       ]
     },
@@ -1774,11 +1861,11 @@
       "created": "2026-12-30T18:25:42+01:00",
       "source": "added",
       "last_used": {
-        "recap": 12,
-        "matchId": "294920693260050",
-        "date": "30.12.2026 18:00"
+        "recap": 23,
+        "matchId": "301926057900441",
+        "date": "01.01.2027 23:14"
       },
-      "use_count": 1,
+      "use_count": 2,
       "history": [
         {
           "recap": 12,
@@ -1786,6 +1873,12 @@
           "date": "30.12.2026 18:00",
           "at": "2026-12-30T18:25:42+01:00",
           "note": "added and used"
+        },
+        {
+          "recap": 23,
+          "matchId": "301926057900441",
+          "date": "01.01.2027 23:14",
+          "at": "2027-01-02T00:46:37+01:00"
         }
       ]
     },
@@ -2484,6 +2577,115 @@
         "showed up to the party late and was still the one carrying the drinks",
         "Page one of the 2027 notebook",
         "The Rat accepts a thank-you card from either"
+      ]
+    },
+    {
+      "n": 22,
+      "matchId": "301720310350476",
+      "date": "01.01.2027 22:31",
+      "opponent": "FC Weißwurst",
+      "score": "0:3",
+      "recorded_at": "2027-01-02T00:46:37+01:00",
+      "gags": [
+        "club-rq-03",
+        "rat-notes-01"
+      ],
+      "trait_uses": [
+        {
+          "subject": "farhad",
+          "trait": "ghost of the pitch",
+          "note": "quit at 9', club record"
+        }
+      ],
+      "phrases": [
+        "microwave burrito",
+        "Synchronised swimming, but for the exit door"
+      ]
+    },
+    {
+      "n": 23,
+      "matchId": "301926057900441",
+      "date": "01.01.2027 23:14",
+      "opponent": "Acul United",
+      "score": "2:6",
+      "recorded_at": "2027-01-02T00:46:37+01:00",
+      "gags": [
+        "rauf-grade-01",
+        "farhad-ghost-03",
+        "club-open-defence-cheese-01"
+      ],
+      "trait_uses": [
+        {
+          "subject": "baha",
+          "trait": "white gloves",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "books the first lifeboat and calls it leadership",
+        "like a mum tidying your room before guests arrive"
+      ]
+    },
+    {
+      "n": 24,
+      "matchId": "301850358980370",
+      "date": "01.01.2027 23:32",
+      "opponent": "Buriii",
+      "score": "1:1",
+      "recorded_at": "2027-01-02T00:46:37+01:00",
+      "gags": [
+        "club-finish-02",
+        "pessi-nored-02",
+        "rauf-pass-02"
+      ],
+      "trait_uses": [],
+      "phrases": [
+        "signed the guestbook"
+      ]
+    },
+    {
+      "n": 25,
+      "matchId": "302072022270427",
+      "date": "01.01.2027 23:51",
+      "opponent": "Delsic",
+      "score": "2:3",
+      "recorded_at": "2027-01-02T00:46:37+01:00",
+      "gags": [
+        "pessi-look-03",
+        "club-form-01"
+      ],
+      "trait_uses": [
+        {
+          "subject": "rauf",
+          "trait": "changing surnames",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "Even ghosts have off nights"
+      ]
+    },
+    {
+      "n": 26,
+      "matchId": "301728926870345",
+      "date": "02.01.2027 00:12",
+      "opponent": "Türkgücü GGB",
+      "score": "0:1",
+      "recorded_at": "2027-01-02T00:46:38+01:00",
+      "gags": [
+        "pessi-red-01"
+      ],
+      "trait_uses": [
+        {
+          "subject": "rauf",
+          "trait": "passing hub",
+          "note": "trait used without a stored gag"
+        }
+      ],
+      "phrases": [
+        "cancelled his phone contract",
+        "take the red card out of Pessi's pocket",
+        "Compliment withdrawn"
       ]
     }
   ],
@@ -3479,6 +3681,159 @@
           "recap": 21,
           "matchId": "300474038410419",
           "date": "01.01.2027 14:19"
+        }
+      ]
+    },
+    {
+      "phrase": "microwave burrito",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 22,
+        "matchId": "301720310350476",
+        "date": "01.01.2027 22:31"
+      },
+      "history": [
+        {
+          "recap": 22,
+          "matchId": "301720310350476",
+          "date": "01.01.2027 22:31"
+        }
+      ]
+    },
+    {
+      "phrase": "Synchronised swimming, but for the exit door",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 22,
+        "matchId": "301720310350476",
+        "date": "01.01.2027 22:31"
+      },
+      "history": [
+        {
+          "recap": 22,
+          "matchId": "301720310350476",
+          "date": "01.01.2027 22:31"
+        }
+      ]
+    },
+    {
+      "phrase": "books the first lifeboat and calls it leadership",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 23,
+        "matchId": "301926057900441",
+        "date": "01.01.2027 23:14"
+      },
+      "history": [
+        {
+          "recap": 23,
+          "matchId": "301926057900441",
+          "date": "01.01.2027 23:14"
+        }
+      ]
+    },
+    {
+      "phrase": "like a mum tidying your room before guests arrive",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 23,
+        "matchId": "301926057900441",
+        "date": "01.01.2027 23:14"
+      },
+      "history": [
+        {
+          "recap": 23,
+          "matchId": "301926057900441",
+          "date": "01.01.2027 23:14"
+        }
+      ]
+    },
+    {
+      "phrase": "signed the guestbook",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 24,
+        "matchId": "301850358980370",
+        "date": "01.01.2027 23:32"
+      },
+      "history": [
+        {
+          "recap": 24,
+          "matchId": "301850358980370",
+          "date": "01.01.2027 23:32"
+        }
+      ]
+    },
+    {
+      "phrase": "Even ghosts have off nights",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 25,
+        "matchId": "302072022270427",
+        "date": "01.01.2027 23:51"
+      },
+      "history": [
+        {
+          "recap": 25,
+          "matchId": "302072022270427",
+          "date": "01.01.2027 23:51"
+        }
+      ]
+    },
+    {
+      "phrase": "cancelled his phone contract",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 26,
+        "matchId": "301728926870345",
+        "date": "02.01.2027 00:12"
+      },
+      "history": [
+        {
+          "recap": 26,
+          "matchId": "301728926870345",
+          "date": "02.01.2027 00:12"
+        }
+      ]
+    },
+    {
+      "phrase": "take the red card out of Pessi's pocket",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 26,
+        "matchId": "301728926870345",
+        "date": "02.01.2027 00:12"
+      },
+      "history": [
+        {
+          "recap": 26,
+          "matchId": "301728926870345",
+          "date": "02.01.2027 00:12"
+        }
+      ]
+    },
+    {
+      "phrase": "Compliment withdrawn",
+      "subject": null,
+      "use_count": 1,
+      "last_used": {
+        "recap": 26,
+        "matchId": "301728926870345",
+        "date": "02.01.2027 00:12"
+      },
+      "history": [
+        {
+          "recap": 26,
+          "matchId": "301728926870345",
+          "date": "02.01.2027 00:12"
         }
       ]
     }
